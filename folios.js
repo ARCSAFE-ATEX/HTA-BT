@@ -93,7 +93,7 @@ function garde(L){const s=S(),c=ct(),n=L.length+1,H=s.hist||[],m=640;let z='';
  if(H.length){z+=T(m+20,732,'Révisions','font-size="17" font-weight="700"');H.slice(0,3).forEach((q,i)=>z+=T(m+20,756+i*22,cut(`Indice ${q.i}, ${q.d} : ${(q.m||[]).join('. ')||'état existant'}`,98),'font-size="13"'))}
  return z+'</g>'}
 
-function pages(o={}){const s=S(),Q=decoupe(),de=x=>x.rep?'Départs de '+x.rep:'Départs, '+K[x.k][0].toLowerCase()+(x.cal?' '+(x.cou||'')+x.cal+' A':'')+(x.rg?', rangée '+x.rg:''),g=ct().gar==='non'?0:1;if(!s.nodes.length)return[];const num=p=>Q.P.indexOf(p)+1+g;
+function pages(o={}){const s=S(),Q=decoupe(),de=x=>x.rep?'Départs de '+x.rep:'Départs, '+K[x.k][0].toLowerCase()+(x.cal?' '+(x.cou||'')+x.cal+' A':'')+(x.rg?', rangée '+x.rg:''),g=o.sg||ct().gar==='non'?0:1;if(!s.nodes.length)return[];const num=p=>Q.P.indexOf(p)+1+g;
  Q.sur=new Map();Q.vers=new Map();for(const p of Q.P)for(const q of p.g)for(const i of q.ids)Q.sur.set(i,num(p));for(const i of new Set([...Q.coupe,...Q.part.keys()])){const L=Q.G.filter(q=>q.src?.id===i).map(q=>num(Q.P.find(p=>p.g.includes(q))));Q.vers.set(i,L.length>1?L[0]+(L.at(-1)===L[0]+1?', ':' à ')+L.at(-1):String(L[0]??''))}
  Q.F=[];for(const p of Q.P)for(const q of p.g)for(const i of q.ids){const x=get(i);if(!Q.kv(x).length&&!Q.coupe.has(i))Q.F.push(x)}
  const L=Q.P.map(p=>{const D_=[...new Set(p.g.filter(q=>q.src).map(q=>de(q.src)))],t=[p.g.some(q=>!q.src&&!q.lib)&&(Q.P.length>1?'Tête du tableau':'Schéma unifilaire'),D_.length&&D_.reduce((a,t)=>a+(t.startsWith('Départs de ')?', '+t.slice(11):' et '+t.toLowerCase())),p.g.some(q=>q.lib)&&(s.cl?'Amont non relevé':'Appareils à raccorder')].filter(Boolean).join(' et ');return{t,ids:p.g.flatMap(q=>q.ids),z:schema(p,Q,o)}});
@@ -108,12 +108,12 @@ return{pages,svg,compo,bande,nomen,enr}};
 
 // PDF vectoriel : [{s,w,h}] -> Blob. Traits et textes restent nets et cherchables ; un texte hors police (arabe, par exemple) devient une image
 window.PDFV=async(PG,fmt='A3',titre='')=>{
-const e8=new TextEncoder(),B=[],off=[];let n=0;const w=b=>{const u=typeof b==='string'?e8.encode(b):b;B.push(u);n+=u.length},N=v=>String(+v.toFixed(2)),[L_,l_]=fmt==='A4'?[841.89,595.28]:[1190.55,841.89];
+const e8=new TextEncoder(),B=[],off=[];let n=0;const w=b=>{const u=typeof b==='string'?e8.encode(b):b;B.push(u);n+=u.length},N=v=>String(+v.toFixed(2)),dim=f=>f==='A4'?[841.89,595.28]:[1190.55,841.89];
 const WA={'€':128,'‚':130,'„':132,'…':133,'Œ':140,'‘':145,'’':146,'“':147,'”':148,'•':149,'–':150,'—':151,'œ':156,'™':153},SYM={'Δ':68,'Ω':87,'≥':179,'≤':163,'≠':185,'→':174,'←':172,'≈':187},oc=c=>'\\'+c.toString(8).padStart(3,'0');
 const code=c=>{const k=c.charCodeAt(0);return c==='−'?[0,45]:c==='\u202f'||c==='\u2009'?[0,32]:WA[c]?[0,WA[c]]:SYM[c]?[1,SYM[c]]:k<256&&k>31?[0,k]:null},rgb=c=>{const m=/rgba?\(([^)]+)\)/.exec(c);if(!m)return null;const q=m[1].split(/[ ,/]+/).map(Number);return q.length>3&&!q[3]?null:q.slice(0,3).map(v=>N(v/255)).join(' ')};
 const mes=document.createElement('canvas').getContext('2d'),oct=u=>Uint8Array.from(atob(u.split(',')[1]),c=>c.charCodeAt(0)),objs=[],aj=o=>objs.push(o)+5;
 const pg=[];for(const d of PG){const box=document.createElement('div');box.style.cssText='position:fixed;left:-99999px;top:0';box.innerHTML=d.s;document.body.append(box);const S=box.firstChild;S.setAttribute('width',d.w);S.setAttribute('height',d.h);
- const [W,H]=d.w>=d.h?[L_,l_]:[l_,L_],mg=d.plein?0:20,k=Math.min((W-2*mg)/d.w,(H-2*mg)/d.h),dx=(W-d.w*k)/2,dy=(H-d.h*k)/2,I=S.getCTM()?.inverse()||S.createSVGMatrix(),o=[],im=[];
+ const [A,a]=dim(d.fmt||fmt),[W,H]=d.w>=d.h?[A,a]:[a,A],mg=d.plein?0:20,k=Math.min((W-2*mg)/d.w,(H-2*mg)/d.h),dx=(W-d.w*k)/2,dy=(H-d.h*k)/2,I=S.getCTM()?.inverse()||S.createSVGMatrix(),o=[],im=[];
  const image=async(src,x,y,ww,hh)=>{const g=new Image();await new Promise((ok,no)=>{g.onload=ok;g.onerror=no;g.src=src});const c=document.createElement('canvas');c.width=g.naturalWidth;c.height=g.naturalHeight;const q=c.getContext('2d');q.fillStyle='#fff';q.fillRect(0,0,c.width,c.height);q.drawImage(g,0,0);pose(c,x,y,ww,hh)};
  const pose=(c,x,y,ww,hh)=>{const j=oct(c.toDataURL('image/jpeg',.92)),i=aj({im:j,w:c.width,h:c.height});im.push(i);o.push(`q ${N(ww)} 0 0 ${N(hh)} ${N(x)} ${N(y)} cm /I${i} Do Q`)};
  try{for(const e of S.querySelectorAll('path,rect,circle,ellipse,text,image')){const m=I.multiply(e.getCTM()),P=(x,y)=>[dx+(m.a*x+m.c*y+m.e)*k,H-dy-(m.b*x+m.d*y+m.f)*k],p=(x,y)=>P(x,y).map(N).join(' '),A=q=>+e.getAttribute(q)||0,t=e.tagName,st=getComputedStyle(e),z=Math.hypot(m.a,m.b)*k;

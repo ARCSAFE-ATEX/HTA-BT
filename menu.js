@@ -13,7 +13,7 @@ const M=[
  {nom:'Schéma',ic:'M12 2v6M5 8h14M5 8v5M12 8v5M19 8v5M3 17l4-4M10 17l4-4M17 17l4-4M5 18v4M12 18v4M19 18v4',p:[['arm','sch','Schéma'],['arm','nom','Nomenclature']]},
  {nom:'Calculs',ic:'M5 3h14v18H5zM8 6h8v3H8zM8 13h1M12 13h1M15 13h1M8 17h1M12 17h1M15 17h1',p:[['arm','cir','Circuits et câbles'],['arm','bil','Bilan de puissance']]},
  {nom:'Protections',ic:'M4 4v16h16M7 6c0 7 4 10 12 11M12 5c0 4 3 6 7 7',p:[['arm','sel','Sélectivité']]},
- {nom:'Conformité',ic:'M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8 12l3 3 5-6',p:[['arm','ctl','Contrôles']]}]},
+ {nom:'Conformité',ic:'M12 3l8 3v6c0 5-4 8-8 9c-4-1-8-4-8-9V6zM8 12l3 3 5-6',p:[['arm','ctl','Contrôles'],['arm','rap',"Rapport d'inspection"]]}]},
 {id:'hta',nom:'Poste HTA/BT',ic:'M12 3.500a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 10.500a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 1v2.500M12 20.500V23',num:1,e:[
  {nom:'Relevé',ic:'M3 7h4l2-3h6l2 3h4v13H3zM12 10a3.500 3.500 0 1 0 0 7a3.500 3.500 0 1 0 0-7',p:[['pos','rel','Photos du poste']]},
  {nom:'Schéma',ic:'M3 4h18M7 4v5M7 9l-3 5M7 15v6M17 4v5M17 9l-3 5M17 15v6',p:[['pos','hta','Schéma'],['pos','d3','',1]]},
