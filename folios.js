@@ -24,8 +24,8 @@ function decoupe(){
 // --- Nomenclature : appareils identiques regroupés, repères consécutifs abrégés
 const plage=L=>{const R=[];for(const r of L){const m=/^(.*?)(\d+)$/.exec(r),q=R.at(-1);if(m&&q&&q.p===m[1]&&+m[2]===q.b+1){q.b++;q.f=r}else R.push({p:m?m[1]:null,b:m?+m[2]:0,d:r,f:r})}return R.map(q=>q.d===q.f?q.d:q.p!==null&&+/\d+$/.exec(q.d)[0]+1===q.b?q.d+', '+q.f:q.d+' à '+q.f).join(', ')};
 function nomen(un){const cl=S().cl,M=new Map(),cr=x=>cl?carac(x).map(t=>t.replace(/\S+ m?A \?|\? A/,'').trim()).filter(Boolean):carac(x);
- for(const x of lecture()){const k=un?x.id:JSON.stringify([x.k,x.pol,x.cal,x.cou,x.sen,x.typ,x.pdc,x.icu,x.icn,x.ref,x.reg,x.ir,x.rem,x.prob,x.nb,x.bpe].map(v=>v||''));if(!M.has(k))M.set(k,[]);M.get(k).push(x)}
- return[...M.values()].map(L=>{const x=L[0],R=L.map(q=>q.rep).filter(Boolean);return{x,ids:L.map(q=>q.id),q:L.length,rep:R.length?plage(R)+(R.length<L.length&&!cl?`, ${L.length-R.length} sans repère`:'')+(L.some(q=>q.rp)&&!cl?' *':''):cl?'':'sans repère',app:K[x.k][0],car:cr(x).join(', '),ref:x.ref||(cl?'':'?'),obs:[...new Set(L.map(q=>q.des!==q.rep?q.des:'').filter(Boolean))].slice(0,un?1:4).join(', ')+(x.rem?(L.some(q=>q.des&&q.des!==q.rep)?'. ':'')+x.rem:'')}})}
+ for(const x of lecture()){const k=un?x.id:JSON.stringify([x.k,x.pol,x.cal,x.cou,x.sen,x.typ,x.pdc,x.icu,x.icn,x.ref,x.reg,x.ir,x.rem,x.prob,x.nb,x.bpe,x.nser,x.an].map(v=>v||''));if(!M.has(k))M.set(k,[]);M.get(k).push(x)}
+ return[...M.values()].map(L=>{const x=L[0],R=L.map(q=>q.rep).filter(Boolean);return{x,ids:L.map(q=>q.id),q:L.length,rep:R.length?plage(R)+(R.length<L.length&&!cl?`, ${L.length-R.length} sans repère`:'')+(L.some(q=>q.rp)&&!cl?' *':''):cl?'':'sans repère',app:K[x.k][0],car:cr(x).join(', '),ref:(x.ref||(cl?'':'?'))+(x.nser?', n° '+x.nser:'')+(x.an?', '+x.an:''),obs:[...new Set(L.map(q=>q.des!==q.rep?q.des:'').filter(Boolean))].slice(0,un?1:4).join(', ')+(x.rem?(L.some(q=>q.des&&q.des!==q.rep)?'. ':'')+x.rem:'')}})}
 
 // --- Cartouche, sur chaque folio
 const ct=()=>lgd(S().ct),jour=()=>ct().dat||new Date().toLocaleDateString('fr-FR');
