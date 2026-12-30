@@ -1,5 +1,5 @@
 // Enregistrement : navigateur (local), photos (IndexedDB) et compte en ligne (nuage). Aucun affichage ici.
-// Clés du navigateur : unifilaire, cart, postes, favoris, rub, couches, plan, guide, ctx, cours, affaires, affatt, corbeille, secours, attente. Ne pas les renommer : elles portent le travail déjà enregistré.
+// Clés du navigateur : unifilaire, cart, postes, favoris, rub, couches, plan, guide, ctx, cours, affaires, affatt, corbeille, secours, attente, camera. Ne pas les renommer : elles portent le travail déjà enregistré.
 window.STOCKAGE=(()=>{
 // Le navigateur peut refuser l'accès (navigation privée, mémoire pleine) : dans ce cas on continue sans
 const local={lire:k=>{try{return localStorage.getItem(k)}catch{return null}},ecrire:(k,v)=>{try{localStorage.setItem(k,v);return true}catch{return false}},oter:k=>{try{localStorage.removeItem(k)}catch{}}};
