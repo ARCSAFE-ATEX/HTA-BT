@@ -1,0 +1,11 @@
+// Écran « Bilan de puissance » : saisie par départ, foisonnement par usage, comparaison avec la protection de tête.
+window.BILAN=({$,E,S,C,poste,chg})=>{
+const f=(v,d=1)=>String(+(+v).toFixed(d)).replace('.',',');
+const lig=(a,b,k='')=>`<tr><th scope="row">${a}</th><td class="${k}">${b}</td></tr>`;
+function rendu(){const B=C.puissance(),h=poste(),A=document.activeElement,foc=$('blp').contains(A)?[A.dataset.n,A.dataset.k,A.dataset.ks]:null;
+ $('blr').innerHTML=!B.n?'<p>Aucun départ avec une puissance. Saisissez la puissance absorbée de chaque départ ci-dessous.</p>':`${B.manque?`<p class="blm">! Bilan incomplet : ${B.manque} départ${B.manque>1?'s':''} sans puissance, non compté${B.manque>1?'s':''}.</p>`:''}<table class="car"><tbody>${lig('Puissance installée',f(B.Pi)+' kW')}${lig('Puissance utilisée',f(B.P)+' kW')}${lig('Puissance apparente',f(B.S)+' kVA')}${lig('cos φ global',f(B.cos,2))}${lig("Courant d'emploi",`${Math.round(B.I)} A${B.tri?' par phase, charges équilibrées':''}`)}${B.cal?lig('Protection de tête',`${E(B.tete)}, ${f(B.cal,0)} A : ${B.I>B.cal?'trop petite':B.manque?'suffisante pour les départs comptés':'suffisante'}`,B.I>B.cal?'ko':''):lig('Protection de tête','calibre à relever')}${h?.kva?lig('Transformateur relié',`${E(h.n)}, ${f(h.kva,0)} kVA : ce tableau en prend ${f(100*B.S/h.kva,0)} %`,B.S>h.kva?'ko':''):''}</tbody></table>`;
+ $('blu').innerHTML=B.U.map(u=>`<label>${u.nom}, ${u.n} départ${u.n>1?'s':''}, ${f(u.P)} kW<input data-ks="${u.c}" value="${E(u.saisi)}" placeholder="${f(u.auto,2)}" inputmode="decimal"></label>`).join('');
+ $('blp').innerHTML=C.dep().filter(x=>x.ch!=='reserve').map(x=>{const t=C.tetec(x),i=(k,l,ph)=>`<label>${l}<input data-n="${E(x.id)}" data-k="${k}" value="${E(x[k]||'')}" placeholder="${ph}" inputmode="decimal" autocomplete="off"></label>`;return`<li><b>${E([t.rep||'?',x.des||'Sans désignation'].join('  '))}</b><div>${i('pw','Puissance (kW)','?')}${i('cf','cos φ',x.ch==='moteur'?'0,8':'1')}${i('ku','Utilisation','1')}</div></li>`}).join('');
+ if(foc)[...$('blp').querySelectorAll('input')].find(q=>q.dataset.n===foc[0]&&q.dataset.k===foc[1])?.focus()}
+$('bil').addEventListener('change',e=>{const d=e.target.dataset,v=e.target.value.trim().slice(0,12);if(d.ks)setTimeout(()=>chg.ks(d.ks,v));else if(d.n)setTimeout(()=>chg.dep(d.n,d.k,v))});
+return{rendu}};
