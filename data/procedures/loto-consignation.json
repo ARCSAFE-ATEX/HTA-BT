@@ -1,0 +1,163 @@
+{
+  "entries": [
+    {
+      "id": "loto-consignation-template",
+      "domain": "loto",
+      "title": "Consignation et déconsignation : modèle de liste de contrôle",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Modèle de départ pour préparer, exécuter et lever une consignation. Ne pas utiliser sur site en l'état.",
+      "source_notes": "Points donnés en exemple, sans source normative : à remplacer ou à valider par une personne compétente. Organisme, référence, édition et date d'effet restent à renseigner. Aucun article de norme n'est cité.",
+      "header": {
+        "site": null,
+        "installation": null,
+        "equipment": null,
+        "voltage_level": null,
+        "work_description": null,
+        "lockout_officer": null,
+        "work_supervisor": null,
+        "start_datetime": null,
+        "end_datetime": null
+      },
+      "isolation_points": [
+        {
+          "id": "point-1",
+          "example": true,
+          "equipment_ref": null,
+          "location": null,
+          "energy_type": null,
+          "required_state": null,
+          "lock_number": null,
+          "key_ref": null,
+          "tag_number": null
+        }
+      ],
+      "sections": [
+        {
+          "id": "preparation",
+          "title": "Préparation",
+          "items": [
+            {
+              "id": "preparation-1",
+              "label": "Exemple : ouvrage à consigner identifié",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            },
+            {
+              "id": "preparation-2",
+              "label": "Exemple : schéma à jour disponible",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            }
+          ]
+        },
+        {
+          "id": "lockout",
+          "title": "Consignation",
+          "items": [
+            {
+              "id": "lockout-1",
+              "label": "Exemple : séparation des sources d'énergie",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            },
+            {
+              "id": "lockout-2",
+              "label": "Exemple : condamnation et signalisation",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            },
+            {
+              "id": "lockout-3",
+              "label": "Exemple : vérification d'absence de tension",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            },
+            {
+              "id": "lockout-4",
+              "label": "Exemple : mise à la terre et en court-circuit, si applicable",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            }
+          ]
+        },
+        {
+          "id": "release",
+          "title": "Déconsignation",
+          "items": [
+            {
+              "id": "release-1",
+              "label": "Exemple : fin des travaux confirmée",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            },
+            {
+              "id": "release-2",
+              "label": "Exemple : dispositifs de condamnation retirés",
+              "example": true,
+              "required": null,
+              "done": null,
+              "value": null,
+              "photo_id": null,
+              "remarks": null,
+              "source_entry_id": null
+            }
+          ]
+        }
+      ],
+      "sign_off": [
+        {
+          "role": "lockout_officer",
+          "name": null,
+          "datetime": null,
+          "signature": null
+        },
+        {
+          "role": "work_supervisor",
+          "name": null,
+          "datetime": null,
+          "signature": null
+        }
+      ]
+    }
+  ]
+}
