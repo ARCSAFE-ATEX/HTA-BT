@@ -39,9 +39,9 @@ function cable(x){if(!x.cab&&!num(x.iz))return{t:'Section à relever'};const c=s
  z=al||tri?g:Math.max(IZ[c]?.[0]||0,g);src=`Iz ${tri?'triphasé':'monophasé'}${al?' aluminium':''}`;if(q.k!==1){z=Math.round(z*q.k*10)/10;src+=` × ${q.t}`}
  if(hab&&HB[c]&&!al&&!/fus/.test(d.k)&&!tri&&HB[c]<=z){z=HB[c];src='maximum NF C 15-100'}}
  const f=q=>/fus/.test(q.k)?num(q.cal)*(num(q.cal)<16?1.31:1.1):num(q.cal),n1=(d.cou||'')+d.cal+' A',F=v=>String(v).replace('.',',');
- if(f(d)<=z)return{t:`Correct : ${n1} pour ${F(z)} A (${src})`,ok:1};
- for(let q=get(d.p);q;q=get(q.p))if(COUPE.includes(q.k)&&num(q.cal)&&f(q)<=z)return{t:`${n1} dépasse ${F(z)} A (${src}). Le câble ne tient que par l'amont ${q.rep||''} à ${q.cal} A${q.reg?', réglable '+q.reg+' : attention si on augmente le réglage':''}`,ko:1};
- return{t:`${n1} dépasse ${F(z)} A (${src}) : câble non protégé contre les surcharges`,ko:1}}
+ if(f(d)<=z)return{t:`Correct : ${n1} pour ${F(z)} A (${src})`,ok:1,z};
+ for(let q=get(d.p);q;q=get(q.p))if(COUPE.includes(q.k)&&num(q.cal)&&f(q)<=z)return{t:`${n1} dépasse ${F(z)} A (${src}). Le câble ne tient que par l'amont ${q.rep||''} à ${q.cal} A${q.reg?', réglable '+q.reg+' : attention si on augmente le réglage':''}`,ko:1,z};
+ return{t:`${n1} dépasse ${F(z)} A (${src}) : câble non protégé contre les surcharges`,ko:1,z}}
 // Chute de tension du tronçon : b(ρL/S·cosφ + λL·sinφ)·Ib, cuivre 0,023, aluminium 0,037 Ω·mm²/m, λ 0,08 mΩ/m
 const tric=x=>{if(x.cdr)return x.cdr[0]==='3';const d=prot(x);return/^[34]/.test(x.pol||d?.pol||'')&&!/^1/.test(x.pol||'')},cosf=x=>{const c=num(x.cf);return c>0&&c<=1?c:x.ch==='moteur'?.8:1},ibc=x=>{const w=num(x.pw)*1000,c=cosf(x);return w?(tric(x)?w/(Math.sqrt(3)*400*c):w/((x.cdr?.[0]==='2'?400:230)*c)):0};
 function chute(x){const L=num(x.lg),q=sect(x.cab);if(!L||!q)return null;const I=ibc(x)||num(prot(x)?.cal);if(!I)return null;const co=cosf(x),ro=alu(x)?.037:.023,v=100*(tric(x)?1:2)*(ro*L/q*co+8e-5*L*Math.sqrt(1-co*co))*I/(x.cdr?.[0]==='2'?400:230),m=x.ch==='eclairage'?3:5;return{v,m,ko:v>m,in:!num(x.pw)}}
@@ -117,6 +117,23 @@ function puissance(){const T=dep().filter(x=>x.ch!=='reserve'),W=T.filter(x=>num
  return{n:W.length,manque:T.length-W.length,Pi,P,Q,S:A,cos:A?P/A:1,tri,I:tri?A*1000/(Math.sqrt(3)*400):A*1000/230,U,tete:cal?lab(t):'',cal}}
 const lab=x=>cut([x.rep,x.des&&x.des===x.rep?'':x.des||K[x.k][0]].filter(Boolean).join(' '),30),reglage=x=>[(x.cou||'')+(x.cal||'?')+' A',x.ir&&'Ir '+x.ir+' A',x.isd&&'Isd '+x.isd+' A',num(x.tsd)&&x.tsd+' ms'].filter(Boolean).join(', ');
 const points=()=>analyse().p;
+// --- Note de calcul : grandeurs ajoutées pour le dossier. Les valeurs de référence (k, limites de ΔU) viennent de data/procedures/note-de-calcul.json et sont passées en argument
+// Chute de tension d'un tronçon parcouru par I, même formule que chute()
+const duI=(x,I)=>{const L=num(x.lg),q=sect(x.cab);if(!L||!q||!I)return null;const co=cosf(x);return 100*(tric(x)?1:2)*((alu(x)?.037:.023)*L/q*co+8e-5*L*Math.sqrt(1-co*co))*I/(x.cdr?.[0]==='2'?400:230)};
+// Chute totale depuis l'origine : amont du tableau (S.dua, saisi), câbles intermédiaires, puis tronçon. am null = amont inconnu : le total reste inconnu.
+// lim : {eclairage, autres} en %. Un amont inconnu n'est jamais compté à 0, mais une somme partielle déjà hors limite est un défaut certain
+const ibs=()=>new Map(bilan().map(o=>[o.x.id,o.ib]));
+function chutetot(x,lim,B=ibs()){const c=chute(x);if(!c)return null;const s=String(S().dua??'').trim(),am=s!==''&&Number.isFinite(+s.replace(',','.'))?num(s):null;let mid=0,mq=0;
+ for(let q=get(x.p);q;q=get(q.p))if(q.cab){const v=duI(q,B.get(q.id)||B.get(prot(q)?.id)||num(prot(q)?.cal));if(v===null)mq=1;else mid+=v}
+ const som=c.v+mid+(am||0),m=x.ch==='eclairage'?lim.eclairage:lim.autres,sur=am!==null&&!mq;return{tr:c.v,mid,am,som,v:sur?som:null,m,ko:som>m,in:c.in}}
+// Tenue thermique au court-circuit : durée admissible t = k²S²/I², avec l'Icc maximale du tableau (cas le plus sévère, en tête de câble). k : {cu, al}
+// Sous 0,1 s, le calcul ne suffit plus : l'énergie passante I²t du constructeur est à comparer à k²S²
+function tenue(x,k){const q=sect(x.cab),I=iccA(),d=prot(x);if(!q||q>300||!I||!d)return null;const e=(alu(x)?k.al:k.cu)**2*q*q,t=e/(I*I),ts=num(d.tsd)/1000;
+ return{e,t,ts:['mccb','acb'].includes(d.k)&&!ts,g:/fus/.test(d.k)?'av':ts&&t<ts?'ko':t<ts+.1||['mccb','acb'].includes(d.k)&&!ts?'av':'ok'}}
+// Plus petite section normalisée qui respecte In ≤ Iz, la chute de tension et la longueur protégée. null si on ne peut pas conclure
+const SECT=[1.5,2.5,4,6,10,16,25,35,50,70,95,120,150,185,240,300];
+function conseil(x,lim,B=ibs()){if(!num(prot(x)?.cal))return null;const cab=String(x.cab||''),re=/(\d+\s*[gx×*]\s*)\d+(?:[.,]\d+)?.*$/i,al=alu(x);
+ for(const s of SECT){const t=String(s).replace('.',','),y={...x,iz:'',cab:re.test(cab)?cab.replace(re,'$1'+t)+(al?' alu':''):t+(al?' alu':'')};if(!cable(y).ok)continue;const u=chutetot(y,lim,B);if(u?.ko||lmax(y)?.ko)continue;return{s,L:!!num(x.lg)}}return null}
 const cleg=q=>{const x=get(q[0]);return(x?K[x.k][0]+'|'+ou(x):q[1])+'|'+q[2]};
 function groupe(r){const G=new Map();for(const q of r){const k=cleg(q);G.has(k)?G.get(k).push(q):G.set(k,[q])}return[...G].map(([c,l])=>l.length<2?[l[0][0],l[0][1],l[0][2],l[0][3]||c]:[l[0][0],`${l.length} × ${K[get(l[0][0]).k][0]}${ou(get(l[0][0]))?', '+ou(get(l[0][0])):''}`,l[0][2],c])}
-return{douteux,iccb,iccz,lmax,POSES,kpose,puissance,cosf,CDR,cdd,cdu,cdt,cdko,K,CH,barr,HA,ha,SL,SC,PE,get,kids,desc,num,cut,pb,carac,ou,IZ,HB,sect,COUPE,prot,cable,tric,ibc,chute,DIST,tetec,dep,aval,analyse,regles,iccA,couples,bilan,lab,reglage,points,groupe}};
+return{douteux,ibs,chutetot,tenue,conseil,alu,seuil,iccb,iccz,lmax,POSES,kpose,puissance,cosf,CDR,cdd,cdu,cdt,cdko,K,CH,barr,HA,ha,SL,SC,PE,get,kids,desc,num,cut,pb,carac,ou,IZ,HB,sect,COUPE,prot,cable,tric,ibc,chute,DIST,tetec,dep,aval,analyse,regles,iccA,couples,bilan,lab,reglage,points,groupe}};

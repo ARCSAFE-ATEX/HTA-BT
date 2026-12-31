@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "id": "cable-short-circuit-k-pvc",
+      "domain": "lv-installations",
+      "title": "Coefficient k des conducteurs isolés au PVC pour la tenue thermique au court-circuit",
+      "issuing_body": "Schneider Electric",
+      "reference_code": "Guide de l'installation électrique, fig. G52",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Conducteurs isolés au PVC, jusqu'à 300 mm², court-circuit de 5 s au plus. Appliqué à tous les câbles : valeur prudente pour un isolant PR.",
+      "source_notes": "Lu sur electrical-installation.org, page « Verification of the withstand capabilities of cables under short-circuit conditions », le 2026-12-31. Le guide cite l'IEC 60364-4-43, tableau 43A. À vérifier dans le texte de la norme. Édition et date d'effet non relevées.",
+      "values": { "copper_k": 115, "aluminium_k": 76, "max_section_mm2": 300 }
+    },
+    {
+      "id": "voltage-drop-limits-lv",
+      "domain": "lv-installations",
+      "title": "Chute de tension maximale entre l'origine de l'installation et un récepteur",
+      "issuing_body": "Schneider Electric",
+      "reference_code": "Guide de l'installation électrique, fig. G27",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Limites en pourcentage, selon que l'installation est alimentée par le réseau public basse tension ou par une source basse tension privée.",
+      "source_notes": "Lu sur electrical-installation.org, page « Maximum voltage drop », le 2026-12-31. Le guide cite l'IEC 60364-5-52, tableau G.52.1. À vérifier dans le texte de la norme et, au Maroc, dans la norme marocaine. Édition et date d'effet non relevées.",
+      "values": { "public_lighting_pct": 3, "public_other_pct": 5, "private_lighting_pct": 6, "private_other_pct": 8 }
+    }
+  ]
+}
