@@ -701,6 +701,254 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-spe-022-v1",
+   "domain": "special-installations",
+   "title": "Éclairage de sécurité éteint ou absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-022",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Éclairage de sécurité absent ou non fonctionnel sur un cheminement d'évacuation.",
+   "action": "Remettre en état ou installer les blocs manquants, puis refaire l'essai de fonctionnement.",
+   "refs_to_check": [
+    "60598-2-22",
+    "60364-5-56"
+   ],
+   "keywords": [
+    "eclairage de securite",
+    "bes",
+    "baes",
+    "bloc autonome",
+    "bloc de secours",
+    "evacuation",
+    "lampe eteinte",
+    "sortie de secours"
+   ],
+   "points": [
+    "IN002-05",
+    "PR001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-023-v1",
+   "domain": "special-installations",
+   "title": "Bloc autonome en défaut",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-023",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Bloc autonome d'éclairage de sécurité signalant un défaut (voyant, batterie ou lampe).",
+   "action": "Remplacer la batterie ou le bloc en défaut et consigner l'intervention.",
+   "refs_to_check": [
+    "60598-2-22"
+   ],
+   "keywords": [
+    "bloc autonome",
+    "voyant defaut",
+    "batterie hs",
+    "lampe grillee",
+    "test baes",
+    "baes en defaut"
+   ],
+   "points": [
+    "IN002-05",
+    "PR001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-024-v1",
+   "domain": "special-installations",
+   "title": "Autonomie de l’éclairage de sécurité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-024",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Autonomie de l'éclairage de sécurité non vérifiée ou insuffisante lors de l'essai.",
+   "action": "Réaliser l'essai d'autonomie, remplacer les batteries en fin de vie et consigner le résultat.",
+   "refs_to_check": [
+    "60598-2-22",
+    "60364-5-56"
+   ],
+   "keywords": [
+    "autonomie",
+    "duree de fonctionnement",
+    "essai d autonomie",
+    "batterie usee",
+    "eclairage de securite"
+   ],
+   "points": [
+    "IN002-05",
+    "SE-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-025-v1",
+   "domain": "special-installations",
+   "title": "Balisage d’évacuation",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-025",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Balisage des évacuations absent, masqué ou non visible depuis le cheminement.",
+   "action": "Rétablir le balisage et dégager sa visibilité.",
+   "refs_to_check": [
+    "60598-2-22"
+   ],
+   "keywords": [
+    "balisage",
+    "pictogramme",
+    "sortie",
+    "issue de secours",
+    "bloc masque",
+    "signalisation evacuation"
+   ],
+   "points": [
+    "IN002-05",
+    "PR001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-026-v1",
+   "domain": "special-installations",
+   "title": "Zones sans éclairage de secours",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-026",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Zone à évacuer sans éclairage de sécurité (escalier, changement de direction, local technique, tableau).",
+   "action": "Ajouter les points d'éclairage nécessaires selon le plan d'évacuation.",
+   "refs_to_check": [
+    "60598-2-22",
+    "60364-5-56"
+   ],
+   "keywords": [
+    "zone sans eclairage",
+    "escalier",
+    "changement de direction",
+    "local technique",
+    "tableau sans eclairage",
+    "couloir sombre"
+   ],
+   "points": [
+    "IN002-05",
+    "PR001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-027-v1",
+   "domain": "special-installations",
+   "title": "Alimentation de l’éclairage de sécurité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-027",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Alimentation ou circuit de l'éclairage de sécurité non conforme (circuit commun, mauvaise protection, absence de report de télécommande).",
+   "action": "Séparer et repérer le circuit, adapter la protection et rétablir la télécommande.",
+   "refs_to_check": [
+    "60364-5-56",
+    "60364-5-52"
+   ],
+   "keywords": [
+    "circuit securite",
+    "alimentation baes",
+    "telecommande",
+    "circuit commun",
+    "protection du circuit securite"
+   ],
+   "points": [
+    "IN002-06",
+    "PR001-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-028-v1",
+   "domain": "special-installations",
+   "title": "Registre de l’éclairage de sécurité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-028",
+   "category": "Specifiques",
+   "criticality": "Mineure",
+   "wording": "Essais périodiques et maintenance de l'éclairage de sécurité non consignés au registre.",
+   "action": "Tenir le registre et y reporter chaque essai et remplacement.",
+   "refs_to_check": [
+    "local"
+   ],
+   "keywords": [
+    "registre",
+    "carnet",
+    "test periodique",
+    "maintenance eclairage de securite",
+    "essai non consigne"
+   ],
+   "points": [
+    "OR-07",
+    "IN002-05"
+   ],
+   "measures": [],
+   "visual": null
   }
  ]
 }
