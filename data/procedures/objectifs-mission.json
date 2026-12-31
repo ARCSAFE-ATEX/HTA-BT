@@ -1,0 +1,144 @@
+{
+ "entries": [
+  {
+   "id": "objectif-reception-v1",
+   "title": "Réception et mise en service",
+   "scope": "Installation neuve ou modifiée, avant sa première mise sous tension ou sa réception.",
+   "cle": "reception",
+   "ordre": 1,
+   "types": [
+    "AS_VI01",
+    "EL_PR004",
+    "AS_CH01",
+    "EL_PR001",
+    "EL_PR003"
+   ],
+   "deroule": [
+    "Documents reçus",
+    "Vérification du dossier : notes de calcul, étude comparée à la réalisation",
+    "Examen visuel",
+    "Mesurages et essais",
+    "Réserves, avis et rapport"
+   ],
+   "domain": "mission",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "source_notes": "Regroupement et ordre de travail rédigés pour l'application, d'après la pratique d'un bureau de contrôle. Ne vaut pas texte réglementaire : à valider par l'utilisateur."
+  },
+  {
+   "id": "objectif-periodique-v1",
+   "title": "Contrôle périodique",
+   "scope": "Installation en service, contrôlée à intervalles réguliers.",
+   "cle": "periodique",
+   "ordre": 2,
+   "types": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004"
+   ],
+   "deroule": [
+    "Rapport précédent et réserves à suivre",
+    "Examen visuel",
+    "Mesurages et essais",
+    "Réserves, avis et rapport"
+   ],
+   "domain": "mission",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "source_notes": "Regroupement et ordre de travail rédigés pour l'application, d'après la pratique d'un bureau de contrôle. Ne vaut pas texte réglementaire : à valider par l'utilisateur."
+  },
+  {
+   "id": "objectif-levee-v1",
+   "title": "Levée de réserves",
+   "scope": "Visite limitée aux réserves d'un rapport déjà remis.",
+   "cle": "levee",
+   "ordre": 3,
+   "types": [
+    "EL_IN005"
+   ],
+   "deroule": [
+    "Rapport d'origine",
+    "Avis sur chaque réserve : levée ou non levée",
+    "Preuves de la correction",
+    "Avis et rapport de la visite"
+   ],
+   "domain": "mission",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "source_notes": "Regroupement et ordre de travail rédigés pour l'application, d'après la pratique d'un bureau de contrôle. Ne vaut pas texte réglementaire : à valider par l'utilisateur."
+  },
+  {
+   "id": "objectif-specifique-v1",
+   "title": "Installation spécifique",
+   "scope": "Foudre, ATEX, poste, terres, solaire, bornes de recharge, sources de secours.",
+   "cle": "specifique",
+   "ordre": 4,
+   "types": [
+    "EL_FO001",
+    "AS_AX01",
+    "AS_PO01",
+    "AS_TR01",
+    "AS_SE01",
+    "AS_PV01",
+    "AS_VE01"
+   ],
+   "deroule": [
+    "Profil du site et risques",
+    "Documents reçus",
+    "Examen visuel",
+    "Mesurages et essais",
+    "Réserves, avis et rapport"
+   ],
+   "domain": "mission",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "source_notes": "Regroupement et ordre de travail rédigés pour l'application, d'après la pratique d'un bureau de contrôle. Ne vaut pas texte réglementaire : à valider par l'utilisateur."
+  },
+  {
+   "id": "objectif-etude-v1",
+   "title": "Étude, mesure et audit",
+   "scope": "Revue de conception, qualité d'énergie, thermographie, ultrasons, audit d'organisation.",
+   "cle": "etude",
+   "ordre": 5,
+   "types": [
+    "EL_PR002",
+    "EL_TE001",
+    "EL_TE002",
+    "EL_TH001",
+    "EL_US001",
+    "AS_OR01"
+   ],
+   "deroule": [
+    "Cadre et données reçues",
+    "Mesures ou analyse",
+    "Interprétation des résultats",
+    "Recommandations et rapport"
+   ],
+   "domain": "mission",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "source_notes": "Regroupement et ordre de travail rédigés pour l'application, d'après la pratique d'un bureau de contrôle. Ne vaut pas texte réglementaire : à valider par l'utilisateur."
+  }
+ ]
+}

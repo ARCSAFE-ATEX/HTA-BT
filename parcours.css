@@ -55,3 +55,5 @@ header:has(>.titre-m){column-gap:8px}.titre-m~span{font-size:.9375rem}.titre-m~.
 .origine{display:flex;align-items:center;min-height:44px;padding:8px 16px 0;color:var(--color-bleu);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 #capc .plus{background:#fff}#capc .plus-c{display:grid;gap:16px}
 @media print{.etapes,.ecrans,.pied{display:none}}
+.deroule{list-style:none;counter-reset:d;display:grid;gap:6px;margin:8px 0 16px;padding:0}.deroule li{counter-increment:d;display:flex;gap:10px;align-items:baseline}.deroule li::before{content:counter(d);flex:none;width:26px;height:26px;border-radius:50%;background:var(--color-marine);color:#fff;font-weight:600;text-align:center;line-height:26px}
+.types>h2{font-size:1.25rem}

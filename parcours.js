@@ -10,8 +10,8 @@ const jour=d=>txt(d).slice(0,10).split('-').reverse().join('/');
 const s=(n,mot)=>`${n} ${mot}${n>1?'s':''}`;
 
 /* ---------- Données ajoutées à l'application avant son affichage ---------- */
-let panne='',profils=[];
-const inscrit=(T,A)=>{const c=C();
+let panne='',profils=[],objectifs=[];
+const inscrit=(T,A,B)=>{objectifs=[...B].sort((a,b)=>a.ordre-b.ordre);const c=C();
  for(const t of T)for(const x of t.textes)if(!c.indexTextes.has(x.cle)){const e={id:x.cle,reference:x.reference,titre:x.titre,groupe:'Installations spécifiques'};c.textesBase.push(e);c.indexTextes.set(x.cle,e)}
  const P=new Map(c.prestations.flatMap(t=>t.points).map(p=>[p.id,p]));
  for(const t of T){if(c.index.has(t.code))continue;
@@ -19,7 +19,7 @@ const inscrit=(T,A)=>{const c=C();
   const points=t.points.map(p=>{if(p.reprend){const o=P.get(p.reprend);if(!o)throw Error('point inconnu : '+p.reprend);return{...o,section:p.section}}const{mesures,...q}=p;if(mesures?.length)c.mesuresDe[p.id]=mesures;return q});
   const x={code:t.code,titre:t.title,famille:t.famille,resume:t.scope,normes:t.normes,contextes:t.contextes,points,limites:t.limites,complementaires:t.complementaires,atex:t.atex,mots:t.mots,ajoute:true};c.prestations.push(x);c.index.set(t.code,x)}
  for(const a of A)if(!c.activites.some(x=>x.nom===a.title))c.activites.push({nom:a.title,groupe:a.groupe,...(a.risque&&{risque:a.risque})});profils=A};
-const prepare=async()=>{let t;try{inscrit(...await Promise.race([Promise.all([DONNEES.lire(D+'types-mission.json'),DONNEES.lire(D+'profils-activite.json')]),new Promise((_,non)=>t=setTimeout(()=>non(Error('délai dépassé')),8e3))]))}catch(x){console.warn(x);panne='Les types de mission ajoutés n\'ont pas pu être lus. Les missions de ces types restent enregistrées, mais leurs points ne s\'affichent pas.'}clearTimeout(t)};
+const prepare=async()=>{let t;try{inscrit(...await Promise.race([Promise.all([DONNEES.lire(D+'types-mission.json'),DONNEES.lire(D+'profils-activite.json'),DONNEES.lire(D+'objectifs-mission.json')]),new Promise((_,non)=>t=setTimeout(()=>non(Error('délai dépassé')),8e3))]))}catch(x){console.warn(x);panne='Les types de mission ajoutés n\'ont pas pu être lus. Les missions de ces types restent enregistrées, mais leurs points ne s\'affichent pas.'}clearTimeout(t)};
 // Une mission dont le type n'est pas chargé est gardée telle quelle : sans cela, l'application l'effacerait à la lecture
 const inconnue=code=>/^AS_[A-Z]{2}\d\d$/.test(code)?{code,titre:'Type de mission non chargé',famille:'',resume:'Rechargez la page pour retrouver les points de contrôle.',normes:[],contextes:[],points:[],limites:[],complementaires:[]}:null;
 const Panne=()=>panne?h('p',{role:'alert',className:'avis'},h('span',{key:'t'},panne),h('button',{key:'b',type:'button',className:'bouton',onClick:()=>location.reload()},'Recharger')):null;
@@ -49,11 +49,26 @@ const Attente=({L,refais,quoi})=>L===null?h('p',{role:'status'},'Lecture en cour
 const Tag=({children})=>h('span',{className:'tag'},children);
 
 /* ---------- Choix du type de mission ---------- */
-const Types=({types,icones,choisie,surChoix})=>{const[q,Q]=R().useState(''),net=CLASSEMENT.net,mots=net(q).split(' ').filter(Boolean),F=[...new Set(types.map(t=>t.famille))];
+// Départ guidé : d'abord l'objectif de la visite, puis seulement les types qui lui correspondent
+const Levee=({surChoix})=>{const u=U(),c=C(),F=R().useRef(null),[msg,M]=R().useState(''),
+ L=c.missions.filter(m=>!m.exemple&&c.reserves(m).some(e=>!e.levee)).sort((a,b)=>b.modifieLe.localeCompare(a.modifieLe));
+ const lit=async f=>{try{const n=await c.restaurer(JSON.parse(await f.text()));M(`${s(n,'mission')} lue${n>1?'s':''} dans le fichier. Choisissez celle à contrôler.`)}catch{M('Ce fichier n’est pas une sauvegarde de l’application. Utilisez « Sauvegarder les missions » dans Mes missions.')}};
+ return h('div',{className:'types-l'},h('p',{key:'a'},'Choisissez le rapport d’origine : une mission de cet appareil, ou un fichier de sauvegarde.'),
+  L.length?L.map(m=>{const n=c.reserves(m).filter(e=>!e.levee).length;return h('button',{key:m.id,type:'button',className:'type',onClick:()=>visite(m)},h('span',{key:'t'},h('b',{key:'b'},(m.client||'Client à renseigner')+(m.site?', '+m.site:'')),h('small',{key:'s'},`${m.numero}, ${n} réserve${n>1?'s':''} ouverte${n>1?'s':''}`)))}):h('p',{key:'v',className:'avis'},'Aucune mission avec des réserves ouvertes sur cet appareil.'),
+  msg?h('p',{key:'m',role:'status',className:'avis'},msg):null,
+  h('button',{key:'i',type:'button',className:'bouton',onClick:()=>F.current?.click()},'Importer un fichier de sauvegarde'),
+  h('input',{key:'f',ref:F,type:'file',accept:'application/json,.json',className:'hidden','aria-label':'Fichier de sauvegarde',onChange:e=>{const f=e.target.files?.[0];f&&lit(f);e.target.value=''}}),
+  h('button',{key:'z',type:'button',className:'bouton',onClick:()=>surChoix('EL_IN005')},'Sans rapport d’origine'))};
+const Types=({types,icones,choisie,surChoix})=>{const[q,Q]=R().useState(''),[o,O]=R().useState(null),net=CLASSEMENT.net,mots=net(q).split(' ').filter(Boolean),F=[...new Set(types.map(t=>t.famille))],debut=!choisie&&objectifs.length>0;
  const L=mots.length?types.filter(t=>{const x=net([t.code,t.titre,t.resume,t.famille,t.mots||''].join(' '));return mots.every(m=>x.includes(m))}):null;
  const carte=t=>h('button',{key:t.code,type:'button','aria-pressed':choisie?choisie===t.code:undefined,className:'type',onClick:()=>surChoix(t.code)},h(icones[t.code]||icones.EL_IN001,{key:'i',size:24}),h('span',{key:'t'},h('b',{key:'b'},t.titre),h('span',{key:'r'},t.resume),h('small',{key:'s'},`${t.code}, ${t.points.length} points${t.ajoute?', type ajouté à valider':''}${t.atex?', et volet ATEX':''}`)));
- return h('div',{className:'types'},h(Panne,{key:'p'}),h('input',{key:'q',type:'search',className:'champ','aria-label':'Rechercher un type de mission',placeholder:'Rechercher : chantier, solaire, terre…',value:q,onChange:e=>Q(e.target.value)}),
-  L?h('div',{key:'l',className:'types-l'},L.length?L.map(carte):h('p',{},'Aucun type ne correspond. Essayez un autre mot.')):F.map(f=>h('details',{key:f,name:'famille',className:'plus',open:choisie?types.find(t=>t.code===choisie)?.famille===f:undefined},h('summary',{key:'s'},h('span',{key:'t'},f),h('span',{key:'n',className:'nb'},types.filter(t=>t.famille===f).length)),h('div',{key:'c',className:'types-l'},types.filter(t=>t.famille===f).map(carte)))))};
+ const choix=()=>{if(L)return h('div',{key:'l',className:'types-l'},L.length?L.map(carte):h('p',{},'Aucun type ne correspond. Essayez un autre mot.'));
+  if(debut&&!o)return h('div',{key:'o',className:'types-l'},objectifs.map(b=>h('button',{key:b.cle,type:'button',className:'type',onClick:()=>O(b)},h('span',{key:'t'},h('b',{key:'b'},b.title),h('span',{key:'r'},b.scope),h('small',{key:'s'},b.types.length>1?s(b.types.filter(c=>types.some(t=>t.code===c)).length,'type'):'Choisir')))));
+  if(debut)return h('div',{key:'d'},h('button',{key:'r',type:'button',className:'bouton',onClick:()=>O(null)},'Autres objectifs'),h('h2',{key:'h'},o.title),
+   h('ol',{key:'o',className:'deroule','aria-label':'Ordre de travail'},o.deroule.map(x=>h('li',{key:x},x))),
+   o.cle==='levee'?h(Levee,{key:'v',surChoix}):h('div',{key:'t',className:'types-l'},o.types.map(c=>types.find(t=>t.code===c)).filter(Boolean).map(carte)));
+  return F.map(f=>h('details',{key:f,name:'famille',className:'plus',open:choisie?types.find(t=>t.code===choisie)?.famille===f:undefined},h('summary',{key:'s'},h('span',{key:'t'},f),h('span',{key:'n',className:'nb'},types.filter(t=>t.famille===f).length)),h('div',{key:'c',className:'types-l'},types.filter(t=>t.famille===f).map(carte))))};
+ return h('div',{className:'types'},h(Panne,{key:'p'}),debut&&!o?h('h2',{key:'e'},'Que venez-vous faire ?'):null,h('input',{key:'q',type:'search',className:'champ','aria-label':'Rechercher un type de mission',placeholder:'Rechercher : chantier, solaire, terre…',value:q,onChange:e=>Q(e.target.value)}),choix())};
 
 /* ---------- Étapes et écrans ---------- */
 // e : numéro d'étape enregistré. t : titre de l'écran
