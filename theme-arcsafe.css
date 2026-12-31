@@ -1,0 +1,19 @@
+/* Identité ArcSafe de controle-atex.html : vert, noir et blanc. Remplace les couleurs de l'export d'origine, dont les noms (marine, bleu) sont conservés.
+   Les couleurs chaudes sont réservées aux badges de criticité Critique et Majeure : tout autre avertissement est en noir. */
+:root{--color-marine:#0b0f0d;--color-marine-clair:#26342d;--color-bleu:#0b6b43;--color-bleu-fonce:#074b2e;--color-bleu-pale:#dcf5e7;--color-encre:#0b0f0d;--color-gris:#3a4640;--color-trait:#9fb0a7;--color-fond:#f3f7f5;
+--color-conforme:#0a7a3f;--color-conforme-pale:#d3f4e1;--color-alerte:#0b0f0d;--color-alerte-pale:#e4eae7;--color-danger:#0b0f0d;--color-danger-pale:#e4eae7;
+--color-slate-50:#f3f7f5;--color-slate-100:#e4eae7;--color-slate-200:#d5ddd9;--color-slate-400:#64736b;--color-slate-500:#55635b;--color-slate-600:#3a4640;--color-slate-700:#26342d;
+--text-sm:.9375rem;--critique:#c4141b;--majeure:#b84a00}
+:focus-visible{outline-color:#0b6b43!important}
+.bg-marine :focus-visible,.bg-marine:focus-visible{outline-color:#fff!important}
+.crit{display:inline-block;flex:none;padding:2px 10px;border-radius:4px;font-size:.875rem;font-weight:600;white-space:nowrap;color:#fff}
+.crit-critique{background:var(--critique)}.crit-majeure{background:var(--majeure)}.crit-mineure{background:#fff;color:var(--color-encre);box-shadow:inset 0 0 0 1.5px var(--color-encre)}
+span.block.crit-mineure{background:var(--color-gris);box-shadow:none}
+.txt-critique{color:var(--critique)}.txt-majeure{color:var(--majeure)}
+/* Mission à reprendre : vert vif sur piste noire cerclée de blanc, lisible en plein soleil */
+.avance{height:20px;padding:3px;border:2px solid #fff;border-radius:10px;background:#0b0f0d}
+.avance>div{height:100%;min-width:4px;border-radius:5px;background:#3fe08f}
+.text-\[\#ffd6a5\]{color:#fff!important}
+/* Progression des listes : piste cernée, même contraste */
+.min-w-36>.h-2{height:12px;border:1.5px solid var(--color-gris);background:#fff}
+aside .bg-white{color:#0b0f0d}

@@ -1,0 +1,394 @@
+{
+ "entries": [
+  {
+   "id": "phrase-hta-001-v1",
+   "domain": "hv-installations",
+   "title": "Décharges partielles en cellule",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-001",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Signal acoustique caractéristique de décharges partielles relevé dans la cellule HTA.",
+   "action": "Faire rechercher l'origine par un essai complémentaire et programmer la remise en état hors tension.",
+   "refs_to_check": [
+    "62478"
+   ],
+   "keywords": [
+    "decharge partielle",
+    "crepitement",
+    "ultrason",
+    "cellule hta",
+    "effet corona"
+   ],
+   "points": [
+    "US001-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-002-v1",
+   "domain": "hv-installations",
+   "title": "Décharge sur tête de câble",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-002",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Décharge partielle détectée au niveau de la tête de câble HTA.",
+   "action": "Faire contrôler et reprendre la tête de câble, hors tension et consignée.",
+   "refs_to_check": [
+    "62478"
+   ],
+   "keywords": [
+    "tete de cable",
+    "boite d extremite"
+   ],
+   "points": [
+    "US001-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-003-v1",
+   "domain": "hv-installations",
+   "title": "Isolateur fissuré ou pollué",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-003",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Isolateur HTA fissuré ou présentant une pollution de surface.",
+   "action": "Nettoyer ou remplacer l'isolateur hors tension, puis refaire le contrôle.",
+   "refs_to_check": [
+    "62478",
+    "61936-1"
+   ],
+   "keywords": [
+    "isolateur",
+    "fissure",
+    "pollution"
+   ],
+   "points": [
+    "US001-07"
+   ],
+   "measures": [],
+   "visual": "Isolateur ou jeu de barres HTA"
+  },
+  {
+   "id": "phrase-hta-004-v1",
+   "domain": "hv-installations",
+   "title": "Accès aux pièces nues sous tension",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-004",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Accès non sécurisé à des pièces nues sous tension HTA.",
+   "action": "Condamner immédiatement l'accès et rétablir l'obstacle ou le verrouillage prévu.",
+   "refs_to_check": [
+    "61936-1",
+    "50110-1"
+   ],
+   "keywords": [
+    "piece nue",
+    "grillage",
+    "porte de cellule",
+    "acces libre",
+    "sous tension"
+   ],
+   "points": [
+    "US001-03"
+   ],
+   "measures": [],
+   "visual": "Cellule ou local HTA ouvert"
+  },
+  {
+   "id": "phrase-hta-005-v1",
+   "domain": "hv-installations",
+   "title": "Signalisation de danger absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-005",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Absence de signalisation de danger électrique et d'interdiction d'accès au local HTA.",
+   "action": "Mettre en place la signalisation sur chaque accès.",
+   "refs_to_check": [
+    "61936-1",
+    "50110-1"
+   ],
+   "keywords": [
+    "affiche",
+    "signalisation",
+    "panneau",
+    "pancarte"
+   ],
+   "points": [
+    "US001-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-006-v1",
+   "domain": "hv-installations",
+   "title": "Fuite de diélectrique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-006",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Fuite d'huile constatée sur le transformateur.",
+   "action": "Rechercher l'origine de la fuite, réparer et contrôler le niveau et la rétention.",
+   "refs_to_check": [
+    "60422",
+    "61936-1"
+   ],
+   "keywords": [
+    "fuite",
+    "huile",
+    "suintement",
+    "tache d huile",
+    "bac de retention"
+   ],
+   "points": [
+    "TE002-08"
+   ],
+   "measures": [],
+   "visual": "Transformateur"
+  },
+  {
+   "id": "phrase-hta-007-v1",
+   "domain": "hv-installations",
+   "title": "Dessiccateur saturé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-007",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Dessiccateur du transformateur saturé.",
+   "action": "Remplacer la charge du dessiccateur et contrôler la teneur en eau de l'huile.",
+   "refs_to_check": [
+    "60422"
+   ],
+   "keywords": [
+    "dessiccateur",
+    "silicagel"
+   ],
+   "points": [
+    "TE002-08"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-008-v1",
+   "domain": "hv-installations",
+   "title": "Tension de claquage insuffisante",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-008",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Tension de claquage de l'huile de {valeur}, hors valeur retenue ({seuil}).",
+   "action": "Faire traiter ou remplacer l'huile, puis refaire l'analyse.",
+   "refs_to_check": [
+    "60156",
+    "60422"
+   ],
+   "keywords": [
+    "claquage",
+    "rigidite dielectrique"
+   ],
+   "points": [
+    "TE002-04"
+   ],
+   "measures": [
+    "claquage"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-009-v1",
+   "domain": "hv-installations",
+   "title": "Teneur en eau élevée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-009",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Teneur en eau de l'huile de {valeur}, hors valeur retenue ({seuil}).",
+   "action": "Rechercher l'entrée d'humidité et faire traiter l'huile.",
+   "refs_to_check": [
+    "60422"
+   ],
+   "keywords": [
+    "teneur en eau",
+    "humidite"
+   ],
+   "points": [
+    "TE002-06"
+   ],
+   "measures": [
+    "eau"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-010-v1",
+   "domain": "hv-installations",
+   "title": "Protection HTA sans déclenchement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-010",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Déclenchement du disjoncteur HTA non obtenu sur action de la protection.",
+   "action": "Rétablir la chaîne de déclenchement avant remise en service et refaire l'essai.",
+   "refs_to_check": [
+    "60255"
+   ],
+   "keywords": [
+    "declenchement",
+    "relais",
+    "bobine"
+   ],
+   "points": [
+    "TE002-11",
+    "PR004-08"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-011-v1",
+   "domain": "hv-installations",
+   "title": "Réglage de relais non conforme",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-011",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Réglage du relais de protection non conforme au carnet de réglage.",
+   "action": "Faire corriger et justifier le réglage par l'étude de sélectivité.",
+   "refs_to_check": [
+    "60255"
+   ],
+   "keywords": [
+    "relais",
+    "reglage",
+    "seuil de declenchement"
+   ],
+   "points": [
+    "TE002-10",
+    "PR004-02"
+   ],
+   "measures": [
+    "relais"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-012-v1",
+   "domain": "hv-installations",
+   "title": "Consignation non réalisée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-012",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Consignation de l'équipement HTA non réalisée ou non attestée.",
+   "action": "Ne pas intervenir. Réaliser la consignation et remettre l'attestation.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "consignation",
+    "attestation",
+    "condamnation",
+    "verrouillage"
+   ],
+   "points": [
+    "TE002-02",
+    "PR004-03"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}

@@ -20,9 +20,11 @@ const proposer=(c,points,themes,max=5)=>{const t=net(c.texte),R=racines(c.texte)
  for(const h of themes){const K=h.keywords.filter(k=>contient(t,k));if(!K.length)continue;
   // Un mot-clé de plusieurs mots est plus précis ; le premier point d'une règle est le plus typique
   const n=K.reduce((a,k)=>a+(k.includes(' ')?4:3),0);h.points.forEach((id,i)=>{const s=de(id);s.score+=n+Math.max(0,1-i*.2);K.forEach(k=>s.mots.add(k));s.regles.add(h.id)})}
- return points.map(p=>{const s=de(p.id),a=communs(R,racines(p.libelle+' '+p.section)),b=Math.max(0,...(p.observations||[]).map(o=>communs(R,racines(o.constat))));
+ return points.map(p=>{const s=de(p.id),lie=c.points?.includes(p.id),a=communs(R,racines(p.libelle+' '+p.section)),b=Math.max(0,...(p.observations||[]).map(o=>communs(R,racines(o.constat))));
   s.score+=a*2+b;s.texte=a+b>0;
+  // Points de la formulation déjà choisie dans le phrasier
+  if(lie)s.score+=6;s.phrase=!!lie;
   // L'unité départage des points ; seule, elle suffit aussi à proposer
   if(c.valeur&&c.unite&&p.mesures.some(m=>m.unite===c.unite)){s.score+=4;s.unite=true}
-  return{point:p,score:s.score,mots:[...s.mots],regles:[...s.regles],unite:s.unite,texte:s.texte}}).filter(s=>s.score>=2).sort((a,b)=>b.score-a.score).slice(0,max)};
-return{proposer,observation,proche,sujets,net}})();
+  return{point:p,score:s.score,mots:[...s.mots],regles:[...s.regles],unite:s.unite,texte:s.texte,phrase:s.phrase}}).filter(s=>s.score>=2).sort((a,b)=>b.score-a.score).slice(0,max)};
+return{contient,racines,communs,proposer,observation,proche,sujets,net}})();

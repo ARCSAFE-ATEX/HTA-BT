@@ -1,0 +1,279 @@
+{
+ "entries": [
+  {
+   "id": "phrase-ter-001-v1",
+   "domain": "earthing",
+   "title": "Résistance de terre hors seuil",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-001",
+   "category": "Terre",
+   "criticality": "Critique",
+   "wording": "Résistance de la prise de terre de {valeur}, hors seuil retenu ({seuil}).",
+   "action": "Améliorer la prise de terre ou adapter la protection différentielle, puis refaire la mesure.",
+   "refs_to_check": [
+    "60364-4-41",
+    "60364-6"
+   ],
+   "keywords": [
+    "prise de terre",
+    "resistance de terre",
+    "terre trop elevee"
+   ],
+   "points": [
+    "IN001-07",
+    "IN004-06",
+    "PR003-09",
+    "PR004-06",
+    "IN005-04"
+   ],
+   "measures": [
+    "terre"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-002-v1",
+   "domain": "earthing",
+   "title": "Continuité non assurée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-002",
+   "category": "Terre",
+   "criticality": "Critique",
+   "wording": "Continuité du conducteur de protection non assurée ({valeur}, critère retenu {seuil}).",
+   "action": "Rétablir la liaison au conducteur de protection et refaire la mesure.",
+   "refs_to_check": [
+    "60364-5-54",
+    "60364-6"
+   ],
+   "keywords": [
+    "continuite",
+    "conducteur de protection"
+   ],
+   "points": [
+    "IN001-07",
+    "PR001-09",
+    "PR004-06",
+    "IN004-07",
+    "IN005-04"
+   ],
+   "measures": [
+    "continuite"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-003-v1",
+   "domain": "earthing",
+   "title": "Masse non reliée à la terre",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-003",
+   "category": "Terre",
+   "criticality": "Critique",
+   "wording": "Masse métallique accessible non reliée au conducteur de protection.",
+   "action": "Relier la masse au conducteur de protection et vérifier la continuité.",
+   "refs_to_check": [
+    "60364-4-41",
+    "60364-5-54"
+   ],
+   "keywords": [
+    "masse non reliee",
+    "non relie a la terre",
+    "absence de terre",
+    "fil de terre",
+    "vert jaune"
+   ],
+   "points": [
+    "IN001-07",
+    "IN001-10",
+    "IN004-07",
+    "PR003-10"
+   ],
+   "measures": [],
+   "visual": "Masse sans liaison de terre"
+  },
+  {
+   "id": "phrase-ter-004-v1",
+   "domain": "earthing",
+   "title": "Connexion de terre corrodée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-004",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Corrosion constatée sur une connexion ou une barrette de terre.",
+   "action": "Nettoyer ou remplacer la connexion, la protéger et contrôler la continuité.",
+   "refs_to_check": [
+    "60364-5-54"
+   ],
+   "keywords": [
+    "corrosion",
+    "corrode",
+    "rouille",
+    "oxyde",
+    "barrette"
+   ],
+   "points": [
+    "IN001-03",
+    "IN004-07"
+   ],
+   "measures": [],
+   "visual": "Connexion de terre corrodée"
+  },
+  {
+   "id": "phrase-ter-005-v1",
+   "domain": "earthing",
+   "title": "Liaison équipotentielle absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-005",
+   "category": "Terre",
+   "criticality": "Critique",
+   "wording": "Liaison équipotentielle principale absente ou interrompue.",
+   "action": "Réaliser ou rétablir la liaison et vérifier la continuité.",
+   "refs_to_check": [
+    "60364-5-54"
+   ],
+   "keywords": [
+    "liaison equipotentielle",
+    "equipotentialite"
+   ],
+   "points": [
+    "IN001-07",
+    "PR001-09",
+    "IN004-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-006-v1",
+   "domain": "earthing",
+   "title": "Barrette de terre inaccessible",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-006",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Barrette de mesure de la prise de terre absente ou inaccessible.",
+   "action": "Rendre la barrette accessible et la repérer.",
+   "refs_to_check": [
+    "60364-5-54"
+   ],
+   "keywords": [
+    "barrette de terre",
+    "barrette inaccessible",
+    "regard"
+   ],
+   "points": [
+    "IN001-07",
+    "PR003-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-007-v1",
+   "domain": "earthing",
+   "title": "Impédance de boucle trop élevée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-007",
+   "category": "Terre",
+   "criticality": "Critique",
+   "wording": "Impédance de la boucle de défaut de {valeur}, hors seuil retenu ({seuil}).",
+   "action": "Vérifier la protection, la section et la longueur du circuit, puis refaire la mesure.",
+   "refs_to_check": [
+    "60364-4-41",
+    "60364-6"
+   ],
+   "keywords": [
+    "boucle de defaut",
+    "impedance"
+   ],
+   "points": [
+    "IN004-06",
+    "IN005-04"
+   ],
+   "measures": [
+    "boucle"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-008-v1",
+   "domain": "earthing",
+   "title": "Plan de terre absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-008",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Plan du réseau de terre absent du dossier.",
+   "action": "Établir le plan du réseau de terre avec ses points de mesure.",
+   "refs_to_check": [
+    "60364-5-54",
+    "60364-6"
+   ],
+   "keywords": [
+    "plan de terre",
+    "plan de masse"
+   ],
+   "points": [
+    "IN001-01"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}

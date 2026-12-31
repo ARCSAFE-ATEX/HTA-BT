@@ -7,6 +7,19 @@ GitHub Pages serves the app from `main`, so **a push to `main` is a production r
 
 UI text and code comments are in French. Keep them so.
 
+## Standing roles
+
+Work on this project in both roles at once:
+
+- **Regulatory inspection engineer** (HTA/BT, earthing, ATEX, lightning): rigorous and
+  factual. Never invent a standard or a text. Check that reservations, thresholds and
+  ATEX markings are consistent with the risk.
+- **Application and UI/UX engineer**: modern mobile interface, high contrast, readable in
+  sunlight. Nothing may overlap the Capture button or the progress bars.
+
+ArcSafe identity: green, black and white. In `controle-atex.html`, warm colours are
+reserved for the Critique and Majeure criticality badges (`theme-arcsafe.css`).
+
 ## 1. Data architecture: JSON first
 
 - Never embed bulky PDFs, full regulatory texts or giant hardcoded tables in UI or

@@ -1,0 +1,397 @@
+{
+ "entries": [
+  {
+   "id": "phrase-fdr-001-v1",
+   "domain": "lightning",
+   "title": "ARF ou ETF absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-001",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Analyse du risque foudre ou étude technique absente ou non à jour.",
+   "action": "Faire établir ou réviser les études par un organisme compétent.",
+   "refs_to_check": [
+    "62305-2",
+    "62305-3"
+   ],
+   "keywords": [
+    "arf",
+    "etf",
+    "analyse du risque",
+    "etude technique"
+   ],
+   "points": [
+    "FO001-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-002-v1",
+   "domain": "lightning",
+   "title": "Capteur détérioré",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-002",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Dispositif de capture détérioré, déformé ou mal fixé.",
+   "action": "Remettre en état ou remplacer le dispositif selon l'étude technique.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "paratonnerre",
+    "pointe",
+    "pda",
+    "mat",
+    "capture",
+    "tordu"
+   ],
+   "points": [
+    "FO001-06",
+    "FO001-07"
+   ],
+   "measures": [],
+   "visual": "Paratonnerre ou capteur"
+  },
+  {
+   "id": "phrase-fdr-003-v1",
+   "domain": "lightning",
+   "title": "Descente interrompue",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-003",
+   "category": "Foudre",
+   "criticality": "Critique",
+   "wording": "Conducteur de descente interrompu ou continuité non assurée.",
+   "action": "Rétablir la continuité et refaire la mesure.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "descente coupee",
+    "descente interrompue",
+    "descente",
+    "conducteur coupe"
+   ],
+   "points": [
+    "FO001-11"
+   ],
+   "measures": [
+    "continuite-foudre"
+   ],
+   "visual": "Descente de foudre"
+  },
+  {
+   "id": "phrase-fdr-004-v1",
+   "domain": "lightning",
+   "title": "Descente corrodée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-004",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Corrosion constatée sur un conducteur de descente ou à son émergence.",
+   "action": "Remplacer la partie corrodée et protéger l'émergence.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "corrosion",
+    "corrode",
+    "rouille",
+    "oxyde"
+   ],
+   "points": [
+    "FO001-12",
+    "FO001-16"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-005-v1",
+   "domain": "lightning",
+   "title": "Protection mécanique basse absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-005",
+   "category": "Foudre",
+   "criticality": "Mineure",
+   "wording": "Fixation ou protection mécanique basse de la descente absente ou dégradée.",
+   "action": "Remettre en place les fixations et la protection.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "fourreau",
+    "collier",
+    "fixation",
+    "protection mecanique"
+   ],
+   "points": [
+    "FO001-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-006-v1",
+   "domain": "lightning",
+   "title": "Terre foudre hors seuil",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-006",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Résistance de la prise de terre foudre de {valeur}, hors valeur retenue ({seuil}).",
+   "action": "Rechercher la cause, améliorer la prise de terre selon l'étude et refaire la mesure.",
+   "refs_to_check": [
+    "62305-3",
+    "nfc17102"
+   ],
+   "keywords": [
+    "terre foudre",
+    "prise de terre",
+    "patte d oie",
+    "resistance de terre"
+   ],
+   "points": [
+    "FO001-17"
+   ],
+   "measures": [
+    "terre-foudre"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-007-v1",
+   "domain": "lightning",
+   "title": "Regard ou barrette inaccessible",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-007",
+   "category": "Foudre",
+   "criticality": "Mineure",
+   "wording": "Regard de visite ou barrette de coupure inaccessible.",
+   "action": "Dégager et repérer le point de mesure.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "regard",
+    "barrette"
+   ],
+   "points": [
+    "FO001-15"
+   ],
+   "measures": [],
+   "visual": "Regard ou barrette de coupure"
+  },
+  {
+   "id": "phrase-fdr-008-v1",
+   "domain": "lightning",
+   "title": "Terre foudre non interconnectée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-008",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Prise de terre foudre non interconnectée au réseau de terre général.",
+   "action": "Réaliser l'interconnexion prévue par l'étude.",
+   "refs_to_check": [
+    "62305-3",
+    "60364-5-54"
+   ],
+   "keywords": [
+    "interconnexion",
+    "non interconnecte",
+    "non relie"
+   ],
+   "points": [
+    "FO001-18"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-009-v1",
+   "domain": "lightning",
+   "title": "Distance de séparation insuffisante",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-009",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Distance de séparation de {valeur}, inférieure à la valeur de l'étude ({seuil}).",
+   "action": "Augmenter la distance ou réaliser la liaison équipotentielle prévue par l'étude.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "distance de separation"
+   ],
+   "points": [
+    "FO001-21"
+   ],
+   "measures": [
+    "separation"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-010-v1",
+   "domain": "lightning",
+   "title": "Parafoudre en fin de vie",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-010",
+   "category": "Foudre",
+   "criticality": "Critique",
+   "wording": "Parafoudre en fin de vie ou déconnecteur ouvert : protection contre les surtensions non assurée.",
+   "action": "Remplacer la cartouche ou le parafoudre et contrôler le déconnecteur.",
+   "refs_to_check": [
+    "61643-11",
+    "60364-5-53"
+   ],
+   "keywords": [
+    "voyant rouge",
+    "fin de vie",
+    "cartouche",
+    "deconnecteur",
+    "parafoudre"
+   ],
+   "points": [
+    "FO001-25",
+    "FO001-27"
+   ],
+   "measures": [],
+   "visual": "Parafoudre"
+  },
+  {
+   "id": "phrase-fdr-011-v1",
+   "domain": "lightning",
+   "title": "Câblage du parafoudre trop long",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-011",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Longueur de câblage du parafoudre de {valeur}, supérieure à la valeur retenue ({seuil}).",
+   "action": "Raccourcir les liaisons du parafoudre et de son déconnecteur.",
+   "refs_to_check": [
+    "60364-5-53"
+   ],
+   "keywords": [
+    "cablage du parafoudre",
+    "longueur de cablage"
+   ],
+   "points": [
+    "FO001-24",
+    "FO001-26"
+   ],
+   "measures": [
+    "cablage-parafoudre"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-012-v1",
+   "domain": "lightning",
+   "title": "Compteur de foudre défaillant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-012",
+   "category": "Foudre",
+   "criticality": "Mineure",
+   "wording": "Compteur de coups de foudre absent, détérioré ou illisible.",
+   "action": "Remettre le compteur en état et consigner son index.",
+   "refs_to_check": [
+    "62561",
+    "62305-3"
+   ],
+   "keywords": [
+    "compteur"
+   ],
+   "points": [
+    "FO001-19"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}

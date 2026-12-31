@@ -1,0 +1,632 @@
+{
+ "entries": [
+  {
+   "id": "phrase-bt-001-v1",
+   "domain": "lv-installations",
+   "title": "Pièces actives accessibles",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-001",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Présence de pièces nues sous tension accessibles (absence de plastron, d'obturateur ou d'écran).",
+   "action": "Mettre hors de portée immédiatement et rétablir la protection contre les contacts directs.",
+   "refs_to_check": [
+    "60364-4-41",
+    "60364-5-51"
+   ],
+   "keywords": [
+    "piece nue",
+    "partie active",
+    "plastron",
+    "fil nu",
+    "conducteur denude",
+    "contact direct",
+    "borne accessible",
+    "capot absent"
+   ],
+   "points": [
+    "IN002-02",
+    "IN001-05",
+    "IN001-03",
+    "PR003-08",
+    "IN004-01"
+   ],
+   "measures": [],
+   "visual": "Pièces actives accessibles"
+  },
+  {
+   "id": "phrase-bt-002-v1",
+   "domain": "lv-installations",
+   "title": "Enveloppe : IP non maintenu",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-002",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Degré de protection de l'enveloppe non maintenu (obturateur ou presse-étoupe absent).",
+   "action": "Obturer les ouvertures par des accessoires adaptés au degré de protection exigé.",
+   "refs_to_check": [
+    "60364-5-51"
+   ],
+   "keywords": [
+    "presse etoupe",
+    "obturateur",
+    "indice de protection",
+    "etancheite",
+    "trou"
+   ],
+   "points": [
+    "IN001-05",
+    "IN004-04",
+    "PR003-11"
+   ],
+   "measures": [],
+   "visual": "Coffret ou enveloppe ouverte"
+  },
+  {
+   "id": "phrase-bt-003-v1",
+   "domain": "lv-installations",
+   "title": "Défaut d'isolement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-003",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Résistance d'isolement de {valeur}, hors seuil retenu ({seuil}).",
+   "action": "Rechercher et éliminer le défaut d'isolement, puis refaire la mesure.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "isolement",
+    "megohm",
+    "defaut d isolement"
+   ],
+   "points": [
+    "IN001-08",
+    "PR001-08",
+    "PR004-04",
+    "IN005-04"
+   ],
+   "measures": [
+    "isolement"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-004-v1",
+   "domain": "lv-installations",
+   "title": "Isolant détérioré",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-004",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Isolant de conducteur ou de câble détérioré.",
+   "action": "Remplacer le câble ou reprendre l'isolation par un moyen adapté.",
+   "refs_to_check": [
+    "60364-5-51",
+    "60364-5-52"
+   ],
+   "keywords": [
+    "isolant",
+    "gaine",
+    "cable abime",
+    "cable denude",
+    "craquele"
+   ],
+   "points": [
+    "IN001-03"
+   ],
+   "measures": [],
+   "visual": "Câble détérioré"
+  },
+  {
+   "id": "phrase-bt-005-v1",
+   "domain": "lv-installations",
+   "title": "Traces d'échauffement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-005",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Traces d'échauffement constatées sur une connexion ou un appareil.",
+   "action": "Mettre hors tension dès que possible, reprendre la connexion et contrôler par thermographie en charge.",
+   "refs_to_check": [
+    "60364-4-42"
+   ],
+   "keywords": [
+    "echauffement",
+    "brule",
+    "noirci",
+    "fondu",
+    "carbonise",
+    "point chaud",
+    "surchauffe"
+   ],
+   "points": [
+    "IN001-06",
+    "IN003-04",
+    "TH001-04",
+    "TH001-05",
+    "TH001-07"
+   ],
+   "measures": [],
+   "visual": "Traces d'échauffement"
+  },
+  {
+   "id": "phrase-bt-006-v1",
+   "domain": "lv-installations",
+   "title": "Écart de température anormal",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-006",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Écart de température de {valeur} relevé sous charge, hors critère retenu ({seuil}).",
+   "action": "Reprendre la connexion hors tension et refaire un thermogramme sous charge comparable.",
+   "refs_to_check": [
+    "18434-1"
+   ],
+   "keywords": [
+    "thermographie",
+    "thermogramme",
+    "delta t"
+   ],
+   "points": [
+    "TH001-04",
+    "TH001-05",
+    "TH001-06",
+    "TH001-07",
+    "IN003-04"
+   ],
+   "measures": [
+    "delta-t"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-007-v1",
+   "domain": "lv-installations",
+   "title": "Protection neutralisée ou pontée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-007",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Dispositif de protection neutralisé ou ponté.",
+   "action": "Supprimer le pontage et rétablir une protection adaptée avant remise en service.",
+   "refs_to_check": [
+    "60364-4-43",
+    "60364-5-53"
+   ],
+   "keywords": [
+    "shunt",
+    "ponte",
+    "pontage",
+    "neutralise",
+    "fusible remplace"
+   ],
+   "points": [
+    "IN001-04"
+   ],
+   "measures": [],
+   "visual": "Protection pontée"
+  },
+  {
+   "id": "phrase-bt-008-v1",
+   "domain": "lv-installations",
+   "title": "Calibre inadapté à la section",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-008",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Protection contre les surintensités non adaptée à la section du conducteur.",
+   "action": "Adapter le calibre ou la section, avec note de calcul à l'appui.",
+   "refs_to_check": [
+    "60364-4-43"
+   ],
+   "keywords": [
+    "calibre",
+    "surcharge",
+    "section",
+    "disjoncteur"
+   ],
+   "points": [
+    "IN001-10",
+    "PR002-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-009-v1",
+   "domain": "lv-installations",
+   "title": "DDR défaillant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-009",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Dispositif différentiel non fonctionnel lors de l'essai.",
+   "action": "Remplacer le dispositif et refaire l'essai.",
+   "refs_to_check": [
+    "60364-6",
+    "61008-1"
+   ],
+   "keywords": [
+    "ddr",
+    "differentiel",
+    "ne declenche pas"
+   ],
+   "points": [
+    "IN001-09",
+    "IN004-02"
+   ],
+   "measures": [
+    "ddr-temps",
+    "ddr-seuil"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-010-v1",
+   "domain": "lv-installations",
+   "title": "DDR 30 mA absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-010",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Absence de protection différentielle de 30 mA au plus sur le circuit de prises concerné.",
+   "action": "Installer un DDR de 30 mA au plus sur ce circuit.",
+   "refs_to_check": [
+    "60364-4-41"
+   ],
+   "keywords": [
+    "30 ma",
+    "prise exterieure",
+    "prise de courant",
+    "socle de prise"
+   ],
+   "points": [
+    "IN004-02"
+   ],
+   "measures": [
+    "idn-30"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-011-v1",
+   "domain": "lv-installations",
+   "title": "Stockage combustible",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-011",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Stockage de matières combustibles dans le local électrique ou au voisinage immédiat des tableaux.",
+   "action": "Évacuer les matières et interdire tout stockage dans le local.",
+   "refs_to_check": [
+    "60364-4-42"
+   ],
+   "keywords": [
+    "carton",
+    "stockage",
+    "stocke",
+    "combustible",
+    "palette",
+    "papier",
+    "encombre"
+   ],
+   "points": [
+    "IN003-01"
+   ],
+   "measures": [],
+   "visual": "Stockage près des tableaux"
+  },
+  {
+   "id": "phrase-bt-012-v1",
+   "domain": "lv-installations",
+   "title": "Local ou tableau non verrouillé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-012",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Local ou tableau électrique accessible à des personnes non autorisées.",
+   "action": "Fermer à clé ou à l'outil et limiter l'accès aux personnes autorisées.",
+   "refs_to_check": [
+    "60364-4-41",
+    "60364-5-51"
+   ],
+   "keywords": [
+    "verrou",
+    "serrure",
+    "cadenas",
+    "porte ouverte",
+    "acces public"
+   ],
+   "points": [
+    "IN002-01",
+    "PR002-09"
+   ],
+   "measures": [],
+   "visual": "Porte ou local ouvert"
+  },
+  {
+   "id": "phrase-bt-013-v1",
+   "domain": "lv-installations",
+   "title": "Traversée non rebouchée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-013",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Traversée de paroi coupe-feu non rebouchée ou calfeutrement dégradé.",
+   "action": "Reboucher avec un système dont la résistance au feu est justifiée.",
+   "refs_to_check": [
+    "60364-5-52"
+   ],
+   "keywords": [
+    "coupe feu",
+    "calfeutrement",
+    "traversee",
+    "tremie",
+    "rebouchage"
+   ],
+   "points": [
+    "PR001-07",
+    "IN002-03"
+   ],
+   "measures": [],
+   "visual": "Traversée de paroi"
+  },
+  {
+   "id": "phrase-bt-014-v1",
+   "domain": "lv-installations",
+   "title": "Coupure d'urgence inopérante ou inaccessible",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-014",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Dispositif de coupure d'urgence absent, inaccessible ou non signalé.",
+   "action": "Rétablir l'accès et la signalisation, puis essayer le dispositif.",
+   "refs_to_check": [
+    "60364-5-53"
+   ],
+   "keywords": [
+    "arret d urgence",
+    "coupure d urgence",
+    "coup de poing"
+   ],
+   "points": [
+    "IN002-07",
+    "PR004-11"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-015-v1",
+   "domain": "lv-installations",
+   "title": "Éclairage de sécurité défaillant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-015",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Bloc d'éclairage de sécurité non fonctionnel.",
+   "action": "Réparer ou remplacer le bloc et refaire l'essai d'autonomie.",
+   "refs_to_check": [
+    "60364-5-56",
+    "60598-2-22"
+   ],
+   "keywords": [
+    "eclairage de securite",
+    "bloc de secours",
+    "baes",
+    "balisage"
+   ],
+   "points": [
+    "IN002-05",
+    "PR001-10"
+   ],
+   "measures": [],
+   "visual": "Éclairage de sécurité"
+  },
+  {
+   "id": "phrase-bt-016-v1",
+   "domain": "lv-installations",
+   "title": "Repérage incomplet",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-016",
+   "category": "BT",
+   "criticality": "Mineure",
+   "wording": "Repérage des circuits, conducteurs ou appareils absent ou incomplet.",
+   "action": "Compléter le repérage en cohérence avec le schéma.",
+   "refs_to_check": [
+    "60364-5-51"
+   ],
+   "keywords": [
+    "reperage",
+    "repere",
+    "etiquette",
+    "non identifie"
+   ],
+   "points": [
+    "PR003-06",
+    "PR004-07",
+    "IN001-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-017-v1",
+   "domain": "lv-installations",
+   "title": "Schéma absent ou non à jour",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-017",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Schéma unifilaire absent ou non représentatif de l'installation.",
+   "action": "Établir ou mettre à jour le schéma et l'afficher sur place.",
+   "refs_to_check": [
+    "60364-5-51",
+    "60364-6"
+   ],
+   "keywords": [
+    "schema",
+    "plan absent",
+    "plan non a jour",
+    "documentation"
+   ],
+   "points": [
+    "IN001-01",
+    "PR001-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-018-v1",
+   "domain": "lv-installations",
+   "title": "Empoussièrement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-018",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Empoussièrement excessif du matériel électrique.",
+   "action": "Nettoyer hors tension et adapter la fréquence d'entretien.",
+   "refs_to_check": [
+    "60364-4-42"
+   ],
+   "keywords": [
+    "poussiere",
+    "encrassement",
+    "empoussierement"
+   ],
+   "points": [
+    "IN003-03"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}
