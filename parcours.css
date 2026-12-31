@@ -77,3 +77,6 @@ header:has(>.titre-m){column-gap:8px}.titre-m~span{font-size:.9375rem}.titre-m~.
 @media print{.lateral{display:block}}
 /* Petit téléphone : menu et marges resserrés, rien ne dépasse */
 @media(max-width:23.99rem){.lateral{grid-template-columns:4.5rem minmax(0,1fr)}main{padding-inline:10px!important}.rail-e{font-size:.6875rem}.bloc,.plus,.panneau,.types,.types-l{min-width:0}.champ,select,textarea,input{max-width:100%}.bloc{padding:8px}}
+/* Contrôles : progression et prochain point */
+.prog{display:grid;gap:10px;margin-bottom:16px}.prog p{margin:0}
+.barre{height:12px;overflow:hidden;border:1px solid var(--color-marine);border-radius:6px;background:#fff}.barre i{display:block;height:100%;background:var(--color-bleu)}
