@@ -392,6 +392,303 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-fdr-013-v1",
+   "domain": "lightning",
+   "title": "Essai de la tête de PDA",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-013",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Essai fonctionnel de la tête de paratonnerre à dispositif d'amorçage non réalisé ou non concluant.",
+   "action": "Faire réaliser l'essai selon la notice du fabricant et consigner le résultat.",
+   "refs_to_check": [
+    "nfc17102",
+    "62305-3"
+   ],
+   "keywords": [
+    "pda",
+    "tete active",
+    "essai de la pointe",
+    "dispositif d amorcage"
+   ],
+   "points": [
+    "FO001-08"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-014-v1",
+   "domain": "lightning",
+   "title": "Nombre de descentes",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-014",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Nombre ou cheminement des descentes non conforme à l'étude technique.",
+   "action": "Mettre le nombre et le cheminement en cohérence avec l'étude technique.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "nombre de descentes",
+    "descente manquante",
+    "cheminement"
+   ],
+   "points": [
+    "FO001-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-015-v1",
+   "domain": "lightning",
+   "title": "Signalétique foudre absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-015",
+   "category": "Foudre",
+   "criticality": "Mineure",
+   "wording": "Signalétique de danger foudre absente au pied des descentes.",
+   "action": "Poser la signalétique prévue au pied des descentes et aux accès.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "signalisation foudre",
+    "panneau",
+    "pictogramme",
+    "descente"
+   ],
+   "points": [
+    "FO001-14"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-016-v1",
+   "domain": "lightning",
+   "title": "Liaison équipotentielle extérieure",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-016",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Liaison équipotentielle extérieure absente, déconnectée ou dégradée.",
+   "action": "Rétablir la liaison selon l'étude et contrôler la continuité.",
+   "refs_to_check": [
+    "62305-3"
+   ],
+   "keywords": [
+    "liaison exterieure",
+    "equipotentialite exterieure",
+    "structure",
+    "canalisation"
+   ],
+   "points": [
+    "FO001-20"
+   ],
+   "measures": [
+    "equipotentielle"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-017-v1",
+   "domain": "lightning",
+   "title": "Écrans et blindages non repris",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-017",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Écrans ou blindages de câbles non mis à la terre aux extrémités prévues.",
+   "action": "Reprendre la mise à la terre des écrans selon l'étude.",
+   "refs_to_check": [
+    "62305-4"
+   ],
+   "keywords": [
+    "ecran",
+    "blindage",
+    "tresse",
+    "mise a la terre des ecrans"
+   ],
+   "points": [
+    "FO001-22"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-018-v1",
+   "domain": "lightning",
+   "title": "Parafoudre de communication",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-018",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Protection contre les surtensions des réseaux de communication ou de sécurité absente ou en fin de vie.",
+   "action": "Installer ou remplacer la protection adaptée et vérifier son raccordement.",
+   "refs_to_check": [
+    "61643-21",
+    "61643-22"
+   ],
+   "keywords": [
+    "parafoudre communication",
+    "reseau telephonique",
+    "ligne de donnees",
+    "courant faible",
+    "alarme"
+   ],
+   "points": [
+    "FO001-26",
+    "FO001-27"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-019-v1",
+   "domain": "lightning",
+   "title": "Mesures en période orageuse",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-019",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Mesures de prévention en période orageuse non définies ou non appliquées.",
+   "action": "Définir les mesures et les faire connaître du personnel concerné.",
+   "refs_to_check": [
+    "62305-2",
+    "local"
+   ],
+   "keywords": [
+    "orage",
+    "alerte orage",
+    "consigne orage",
+    "arret des travaux",
+    "prevention"
+   ],
+   "points": [
+    "FO001-28"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-020-v1",
+   "domain": "lightning",
+   "title": "ARF non réexaminée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-020",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Analyse du risque foudre non réexaminée après une modification du site.",
+   "action": "Faire réviser l'analyse et l'étude technique par un organisme compétent.",
+   "refs_to_check": [
+    "62305-2",
+    "62305-3"
+   ],
+   "keywords": [
+    "arf",
+    "modification du site",
+    "nouveau batiment",
+    "extension"
+   ],
+   "points": [
+    "FO001-01",
+    "FO001-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-fdr-021-v1",
+   "domain": "lightning",
+   "title": "Liaisons équipotentielles internes",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "FDR-021",
+   "category": "Foudre",
+   "criticality": "Majeure",
+   "wording": "Continuité des liaisons équipotentielles internes non assurée.",
+   "action": "Rétablir les liaisons et refaire la mesure de continuité.",
+   "refs_to_check": [
+    "62305-3",
+    "62305-4"
+   ],
+   "keywords": [
+    "equipotentielle interne",
+    "continuite interne",
+    "liaison"
+   ],
+   "points": [
+    "FO001-23"
+   ],
+   "measures": [],
+   "visual": null
   }
  ]
 }

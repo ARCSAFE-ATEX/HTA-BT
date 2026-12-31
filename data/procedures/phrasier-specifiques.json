@@ -1,0 +1,706 @@
+{
+ "entries": [
+  {
+   "id": "phrase-spe-001-v1",
+   "domain": "special-installations",
+   "title": "Coffret de chantier ouvert",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-001",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Coffret de chantier ouvert, détérioré ou non fixé.",
+   "action": "Remplacer ou réparer le coffret, le fermer et le fixer.",
+   "refs_to_check": [
+    "60364-7-704",
+    "60364-5-51"
+   ],
+   "keywords": [
+    "coffret de chantier",
+    "coffret ouvert",
+    "coffret non fixe",
+    "tableau de chantier"
+   ],
+   "points": [
+    "CH-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-002-v1",
+   "domain": "special-installations",
+   "title": "Prise de chantier sans différentiel",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-002",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Prise de chantier sans protection différentielle de 30 mA au plus.",
+   "action": "Installer la protection différentielle sur le circuit de prises.",
+   "refs_to_check": [
+    "60364-7-704",
+    "60364-4-41"
+   ],
+   "keywords": [
+    "prise de chantier",
+    "prise sans differentiel",
+    "rallonge",
+    "socle chantier"
+   ],
+   "points": [
+    "CH-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-003-v1",
+   "domain": "special-installations",
+   "title": "Coupure d’urgence de chantier",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-003",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Coupure générale ou coupure d'urgence du chantier absente, inaccessible ou non repérée.",
+   "action": "Installer ou signaler la coupure et la rendre accessible.",
+   "refs_to_check": [
+    "60364-7-704",
+    "60364-5-53"
+   ],
+   "keywords": [
+    "coupure d urgence chantier",
+    "arret d urgence",
+    "coupure generale"
+   ],
+   "points": [
+    "CH-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-004-v1",
+   "domain": "special-installations",
+   "title": "Rallonge ou outillage inadapté",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-004",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Rallonge ou outil portatif inadapté aux conditions extérieures du chantier.",
+   "action": "Remplacer par un matériel adapté à l'extérieur et en bon état.",
+   "refs_to_check": [
+    "60364-7-704"
+   ],
+   "keywords": [
+    "rallonge",
+    "outil portatif",
+    "eclairage de chantier",
+    "baladeuse",
+    "exterieur"
+   ],
+   "points": [
+    "CH-05",
+    "CH-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-005-v1",
+   "domain": "special-installations",
+   "title": "Groupe de chantier non relié à la terre",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-005",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Groupe électrogène de chantier sans liaison à la terre ou sans protection adaptée.",
+   "action": "Réaliser la liaison à la terre et la protection contre les contacts indirects adaptées au groupe.",
+   "refs_to_check": [
+    "60364-7-704",
+    "60364-5-54"
+   ],
+   "keywords": [
+    "groupe electrogene",
+    "generateur",
+    "groupe sans terre",
+    "mise a la terre du groupe"
+   ],
+   "points": [
+    "CH-07",
+    "SE-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-006-v1",
+   "domain": "special-installations",
+   "title": "Ligne ou réseau voisin non identifié",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-006",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Ligne aérienne ou réseau enterré à proximité des travaux non identifié ou non signalé.",
+   "action": "Identifier et signaler les réseaux, puis définir les distances de sécurité avant reprise.",
+   "refs_to_check": [
+    "60364-7-704",
+    "local"
+   ],
+   "keywords": [
+    "ligne aerienne",
+    "reseau enterre",
+    "distance de securite",
+    "engin",
+    "grue"
+   ],
+   "points": [
+    "CH-08"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-007-v1",
+   "domain": "special-installations",
+   "title": "Module ou câble photovoltaïque endommagé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-007",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Module photovoltaïque fissuré ou câble du champ endommagé ou mal protégé.",
+   "action": "Remplacer l'élément et protéger les cheminements.",
+   "refs_to_check": [
+    "60364-7-712"
+   ],
+   "keywords": [
+    "module fissure",
+    "casse",
+    "cable pv",
+    "panneau solaire",
+    "photovoltaique"
+   ],
+   "points": [
+    "PV-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-008-v1",
+   "domain": "special-installations",
+   "title": "Isolement du champ photovoltaïque",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-008",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Résistance d'isolement du champ de {valeur}, hors seuil retenu ({seuil}).",
+   "action": "Localiser la chaîne ou le câble en défaut et le remettre en état avant remise en service.",
+   "refs_to_check": [
+    "62446-1",
+    "60364-7-712"
+   ],
+   "keywords": [
+    "isolement pv",
+    "defaut d isolement champ",
+    "chaine",
+    "defaut de terre pv"
+   ],
+   "points": [
+    "PV-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-009-v1",
+   "domain": "special-installations",
+   "title": "Polarité ou tension de chaîne",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-009",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Polarité inversée ou tension de chaîne incohérente avec le dossier.",
+   "action": "Corriger le câblage et refaire le relevé des tensions.",
+   "refs_to_check": [
+    "62446-1"
+   ],
+   "keywords": [
+    "polarite",
+    "inversion",
+    "tension de chaine",
+    "voc"
+   ],
+   "points": [
+    "PV-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-010-v1",
+   "domain": "special-installations",
+   "title": "Coupure en courant continu",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-010",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Coupure en courant continu absente, inaccessible ou non repérée.",
+   "action": "Installer ou repérer la coupure à l'endroit prévu.",
+   "refs_to_check": [
+    "60364-7-712"
+   ],
+   "keywords": [
+    "coupure dc",
+    "sectionneur dc",
+    "courant continu",
+    "coupure pv"
+   ],
+   "points": [
+    "PV-04",
+    "PV-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-011-v1",
+   "domain": "special-installations",
+   "title": "Mise à la terre des structures PV",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-011",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Mise à la terre ou équipotentialité des structures et cadres du champ non assurée.",
+   "action": "Réaliser les liaisons et vérifier la continuité.",
+   "refs_to_check": [
+    "60364-7-712",
+    "60364-5-54"
+   ],
+   "keywords": [
+    "structure",
+    "cadre",
+    "equipotentialite",
+    "terre du champ",
+    "rail",
+    "toiture"
+   ],
+   "points": [
+    "PV-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-012-v1",
+   "domain": "special-installations",
+   "title": "Onduleur ou découplage",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-012",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Onduleur, protection de découplage ou parafoudres du champ non en service ou non vérifiés.",
+   "action": "Remettre les protections en service et justifier les réglages.",
+   "refs_to_check": [
+    "60364-7-712",
+    "61643-11"
+   ],
+   "keywords": [
+    "onduleur",
+    "decouplage",
+    "protection de decouplage",
+    "parafoudre pv"
+   ],
+   "points": [
+    "PV-08"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-013-v1",
+   "domain": "special-installations",
+   "title": "Circuit de borne non dédié",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-013",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Point de charge non alimenté par un circuit dédié ou circuit non dimensionné pour la charge.",
+   "action": "Réaliser un circuit dédié, dimensionné et protégé.",
+   "refs_to_check": [
+    "60364-7-722"
+   ],
+   "keywords": [
+    "borne de recharge",
+    "circuit dedie",
+    "dimensionnement borne"
+   ],
+   "points": [
+    "VE-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-014-v1",
+   "domain": "special-installations",
+   "title": "Protection différentielle de borne",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-014",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Protection différentielle d'une borne de recharge inadaptée ou absente.",
+   "action": "Installer une protection adaptée, défauts en courant continu compris, selon la notice du fabricant.",
+   "refs_to_check": [
+    "60364-7-722",
+    "61008-1"
+   ],
+   "keywords": [
+    "borne",
+    "defaut continu",
+    "differentiel de borne",
+    "type b",
+    "detection"
+   ],
+   "points": [
+    "VE-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-015-v1",
+   "domain": "special-installations",
+   "title": "Essai de charge non réalisé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-015",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Essai de charge ou au simulateur non réalisé sur le point de charge.",
+   "action": "Réaliser l'essai et consigner son résultat.",
+   "refs_to_check": [
+    "60364-7-722"
+   ],
+   "keywords": [
+    "essai de charge",
+    "simulateur",
+    "test borne"
+   ],
+   "points": [
+    "VE-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-016-v1",
+   "domain": "special-installations",
+   "title": "Autonomie non vérifiée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-016",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Autonomie de la source de remplacement non vérifiée par un essai en charge.",
+   "action": "Réaliser l'essai en charge et consigner la durée obtenue.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "autonomie",
+    "essai en charge",
+    "groupe",
+    "onduleur",
+    "batterie"
+   ],
+   "points": [
+    "SE-04",
+    "PR001-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-017-v1",
+   "domain": "special-installations",
+   "title": "Carburant ou rétention du groupe",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-017",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Fuite de carburant ou rétention absente sous le groupe électrogène.",
+   "action": "Supprimer la fuite, mettre en place la rétention et nettoyer.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "carburant",
+    "gasoil",
+    "fuite",
+    "retention",
+    "groupe electrogene"
+   ],
+   "points": [
+    "SE-02",
+    "SE-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-018-v1",
+   "domain": "special-installations",
+   "title": "Local de source non ventilé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-018",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Local de la source ou des batteries non ventilé, échappement non évacué.",
+   "action": "Rétablir la ventilation et l'évacuation de l'échappement avant utilisation.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "echappement",
+    "gaz",
+    "ventilation",
+    "hydrogene",
+    "batterie",
+    "local ferme"
+   ],
+   "points": [
+    "SE-01",
+    "SE-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-019-v1",
+   "domain": "special-installations",
+   "title": "Verrouillage de cellule défaillant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-019",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Verrouillage mécanique ou à clés de la cellule HTA défaillant.",
+   "action": "Remettre en état et essayer les verrouillages avant toute manœuvre.",
+   "refs_to_check": [
+    "61936-1",
+    "50110-1"
+   ],
+   "keywords": [
+    "verrouillage",
+    "serrure",
+    "clef",
+    "interverrouillage",
+    "cellule hta",
+    "manoeuvre"
+   ],
+   "points": [
+    "PO-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-020-v1",
+   "domain": "special-installations",
+   "title": "Rétention du transformateur obstruée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-020",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Rétention du diélectrique obstruée, insuffisante ou encombrée.",
+   "action": "Dégager la rétention et vérifier sa capacité.",
+   "refs_to_check": [
+    "60422",
+    "61936-1"
+   ],
+   "keywords": [
+    "retention",
+    "bac",
+    "huile",
+    "fosse",
+    "transformateur"
+   ],
+   "points": [
+    "PO-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-021-v1",
+   "domain": "special-installations",
+   "title": "Poste non fermé ou non signalé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-021",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Poste non fermé à clé, ou accès et dangers non signalés.",
+   "action": "Fermer le poste et poser la signalisation sur chaque accès.",
+   "refs_to_check": [
+    "61936-1",
+    "50110-1"
+   ],
+   "keywords": [
+    "poste",
+    "porte",
+    "cle",
+    "acces",
+    "danger",
+    "affichage"
+   ],
+   "points": [
+    "PO-01"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}

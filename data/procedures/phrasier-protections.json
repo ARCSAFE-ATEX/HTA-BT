@@ -1,0 +1,646 @@
+{
+ "entries": [
+  {
+   "id": "phrase-pro-001-v1",
+   "domain": "lv-installations",
+   "title": "Pouvoir de coupure insuffisant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-001",
+   "category": "Protections",
+   "criticality": "Critique",
+   "wording": "Pouvoir de coupure de l'appareil inférieur au courant de court-circuit présumé au point d'installation.",
+   "action": "Remplacer l'appareil ou ajouter une protection amont adaptée, avec justification par le calcul.",
+   "refs_to_check": [
+    "60909",
+    "61439-1"
+   ],
+   "keywords": [
+    "pouvoir de coupure",
+    "court circuit",
+    "icc",
+    "icu",
+    "ik"
+   ],
+   "points": [
+    "PR002-04",
+    "PR004-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-002-v1",
+   "domain": "lv-installations",
+   "title": "Sélectivité non justifiée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-002",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Sélectivité des protections non justifiée entre les appareils amont et aval.",
+   "action": "Établir l'étude de sélectivité et ajuster les réglages ou les calibres.",
+   "refs_to_check": [
+    "60364-5-53",
+    "60255"
+   ],
+   "keywords": [
+    "selectivite",
+    "declenchement intempestif",
+    "coordination des protections"
+   ],
+   "points": [
+    "PR002-07",
+    "TE002-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-003-v1",
+   "domain": "lv-installations",
+   "title": "Chute de tension non justifiée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-003",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Chute de tension non calculée ou supérieure à la valeur retenue par l'étude.",
+   "action": "Revoir la section ou la longueur du circuit, avec note de calcul.",
+   "refs_to_check": [
+    "60364-5-52"
+   ],
+   "keywords": [
+    "chute de tension",
+    "section trop faible",
+    "longueur excessive"
+   ],
+   "points": [
+    "PR002-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-004-v1",
+   "domain": "lv-installations",
+   "title": "Section inadaptée au courant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-004",
+   "category": "Protections",
+   "criticality": "Critique",
+   "wording": "Section du conducteur inadaptée au courant d'emploi ou à son mode de pose.",
+   "action": "Augmenter la section ou modifier la pose, avec note de calcul à l'appui.",
+   "refs_to_check": [
+    "60364-5-52",
+    "60364-4-43"
+   ],
+   "keywords": [
+    "section",
+    "courant admissible",
+    "cable sous dimensionne",
+    "echauffement du cable"
+   ],
+   "points": [
+    "PR002-05",
+    "IN001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-005-v1",
+   "domain": "lv-installations",
+   "title": "Court-circuit non protégé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-005",
+   "category": "Protections",
+   "criticality": "Critique",
+   "wording": "Protection contre les courts-circuits absente ou inadaptée sur un circuit.",
+   "action": "Installer une protection adaptée avant remise en service.",
+   "refs_to_check": [
+    "60364-4-43"
+   ],
+   "keywords": [
+    "court circuit",
+    "sans protection",
+    "pas de disjoncteur",
+    "pas de fusible"
+   ],
+   "points": [
+    "IN001-04",
+    "IN001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-006-v1",
+   "domain": "lv-installations",
+   "title": "Schéma de liaison à la terre non identifié",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-006",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Schéma des liaisons à la terre non identifié ou incohérent avec les protections installées.",
+   "action": "Identifier le schéma et adapter les protections en conséquence.",
+   "refs_to_check": [
+    "60364-4-41"
+   ],
+   "keywords": [
+    "regime de neutre",
+    "tt",
+    "tn",
+    "it",
+    "schema de liaison a la terre"
+   ],
+   "points": [
+    "PR002-08",
+    "PR003-10",
+    "IN004-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-007-v1",
+   "domain": "lv-installations",
+   "title": "DDR de type inadapté",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-007",
+   "category": "Protections",
+   "criticality": "Critique",
+   "wording": "Dispositif différentiel de type inadapté à la nature du courant de défaut possible.",
+   "action": "Remplacer par un dispositif de type adapté aux charges alimentées.",
+   "refs_to_check": [
+    "61008-1",
+    "60364-4-41"
+   ],
+   "keywords": [
+    "type a",
+    "type b",
+    "courant continu",
+    "defaut continu",
+    "differentiel inadapte"
+   ],
+   "points": [
+    "VE-02",
+    "IN004-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-008-v1",
+   "domain": "lv-installations",
+   "title": "Parafoudre BT absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-008",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Parafoudre absent alors que sa présence est prévue par l'étude ou par le dossier.",
+   "action": "Installer un parafoudre adapté et son déconnecteur, câblage court.",
+   "refs_to_check": [
+    "61643-11",
+    "60364-5-53"
+   ],
+   "keywords": [
+    "parafoudre absent",
+    "surtension",
+    "pas de parafoudre"
+   ],
+   "points": [
+    "FO001-24",
+    "PV-08"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-009-v1",
+   "domain": "lv-installations",
+   "title": "Sectionnement absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-009",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Dispositif de sectionnement absent ou inaccessible pour l'intervention.",
+   "action": "Installer ou rendre accessible un dispositif de sectionnement repéré.",
+   "refs_to_check": [
+    "60364-5-53"
+   ],
+   "keywords": [
+    "sectionnement",
+    "sectionneur",
+    "coupure pour intervention",
+    "isoler"
+   ],
+   "points": [
+    "IN002-07",
+    "PV-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-010-v1",
+   "domain": "lv-installations",
+   "title": "Intensité proche du calibre",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-010",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Intensité relevée de {valeur}, proche ou supérieure au calibre de la protection ({seuil}).",
+   "action": "Délester le circuit ou revoir la protection et la section, puis refaire le relevé.",
+   "refs_to_check": [
+    "60364-4-43"
+   ],
+   "keywords": [
+    "surcharge",
+    "intensite elevee",
+    "proche du calibre",
+    "charge elevee"
+   ],
+   "points": [
+    "IN003-04",
+    "TH001-08"
+   ],
+   "measures": [
+    "charge"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-011-v1",
+   "domain": "lv-installations",
+   "title": "Déséquilibre des phases",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-011",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Déséquilibre des courants entre phases de {valeur}, hors critère retenu ({seuil}).",
+   "action": "Rééquilibrer les charges entre les phases puis refaire le relevé.",
+   "refs_to_check": [
+    "61000-4-30"
+   ],
+   "keywords": [
+    "desequilibre",
+    "phases",
+    "repartition des charges"
+   ],
+   "points": [
+    "TH001-08",
+    "TE001-08"
+   ],
+   "measures": [
+    "desequilibre"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-012-v1",
+   "domain": "lv-installations",
+   "title": "Tension hors plage",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-012",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Tension relevée de {valeur}, hors plage retenue ({seuil}).",
+   "action": "Rechercher la cause côté réseau ou installation, puis refaire l'enregistrement.",
+   "refs_to_check": [
+    "61000-4-30"
+   ],
+   "keywords": [
+    "tension basse",
+    "tension haute",
+    "variation de tension",
+    "hors plage"
+   ],
+   "points": [
+    "TE001-04"
+   ],
+   "measures": [
+    "tension"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-013-v1",
+   "domain": "lv-installations",
+   "title": "Distorsion harmonique élevée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-013",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Distorsion harmonique de {valeur}, hors critère retenu ({seuil}).",
+   "action": "Identifier les charges perturbatrices et étudier un filtrage.",
+   "refs_to_check": [
+    "61000-4-7",
+    "61000"
+   ],
+   "keywords": [
+    "harmoniques",
+    "thd",
+    "distorsion",
+    "variateur",
+    "onduleur"
+   ],
+   "points": [
+    "TE001-06"
+   ],
+   "measures": [
+    "thd"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-014-v1",
+   "domain": "lv-installations",
+   "title": "Papillotement élevé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-014",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Indice de papillotement de {valeur}, hors critère retenu ({seuil}).",
+   "action": "Identifier la charge fluctuante et étudier une réduction du papillotement.",
+   "refs_to_check": [
+    "61000-4-15"
+   ],
+   "keywords": [
+    "flicker",
+    "papillotement",
+    "plt",
+    "scintillement"
+   ],
+   "points": [
+    "TE001-07"
+   ],
+   "measures": [
+    "plt"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-015-v1",
+   "domain": "lv-installations",
+   "title": "Creux ou coupure de tension",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-015",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Creux de tension ou microcoupure relevé pendant la période d'enregistrement.",
+   "action": "Rechercher l'origine et vérifier la tenue des équipements sensibles.",
+   "refs_to_check": [
+    "61000-4-30"
+   ],
+   "keywords": [
+    "creux de tension",
+    "microcoupure",
+    "coupure breve",
+    "surtension transitoire"
+   ],
+   "points": [
+    "TE001-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-016-v1",
+   "domain": "lv-installations",
+   "title": "Fréquence hors plage",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-016",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Fréquence relevée de {valeur}, hors plage retenue ({seuil}).",
+   "action": "Rechercher la source, en particulier en fonctionnement sur groupe, puis refaire le relevé.",
+   "refs_to_check": [
+    "61000-4-30"
+   ],
+   "keywords": [
+    "frequence",
+    "groupe electrogene",
+    "derive de frequence"
+   ],
+   "points": [
+    "TE001-08"
+   ],
+   "measures": [
+    "frequence"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-017-v1",
+   "domain": "lv-installations",
+   "title": "Courant de fuite élevé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-017",
+   "category": "Protections",
+   "criticality": "Majeure",
+   "wording": "Courant de fuite de {valeur}, hors critère retenu ({seuil}).",
+   "action": "Rechercher le circuit ou l'équipement à l'origine du courant de fuite et le corriger.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "courant de fuite",
+    "fuite a la terre",
+    "fuite"
+   ],
+   "points": [
+    "IN001-08"
+   ],
+   "measures": [
+    "fuite"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-018-v1",
+   "domain": "lv-installations",
+   "title": "Transfert de source en échec",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-018",
+   "category": "Protections",
+   "criticality": "Critique",
+   "wording": "Basculement entre sources non réalisé ou incomplet lors de l'essai.",
+   "action": "Corriger l'automatisme ou le verrouillage et refaire l'essai de transfert.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "transfert de source",
+    "basculement",
+    "inverseur",
+    "commutation"
+   ],
+   "points": [
+    "PR004-10",
+    "PR001-04",
+    "SE-04"
+   ],
+   "measures": [
+    "transfert"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-pro-019-v1",
+   "domain": "lv-installations",
+   "title": "Tenue diélectrique insuffisante",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRO-019",
+   "category": "Protections",
+   "criticality": "Critique",
+   "wording": "Essai de tenue diélectrique non satisfaisant ({valeur}, critère retenu {seuil}).",
+   "action": "Rechercher la zone défectueuse, la remettre en état puis refaire l'essai.",
+   "refs_to_check": [
+    "61936-1"
+   ],
+   "keywords": [
+    "tenue dielectrique",
+    "tension appliquee",
+    "claquage a l essai"
+   ],
+   "points": [
+    "PR004-05"
+   ],
+   "measures": [
+    "tenue"
+   ],
+   "visual": null
+  }
+ ]
+}

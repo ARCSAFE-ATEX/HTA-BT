@@ -1,0 +1,516 @@
+{
+ "entries": [
+  {
+   "id": "phrase-dos-001-v1",
+   "domain": "lv-installations",
+   "title": "Dossier technique incomplet",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-001",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Dossier technique incomplet : des schémas, plans ou notes de calcul manquent.",
+   "action": "Compléter le dossier et le remettre au vérificateur avant la clôture du contrôle.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "dossier",
+    "dossier incomplet",
+    "documentation",
+    "schema manquant",
+    "note de calcul absente",
+    "plans manquants"
+   ],
+   "points": [
+    "IN001-01",
+    "PR001-01",
+    "PR003-01",
+    "VI-01",
+    "PV-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-002-v1",
+   "domain": "lv-installations",
+   "title": "Plans non conformes à l’exécuté",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-002",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Plans ou schémas non conformes à l'installation exécutée.",
+   "action": "Mettre à jour les plans « tels que construits » et les remettre au client.",
+   "refs_to_check": [
+    "60364-6",
+    "60364-5-51"
+   ],
+   "keywords": [
+    "plan non a jour",
+    "tel que construit",
+    "plan different",
+    "ecart plan",
+    "as built",
+    "ifc"
+   ],
+   "points": [
+    "PR001-02",
+    "PR003-01",
+    "VI-01",
+    "IN001-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-003-v1",
+   "domain": "lv-installations",
+   "title": "Note de calcul absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-003",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Note de calcul justifiant le dimensionnement absente du dossier.",
+   "action": "Fournir la note de calcul signée par son auteur ou refaire le dimensionnement.",
+   "refs_to_check": [
+    "60364-5-52",
+    "60364-4-43"
+   ],
+   "keywords": [
+    "note de calcul",
+    "calcul absent",
+    "dimensionnement non justifie"
+   ],
+   "points": [
+    "PR002-04",
+    "PR002-05",
+    "PR002-06",
+    "IN001-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-004-v1",
+   "domain": "lv-installations",
+   "title": "Bilan de puissance non justifié",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-004",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Bilan de puissance absent ou non justifié.",
+   "action": "Établir le bilan de puissance avec ses hypothèses de foisonnement.",
+   "refs_to_check": [
+    "60364-5-52"
+   ],
+   "keywords": [
+    "bilan de puissance",
+    "puissance installee",
+    "foisonnement"
+   ],
+   "points": [
+    "PR002-01",
+    "PR002-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-005-v1",
+   "domain": "lv-installations",
+   "title": "Rapport précédent non fourni",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-005",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Rapport de la vérification précédente non fourni.",
+   "action": "Remettre le rapport précédent pour permettre le suivi des réserves.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "rapport precedent",
+    "ancien rapport",
+    "rapport initial"
+   ],
+   "points": [
+    "IN001-01",
+    "IN001-11",
+    "IN005-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-006-v1",
+   "domain": "lv-installations",
+   "title": "Réserves antérieures non soldées",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-006",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Réserves du rapport précédent non soldées ou sans justificatif de correction.",
+   "action": "Fournir les justificatifs des corrections ou planifier leur réalisation.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "reserve ancienne",
+    "reserve non levee",
+    "correction non justifiee",
+    "justificatif"
+   ],
+   "points": [
+    "IN001-11",
+    "IN005-02",
+    "IN005-03",
+    "PR004-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-007-v1",
+   "domain": "lv-installations",
+   "title": "Carnet de réglage absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-007",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Carnet de réglage des protections absent ou non validé.",
+   "action": "Établir le carnet de réglage et le faire valider par le responsable de l'étude.",
+   "refs_to_check": [
+    "60255",
+    "60364-4-43"
+   ],
+   "keywords": [
+    "carnet de reglage",
+    "reglage protections",
+    "plan de protection"
+   ],
+   "points": [
+    "PR004-02",
+    "TE002-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-008-v1",
+   "domain": "lv-installations",
+   "title": "Protocole d’essais non approuvé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-008",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Protocole d'essais non approuvé ou non communiqué avant les essais.",
+   "action": "Faire approuver le protocole avant de réaliser les essais.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "protocole d essais",
+    "fat",
+    "sat",
+    "essais non programmes"
+   ],
+   "points": [
+    "PR004-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-009-v1",
+   "domain": "lv-installations",
+   "title": "Fiches techniques ou certificats absents",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-009",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Fiches techniques ou certificats de conformité des matériels absents.",
+   "action": "Fournir les fiches techniques et certificats des matériels installés.",
+   "refs_to_check": [
+    "60364-5-51"
+   ],
+   "keywords": [
+    "fiche technique",
+    "certificat",
+    "declaration de conformite",
+    "materiel non approuve"
+   ],
+   "points": [
+    "PR003-02",
+    "PR001-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-010-v1",
+   "domain": "lv-installations",
+   "title": "Mesures non consignées",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-010",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Méthode, conditions et appareil de mesure non consignés avec les résultats.",
+   "action": "Joindre la méthode, les conditions de sol ou de charge et l'identification de l'appareil.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "methode de mesure",
+    "conditions de mesure",
+    "appareil de mesure",
+    "releve"
+   ],
+   "points": [
+    "TR-04",
+    "TH001-03",
+    "TE001-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-011-v1",
+   "domain": "lv-installations",
+   "title": "Étalonnage de l’appareil de mesure",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-011",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Validité de l'étalonnage de l'appareil de mesure non justifiée.",
+   "action": "Joindre le certificat d'étalonnage en cours de validité ou refaire les mesures avec un appareil étalonné.",
+   "refs_to_check": [
+    "60364-6",
+    "61000-4-30"
+   ],
+   "keywords": [
+    "etalonnage",
+    "calibration",
+    "appareil perime",
+    "certificat etalonnage"
+   ],
+   "points": [
+    "TR-04",
+    "TE001-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-012-v1",
+   "domain": "lv-installations",
+   "title": "Registre de vérifications",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-012",
+   "category": "Dossier",
+   "criticality": "Mineure",
+   "wording": "Registre des vérifications et du suivi des réserves non tenu à jour.",
+   "action": "Mettre à jour le registre et y consigner chaque vérification.",
+   "refs_to_check": [
+    "local"
+   ],
+   "keywords": [
+    "registre",
+    "suivi des verifications",
+    "carnet",
+    "historique"
+   ],
+   "points": [
+    "OR-07",
+    "IN001-11"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-013-v1",
+   "domain": "lv-installations",
+   "title": "Modification non documentée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-013",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Modification de l'installation non documentée ni prise en compte dans le dossier.",
+   "action": "Mettre à jour le dossier et réévaluer les protections concernées.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "modification",
+    "extension",
+    "ajout de circuit",
+    "transformation",
+    "non documente"
+   ],
+   "points": [
+    "IN001-02",
+    "FO001-03",
+    "IN005-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-014-v1",
+   "domain": "lv-installations",
+   "title": "Consignes d’exploitation absentes",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-014",
+   "category": "Dossier",
+   "criticality": "Mineure",
+   "wording": "Consignes d'exploitation et de secours absentes ou non affichées.",
+   "action": "Afficher les consignes à l'entrée du local et les remettre à l'exploitant.",
+   "refs_to_check": [
+    "50110-1",
+    "local"
+   ],
+   "keywords": [
+    "consigne",
+    "affichage",
+    "instruction de secours",
+    "notice"
+   ],
+   "points": [
+    "PO-02",
+    "IN002-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-dos-015-v1",
+   "domain": "lv-installations",
+   "title": "Dossier photovoltaïque incomplet",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "DOS-015",
+   "category": "Dossier",
+   "criticality": "Majeure",
+   "wording": "Dossier de l'installation photovoltaïque incomplet : schéma, fiches techniques ou relevés d'essais manquants.",
+   "action": "Compléter le dossier selon la liste des documents prévus pour ce type d'installation.",
+   "refs_to_check": [
+    "62446-1",
+    "60364-7-712"
+   ],
+   "keywords": [
+    "dossier photovoltaique",
+    "schema pv",
+    "releves d essais",
+    "fiche module"
+   ],
+   "points": [
+    "PV-01"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}

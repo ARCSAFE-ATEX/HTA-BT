@@ -3,11 +3,11 @@
 // Aucune image n'est analysée : les suggestions viennent du texte, de la mesure, du point de contrôle et de ce que l'inspecteur dit voir sur la photo.
 window.PHRASIER=(()=>{
 const C=()=>window.CONTROLE,E=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const CATS=['HTA','BT','Terre','ATEX','Foudre'],CHAMPS=['code','category','criticality','wording','action'],LISTES=['refs_to_check','keywords','points','measures'];
+const CATS=['HTA','BT','Terre','ATEX','Foudre','Dossier','Protections','Prevention','Specifiques'],CHAMPS=['code','category','criticality','wording','action'],LISTES=['refs_to_check','keywords','points','measures'];
 const chemin=c=>'data/procedures/phrasier-'+c.toLowerCase()+'.json';
 const charge=async cats=>{const L=(await Promise.all(cats.map(c=>DONNEES.lire(chemin(c))))).flat();if(L.some(e=>CHAMPS.some(k=>typeof e[k]!=='string')||LISTES.some(k=>!Array.isArray(e[k]))||!C().criticites.includes(e.criticality)))throw Error('formulation incomplète');return L};
 // Catégories utiles à un point, ou à tous les points d'une mission
-const catsDe=ids=>{const at=ids.some(i=>i.startsWith('ATEX')),fo=ids.some(i=>i.startsWith('FO001')),el=ids.some(i=>!/^(ATEX|FO001)/.test(i));return[...(el?['HTA','BT']:[]),...(el||fo||at?['Terre']:[]),...(at?['ATEX']:[]),...(fo?['Foudre']:[])]};
+const catsDe=ids=>{const at=ids.some(i=>i.startsWith('ATEX')),fo=ids.some(i=>i.startsWith('FO001')),el=ids.some(i=>!/^(ATEX|FO001)/.test(i));return[...(el?['HTA','BT','Protections','Specifiques']:[]),'Dossier','Prevention',...(el||fo||at?['Terre']:[]),...(at?['ATEX']:[]),...(fo?['Foudre']:[])]};
 // ctx : {texte, vus:[ce que montre la photo], point:identifiant, type:mesure, etat, valeur, seuil}
 const proposer=(ctx,L,max=3)=>{const K=CLASSEMENT,t=K.net(ctx.texte),R=K.racines(ctx.texte);
  return L.map(e=>{let s=0;const mes=ctx.type&&e.measures.includes(ctx.type);

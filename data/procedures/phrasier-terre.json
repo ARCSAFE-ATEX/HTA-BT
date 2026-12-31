@@ -274,6 +274,173 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-ter-009-v1",
+   "domain": "earthing",
+   "title": "Mesure de terre non représentative",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-009",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Mesure de résistance de terre réalisée dans des conditions non représentatives (terre couplée, sol sec ou gelé, sondes mal placées).",
+   "action": "Refaire la mesure dans des conditions adaptées et les consigner.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "sonde",
+    "piquet",
+    "sol sec",
+    "terre couplee",
+    "conditions de mesure"
+   ],
+   "points": [
+    "TR-04",
+    "IN001-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-010-v1",
+   "domain": "earthing",
+   "title": "Terres non séparées comme prévu",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-010",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Séparation ou interconnexion des terres non conforme au schéma des liaisons à la terre retenu.",
+   "action": "Rétablir la séparation ou l'interconnexion prévue et justifier le choix.",
+   "refs_to_check": [
+    "60364-4-41",
+    "60364-5-54"
+   ],
+   "keywords": [
+    "terre separee",
+    "terre commune",
+    "interconnexion",
+    "neutre"
+   ],
+   "points": [
+    "TR-03",
+    "PR003-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-011-v1",
+   "domain": "earthing",
+   "title": "Valeur de terre en dérive",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-011",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Valeur de résistance de terre de {valeur}, en dérive par rapport au relevé précédent.",
+   "action": "Rechercher la cause (corrosion, sol, connexion) et refaire la mesure.",
+   "refs_to_check": [
+    "60364-6"
+   ],
+   "keywords": [
+    "derive",
+    "augmentation",
+    "resistance en hausse",
+    "degradation de la terre"
+   ],
+   "points": [
+    "TR-04",
+    "IN001-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-012-v1",
+   "domain": "earthing",
+   "title": "Conducteur de terre sectionné",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-012",
+   "category": "Terre",
+   "criticality": "Critique",
+   "wording": "Conducteur de terre ou de protection sectionné, débranché ou non repéré.",
+   "action": "Rétablir et repérer la liaison, puis refaire la mesure de continuité.",
+   "refs_to_check": [
+    "60364-5-54"
+   ],
+   "keywords": [
+    "conducteur de terre coupe",
+    "fil vert jaune debranche",
+    "terre debranchee"
+   ],
+   "points": [
+    "IN001-07",
+    "TR-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-ter-013-v1",
+   "domain": "earthing",
+   "title": "Liaison équipotentielle supplémentaire absente",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "TER-013",
+   "category": "Terre",
+   "criticality": "Majeure",
+   "wording": "Liaison équipotentielle des éléments conducteurs absente dans un local à risque.",
+   "action": "Réaliser la liaison prévue et vérifier la continuité.",
+   "refs_to_check": [
+    "60364-5-54"
+   ],
+   "keywords": [
+    "canalisation metallique",
+    "eau",
+    "gaz",
+    "local humide",
+    "liaison supplementaire"
+   ],
+   "points": [
+    "IN001-07",
+    "IN004-07"
+   ],
+   "measures": [],
+   "visual": null
   }
  ]
 }

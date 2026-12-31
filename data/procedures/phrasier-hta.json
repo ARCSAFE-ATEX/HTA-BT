@@ -389,6 +389,276 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-hta-013-v1",
+   "domain": "hv-installations",
+   "title": "Mise à la terre de cellule",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-013",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Mise à la terre des cellules ou des masses HTA absente ou interrompue.",
+   "action": "Rétablir les liaisons de terre et vérifier la continuité avant remise sous tension.",
+   "refs_to_check": [
+    "61936-1",
+    "50110-1"
+   ],
+   "keywords": [
+    "terre cellule",
+    "masse hta",
+    "liaison de terre",
+    "mise a la terre"
+   ],
+   "points": [
+    "PO-04",
+    "TR-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-014-v1",
+   "domain": "hv-installations",
+   "title": "Local HTA encombré",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-014",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Local HTA encombré ou utilisé comme stockage.",
+   "action": "Évacuer le stockage et dégager les accès et les dégagements.",
+   "refs_to_check": [
+    "61936-1"
+   ],
+   "keywords": [
+    "encombre",
+    "stockage",
+    "local hta",
+    "degagement"
+   ],
+   "points": [
+    "PO-06",
+    "US001-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-015-v1",
+   "domain": "hv-installations",
+   "title": "Ventilation de transformateur",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-015",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Ventilation du transformateur obstruée ou insuffisante.",
+   "action": "Dégager la ventilation et vérifier les températures en charge.",
+   "refs_to_check": [
+    "60422",
+    "61936-1"
+   ],
+   "keywords": [
+    "ventilation",
+    "transformateur chaud",
+    "grille obstruee",
+    "temperature"
+   ],
+   "points": [
+    "TE002-12",
+    "PO-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-016-v1",
+   "domain": "hv-installations",
+   "title": "Protection thermique de transformateur",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-016",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Protection propre du transformateur (thermostat, thermomètre, Buchholz) absente ou non essayée.",
+   "action": "Remettre en état les protections et réaliser l'essai de déclenchement.",
+   "refs_to_check": [
+    "60255",
+    "60422"
+   ],
+   "keywords": [
+    "buchholz",
+    "thermostat",
+    "thermometre",
+    "protection propre",
+    "declenchement"
+   ],
+   "points": [
+    "TE002-12",
+    "TE002-11"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-017-v1",
+   "domain": "hv-installations",
+   "title": "Gaz dissous anormaux",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-017",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Résultat d'analyse des gaz dissous signalant une évolution anormale ({valeur}, critère {seuil}).",
+   "action": "Faire interpréter l'analyse par un laboratoire et programmer un contrôle complémentaire.",
+   "refs_to_check": [
+    "60422"
+   ],
+   "keywords": [
+    "gaz dissous",
+    "chromatographie",
+    "hydrogene",
+    "acetylene"
+   ],
+   "points": [
+    "TE002-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-018-v1",
+   "domain": "hv-installations",
+   "title": "Indice d’acide élevé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-018",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Indice d'acide de l'huile de {valeur}, hors valeur retenue ({seuil}).",
+   "action": "Faire traiter ou remplacer l'huile et rechercher la cause de vieillissement.",
+   "refs_to_check": [
+    "60422"
+   ],
+   "keywords": [
+    "indice d acide",
+    "acidite",
+    "vieillissement de l huile"
+   ],
+   "points": [
+    "TE002-05"
+   ],
+   "measures": [
+    "acide"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-019-v1",
+   "domain": "hv-installations",
+   "title": "Tête de câble dégradée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-019",
+   "category": "HTA",
+   "criticality": "Critique",
+   "wording": "Tête de câble ou boîte d'extrémité HTA présentant des traces de cheminement ou de claquage.",
+   "action": "Mettre hors tension et refaire la tête de câble.",
+   "refs_to_check": [
+    "62478",
+    "61936-1"
+   ],
+   "keywords": [
+    "trace de cheminement",
+    "carbonise",
+    "claque",
+    "boite d extremite"
+   ],
+   "points": [
+    "US001-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-hta-020-v1",
+   "domain": "hv-installations",
+   "title": "Essai du relais non réalisé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "HTA-020",
+   "category": "HTA",
+   "criticality": "Majeure",
+   "wording": "Essai de déclenchement de la protection HTA par injection non réalisé.",
+   "action": "Réaliser l'essai et consigner les seuils et temps relevés.",
+   "refs_to_check": [
+    "60255"
+   ],
+   "keywords": [
+    "injection",
+    "essai du relais",
+    "temps de declenchement",
+    "seuil releve"
+   ],
+   "points": [
+    "TE002-10",
+    "TE002-09",
+    "PR004-08"
+   ],
+   "measures": [
+    "relais"
+   ],
+   "visual": null
   }
  ]
 }

@@ -447,6 +447,349 @@
    ],
    "measures": [],
    "visual": "Dépôt de poussières"
+  },
+  {
+   "id": "phrase-atx-015-v1",
+   "domain": "atex",
+   "title": "Appareil portatif non autorisé en zone",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-015",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Appareil portatif ou mobile non autorisé utilisé en zone classée (téléphone, lampe, outil).",
+   "action": "Retirer l'appareil de la zone et établir la liste des appareils autorisés.",
+   "refs_to_check": [
+    "60079-14",
+    "1999-92"
+   ],
+   "keywords": [
+    "portatif",
+    "telephone",
+    "lampe",
+    "outil",
+    "mobile",
+    "non ex"
+   ],
+   "points": [
+    "AX-03",
+    "ATEX-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-016-v1",
+   "domain": "atex",
+   "title": "Réparation de matériel Ex non tracée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-016",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Réparation d'un matériel Ex non tracée ou réalisée hors d'un atelier compétent.",
+   "action": "Faire contrôler le matériel par un atelier compétent et tracer l'intervention.",
+   "refs_to_check": [
+    "60079-17",
+    "60079-0"
+   ],
+   "keywords": [
+    "reparation",
+    "atelier",
+    "remise en etat",
+    "reparation non tracee"
+   ],
+   "points": [
+    "AX-02",
+    "ATEX-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-017-v1",
+   "domain": "atex",
+   "title": "Inventaire des matériels Ex",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-017",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Inventaire des matériels en zone absent ou incomplet (repère, marquage, certificat).",
+   "action": "Établir l'inventaire et rapprocher chaque matériel de son certificat.",
+   "refs_to_check": [
+    "60079-17",
+    "60079-0"
+   ],
+   "keywords": [
+    "inventaire",
+    "liste des materiels",
+    "certificat",
+    "repere"
+   ],
+   "points": [
+    "AX-01",
+    "ATEX-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-018-v1",
+   "domain": "atex",
+   "title": "Câble inadapté ou dégradé en zone",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-018",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Câble dégradé, non protégé ou inadapté au cheminement en zone classée.",
+   "action": "Remplacer et protéger le câble selon les conditions de la zone.",
+   "refs_to_check": [
+    "60079-14"
+   ],
+   "keywords": [
+    "cable en zone",
+    "gaine abimee",
+    "cheminement",
+    "cable non adapte"
+   ],
+   "points": [
+    "ATEX-07",
+    "ATEX-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-019-v1",
+   "domain": "atex",
+   "title": "Luminaire ou moteur non adapté",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-019",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Luminaire ou moteur sans marquage adapté à la zone.",
+   "action": "Remplacer par un matériel adapté, ou justifier l'exclusion de la zone.",
+   "refs_to_check": [
+    "60079-14",
+    "60079-0"
+   ],
+   "keywords": [
+    "luminaire",
+    "eclairage",
+    "moteur",
+    "ventilateur",
+    "non adapte"
+   ],
+   "points": [
+    "ATEX-01",
+    "ATEX-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-020-v1",
+   "domain": "atex",
+   "title": "Électricité statique non maîtrisée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-020",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Équipements mobiles ou conducteurs isolés non reliés à la terre en zone classée.",
+   "action": "Relier les équipements aux liaisons équipotentielles et vérifier la continuité.",
+   "refs_to_check": [
+    "60079-32-1",
+    "60079-14"
+   ],
+   "keywords": [
+    "electricite statique",
+    "mise a la terre",
+    "equipement mobile",
+    "fut",
+    "benne",
+    "tuyauterie"
+   ],
+   "points": [
+    "ATEX-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-021-v1",
+   "domain": "atex",
+   "title": "Modification non évaluée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-021",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Modification de procédé ou d'installation non évaluée au regard du risque d'explosion.",
+   "action": "Réviser le classement des zones et le document de protection avant de poursuivre.",
+   "refs_to_check": [
+    "1999-92",
+    "60079-10-1",
+    "60079-10-2"
+   ],
+   "keywords": [
+    "modification",
+    "changement de procede",
+    "nouveau produit",
+    "extension"
+   ],
+   "points": [
+    "ATEX-02",
+    "ATEX-04",
+    "ATEX-12"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-022-v1",
+   "domain": "atex",
+   "title": "Permis de travail en zone",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-022",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Travaux en zone classée sans permis de travail ni mode opératoire.",
+   "action": "Arrêter les travaux et établir le permis et le mode opératoire.",
+   "refs_to_check": [
+    "1999-92"
+   ],
+   "keywords": [
+    "permis de travail",
+    "mode operatoire",
+    "travaux en zone",
+    "point chaud"
+   ],
+   "points": [
+    "ATEX-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-023-v1",
+   "domain": "atex",
+   "title": "Compétence du personnel Ex",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-023",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Compétence du personnel intervenant en zone non justifiée.",
+   "action": "Justifier la compétence ou faire intervenir un personnel qualifié.",
+   "refs_to_check": [
+    "60079-17",
+    "2014-34"
+   ],
+   "keywords": [
+    "competence",
+    "compex",
+    "formation atex",
+    "qualification"
+   ],
+   "points": [
+    "ATEX-03",
+    "ATEX-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-024-v1",
+   "domain": "atex",
+   "title": "Protection de moteur Ex non réglée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-024",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Protection de moteur Ex e non réglée selon les données du certificat.",
+   "action": "Régler la protection selon le certificat et consigner le réglage.",
+   "refs_to_check": [
+    "60079-14",
+    "60079-17"
+   ],
+   "keywords": [
+    "moteur ex e",
+    "temps te",
+    "protection moteur",
+    "reglage relais thermique"
+   ],
+   "points": [
+    "ATEX-01",
+    "ATEX-08"
+   ],
+   "measures": [],
+   "visual": null
   }
  ]
 }

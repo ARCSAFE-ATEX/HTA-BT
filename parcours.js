@@ -31,7 +31,9 @@ const PROFIL=[['type','Type d’établissement déclaré par le client'],['adres
 // À la lecture d'une sauvegarde : seuls les champs de forme attendue sont gardés
 const T=(o,K)=>Object.fromEntries(K.map(k=>[k,txt(o[k])]).filter(([,v])=>v));
 const piecesPropres=l=>{const p=liste(l).slice(0,12).map(x=>({id:x.id,type:x.type==='pdf'?'pdf':'image',nom:txt(x.nom),taille:Number.isFinite(x.taille)?x.taille:0,...(Number.isFinite(x.largeur)&&Number.isFinite(x.hauteur)&&{largeur:x.largeur,hauteur:x.hauteur})}));return p.length?p:undefined};
-const propre=m=>{const e=objet(m),o={},p=T(objet(e.profil),PROFIL.map(x=>x[0])),d=Object.fromEntries(Object.entries(objet(e.documents)).map(([k,v])=>[k,{...T(objet(v),['statut','reference','date','note']),pieces:piecesPropres(objet(v).pieces)}]).map(([k,v])=>[k,Object.fromEntries(Object.entries(v).filter(([,y])=>y!==undefined))]).filter(([,v])=>Object.keys(v).length));
+// Une personne accompagnait la visite : son nom figure au rapport
+const presente=m=>!!m.accompagnement&&m.accompagnement!=='Aucun accompagnement';
+const propre=m=>{const e=objet(m),o={accompagnant:txt(objet(m).accompagnant).slice(0,120)||undefined},p=T(objet(e.profil),PROFIL.map(x=>x[0])),d=Object.fromEntries(Object.entries(objet(e.documents)).map(([k,v])=>[k,{...T(objet(v),['statut','reference','date','note']),pieces:piecesPropres(objet(v).pieces)}]).map(([k,v])=>[k,Object.fromEntries(Object.entries(v).filter(([,y])=>y!==undefined))]).filter(([,v])=>Object.keys(v).length));
  o.profil=Object.keys(p).length?p:undefined;o.documents=Object.keys(d).length?d:undefined;
  const c=liste(e.cps).map(x=>({id:x.id,...T(x,['article','exigence','avis','constat'])})),t=liste(e.textes).map(x=>({id:x.id,...T(x,['nature','reference','objet','date','source','exigence','statut','verifieLe'])}));
  o.cps=c.length?c:undefined;o.textes=t.length?t:undefined;
@@ -100,7 +102,7 @@ const EcranMission=({m,modifier,set,type,connus})=>{const u=U(),[o,O]=R().useSta
  return[h('section',{key:'t',className:'panneau pan'},h('div',{key:'a',className:'tete'},h('div',{key:'t'},h('h2',{key:'h'},'Type de mission'),h('p',{key:'p',className:'text-gris'},type.resume)),h('button',{key:'b',type:'button',className:'bouton','aria-expanded':o,onClick:()=>O(!o)},o?'Fermer':'Changer')),
    o?h('div',{key:'c',className:'pan-c'},h('p',{key:'p',className:'avis'},'Changer de type remplace les normes, le contexte et les limites. Les résultats des points communs sont gardés.'),h(u.Types,{key:'t',choisie:m.prestation,surChoix:c=>{modifier(e=>C().change(e,c));O(false)}})):null),
   h(Panneau,{key:'i',titre:'Qui, où, quand'},h('div',{className:'grille'},x('client','Client',{suggestions:connus('client')}),x('site','Site',{suggestions:connus('site')}),x('date','Date d’intervention',{type:'date'}),x('intervenant','Intervenant',{suggestions:connus('intervenant')}))),
-  h(Plus,{key:'p',titre:'Plus de détails',n:[m.organisme,m.accompagnement].filter(Boolean).length},h('div',{className:'grille'},x('numero','N° de mission'),x('organisme','Organisme',{suggestions:connus('organisme')}),h(u.Choix,{key:'ac',libelle:'Accompagnement',valeur:m.accompagnement,vide:'Choisir',options:C().accompagnements,surChangement:v=>set({accompagnement:v})}))),
+  h(Plus,{key:'p',titre:'Plus de détails',ouvert:m.accompagnement?true:undefined,n:[m.organisme,m.accompagnement,m.accompagnant].filter(Boolean).length},h('div',{className:'grille'},x('numero','N° de mission'),x('organisme','Organisme',{suggestions:connus('organisme')}),h(u.Choix,{key:'ac',libelle:'Accompagnement',valeur:m.accompagnement,vide:'Choisir',options:C().accompagnements,surChangement:v=>set({accompagnement:v})}),presente(m)?x('accompagnant','Nom de la personne présente',{aide:'Nom et fonction de la personne qui a accompagné la visite.'}):null)),
   h(Plus,{key:'c',titre:'Contexte, limites et suites à proposer',n:s(m.contextes.length+m.limites.length+m.complementaires.length,'choix').replace('choixs','choix')},h('div',{className:'pan-c'},h(u.Puces,{key:'c',titre:'Contexte et état de l’installation',options:C().contextes,valeurs:m.contextes,surBascule:bascule('contextes')}),
    ...[['limites','Limites de la prestation'],['complementaires','Prestations complémentaires proposées']].map(([k,t])=>h('fieldset',{key:k},h('legend',{key:'l',className:'mb-1 font-semibold'},t),type[k].map(v=>h(u.Case,{key:v,coche:m[k].includes(v),surChangement:()=>bascule(k)(v)},v))))))]};
 
@@ -190,6 +192,7 @@ const Suivi=({missions})=>{const[q,Q]=R().useState('Ouvertes'),[c,K]=R().useStat
 
 /* ---------- Conclusion : ce qui manque ---------- */
 const manques=m=>{const L=[],aj=(etape,ecran,texte)=>L.push({etape,ecran,texte}),o=origine(m),D=Object.values(m.documents||{});
+ if(presente(m)&&!m.accompagnant?.trim())aj(0,0,'Nom de la personne présente à renseigner');
  if(!m.activite)aj(2,0,'Activité du site à choisir');if(!D.length)aj(1,1,'Documents reçus à renseigner');
  const c=(m.cps||[]).filter(x=>!AVIS_CPS.slice(1).includes(x.avis)).length;if(c)aj(1,1,s(c,'exigence')+' du CPS sans avis');
  const t=(m.textes||[]).filter(x=>!verifie(x)).length;if(t)aj(1,2,s(t,'texte')+' à vérifier à la source');

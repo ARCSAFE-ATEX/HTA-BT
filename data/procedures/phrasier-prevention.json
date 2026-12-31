@@ -1,0 +1,506 @@
+{
+ "entries": [
+  {
+   "id": "phrase-pre-001-v1",
+   "domain": "lv-installations",
+   "title": "Habilitation électrique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-001",
+   "category": "Prevention",
+   "criticality": "Critique",
+   "wording": "Habilitation électrique absente, périmée ou inadaptée aux opérations réalisées.",
+   "action": "Suspendre les opérations concernées jusqu'à la remise des titres d'habilitation adaptés.",
+   "refs_to_check": [
+    "50110-1",
+    "local"
+   ],
+   "keywords": [
+    "habilitation",
+    "habilite",
+    "titre d habilitation",
+    "non habilite",
+    "formation electrique"
+   ],
+   "points": [
+    "OR-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-002-v1",
+   "domain": "lv-installations",
+   "title": "Entreprise extérieure non encadrée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-002",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Entreprise extérieure intervenant sans information ni encadrement sur les risques électriques.",
+   "action": "Établir le plan de prévention et désigner un chargé de surveillance.",
+   "refs_to_check": [
+    "50110-1",
+    "local"
+   ],
+   "keywords": [
+    "entreprise exterieure",
+    "sous traitant",
+    "plan de prevention",
+    "presta externe"
+   ],
+   "points": [
+    "OR-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-003-v1",
+   "domain": "lv-installations",
+   "title": "Permis de feu absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-003",
+   "category": "Prevention",
+   "criticality": "Critique",
+   "wording": "Travaux par points chauds réalisés sans permis de feu.",
+   "action": "Arrêter les travaux et établir l'autorisation avant toute reprise.",
+   "refs_to_check": [
+    "local"
+   ],
+   "keywords": [
+    "permis de feu",
+    "point chaud",
+    "soudure",
+    "meulage",
+    "decoupe"
+   ],
+   "points": [
+    "OR-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-004-v1",
+   "domain": "lv-installations",
+   "title": "Détecteur de tension",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-004",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Détecteur ou vérificateur d'absence de tension absent ou non contrôlé.",
+   "action": "Fournir un VAT contrôlé et le faire essayer avant chaque utilisation.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "vat",
+    "detecteur de tension",
+    "verificateur d absence de tension",
+    "testeur"
+   ],
+   "points": [
+    "OR-04",
+    "PO-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-005-v1",
+   "domain": "lv-installations",
+   "title": "Moyens de consignation",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-005",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Cadenas, étiquettes ou moyens de condamnation de la consignation absents.",
+   "action": "Fournir les moyens de condamnation individuels et les repérer.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "cadenas",
+    "etiquette de consignation",
+    "condamnation",
+    "loto"
+   ],
+   "points": [
+    "OR-03",
+    "OR-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-006-v1",
+   "domain": "lv-installations",
+   "title": "Points de séparation non identifiés",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-006",
+   "category": "Prevention",
+   "criticality": "Critique",
+   "wording": "Points de séparation de l'alimentation non identifiés pour la consignation.",
+   "action": "Identifier et repérer chaque point de séparation sur le schéma et sur site.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "point de separation",
+    "isolement de la source",
+    "sectionneur non repere"
+   ],
+   "points": [
+    "OR-03",
+    "TE002-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-007-v1",
+   "domain": "lv-installations",
+   "title": "Travaux sous tension non maîtrisés",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-007",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Intervention sous tension réalisée sans mode opératoire ni autorisation.",
+   "action": "Arrêter l'intervention et exiger le mode opératoire et l'autorisation de travail.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "sous tension",
+    "intervention sous tension",
+    "sans autorisation",
+    "sans mode operatoire"
+   ],
+   "points": [
+    "OR-01",
+    "OR-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-008-v1",
+   "domain": "lv-installations",
+   "title": "Extincteur adapté absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-008",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Extincteur adapté au risque électrique absent ou non contrôlé à proximité.",
+   "action": "Installer un extincteur adapté et le faire vérifier périodiquement.",
+   "refs_to_check": [
+    "local"
+   ],
+   "keywords": [
+    "extincteur",
+    "co2",
+    "moyens de secours",
+    "incendie"
+   ],
+   "points": [
+    "IN003-01",
+    "PO-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-009-v1",
+   "domain": "lv-installations",
+   "title": "Signalisation de danger électrique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-009",
+   "category": "Prevention",
+   "criticality": "Mineure",
+   "wording": "Signalisation de danger électrique absente sur les accès et enveloppes.",
+   "action": "Poser la signalisation sur les accès et les enveloppes concernées.",
+   "refs_to_check": [
+    "60364-5-51",
+    "local"
+   ],
+   "keywords": [
+    "signalisation",
+    "pictogramme",
+    "panneau danger",
+    "affichage danger"
+   ],
+   "points": [
+    "IN002-01",
+    "PO-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-010-v1",
+   "domain": "lv-installations",
+   "title": "Dégagement devant les tableaux",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-010",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Dégagement devant les tableaux et organes de coupure insuffisant.",
+   "action": "Libérer l'espace de manœuvre et d'évacuation devant les équipements.",
+   "refs_to_check": [
+    "60364-5-51"
+   ],
+   "keywords": [
+    "encombre",
+    "degagement",
+    "acces gene",
+    "passage",
+    "stockage devant le tableau"
+   ],
+   "points": [
+    "IN003-01",
+    "PO-06",
+    "PR002-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-011-v1",
+   "domain": "lv-installations",
+   "title": "Local électrique humide",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-011",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Humidité, infiltration d'eau ou condensation dans le local électrique.",
+   "action": "Supprimer l'entrée d'eau, assécher le local et contrôler l'état des matériels.",
+   "refs_to_check": [
+    "60364-5-51",
+    "60364-4-42"
+   ],
+   "keywords": [
+    "humidite",
+    "eau",
+    "infiltration",
+    "fuite de toiture",
+    "condensation",
+    "inondation"
+   ],
+   "points": [
+    "PO-06",
+    "IN003-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-012-v1",
+   "domain": "lv-installations",
+   "title": "Ventilation du local insuffisante",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-012",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Ventilation du local insuffisante au regard des dissipations thermiques.",
+   "action": "Rétablir la ventilation et contrôler les températures en charge.",
+   "refs_to_check": [
+    "60364-4-42"
+   ],
+   "keywords": [
+    "ventilation",
+    "chaleur",
+    "local chaud",
+    "temperature elevee",
+    "aeration"
+   ],
+   "points": [
+    "PO-06",
+    "SE-01"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-013-v1",
+   "domain": "lv-installations",
+   "title": "Câbles rongés ou dégradés",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-013",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Câbles rongés par des nuisibles ou dégradés par l'environnement.",
+   "action": "Remplacer les câbles atteints et protéger les passages contre les nuisibles.",
+   "refs_to_check": [
+    "60364-5-52"
+   ],
+   "keywords": [
+    "rongeur",
+    "rat",
+    "souris",
+    "nuisible",
+    "cable ronge",
+    "termite"
+   ],
+   "points": [
+    "IN001-03"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-014-v1",
+   "domain": "lv-installations",
+   "title": "Risque foudre ou ATEX non connu du personnel",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-014",
+   "category": "Prevention",
+   "criticality": "Majeure",
+   "wording": "Personnel non informé des consignes liées au risque foudre ou au risque d'explosion.",
+   "action": "Informer et former le personnel, puis afficher les consignes.",
+   "refs_to_check": [
+    "local"
+   ],
+   "keywords": [
+    "formation",
+    "information du personnel",
+    "consigne orage",
+    "risque explosion"
+   ],
+   "points": [
+    "FO001-28",
+    "ATEX-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-pre-015-v1",
+   "domain": "lv-installations",
+   "title": "Éclairage du local insuffisant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "PRE-015",
+   "category": "Prevention",
+   "criticality": "Mineure",
+   "wording": "Éclairage du local électrique insuffisant pour une intervention en sécurité.",
+   "action": "Améliorer l'éclairage et prévoir un éclairage de secours.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "eclairage local",
+    "local sombre",
+    "lumiere insuffisante"
+   ],
+   "points": [
+    "IN002-05",
+    "PO-06"
+   ],
+   "measures": [],
+   "visual": null
+  }
+ ]
+}
