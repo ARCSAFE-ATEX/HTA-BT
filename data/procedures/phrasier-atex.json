@@ -790,6 +790,265 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-atx-025-v1",
+   "domain": "atex",
+   "title": "Statique : équipement conducteur isolé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-025",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Élément conducteur isolé (cuve, benne, entonnoir, tuyauterie, bride) non relié à la terre en zone classée.",
+   "action": "Relier l'élément au réseau équipotentiel et vérifier la continuité.",
+   "refs_to_check": [
+    "60079-32-1",
+    "60079-14"
+   ],
+   "keywords": [
+    "statique",
+    "electrostatique",
+    "conducteur isole",
+    "bride",
+    "tuyauterie",
+    "cuve",
+    "entonnoir",
+    "benne",
+    "non relie a la terre"
+   ],
+   "points": [
+    "ATEX-09"
+   ],
+   "measures": [
+    "continuite"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-026-v1",
+   "domain": "atex",
+   "title": "Statique : mise à la terre au transvasement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-026",
+   "category": "ATEX",
+   "criticality": "Critique",
+   "wording": "Transvasement, remplissage ou vidange de produits inflammables sans pince ou liaison de mise à la terre.",
+   "action": "Mettre en place la liaison de terre avant toute opération et former le personnel.",
+   "refs_to_check": [
+    "60079-32-1",
+    "1999-92"
+   ],
+   "keywords": [
+    "transvasement",
+    "remplissage",
+    "vidange",
+    "pince de terre",
+    "fut",
+    "citerne",
+    "camion",
+    "chargement",
+    "liquide inflammable"
+   ],
+   "points": [
+    "ATEX-09",
+    "ATEX-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-027-v1",
+   "domain": "atex",
+   "title": "Statique : continuité des liaisons",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-027",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Continuité de la liaison antistatique insuffisante ou non vérifiée ({valeur}).",
+   "action": "Contrôler et refaire les connexions, puis consigner la mesure.",
+   "refs_to_check": [
+    "60079-32-1",
+    "60079-14"
+   ],
+   "keywords": [
+    "continuite antistatique",
+    "liaison antistatique",
+    "mesure continuite",
+    "pince"
+   ],
+   "points": [
+    "ATEX-09"
+   ],
+   "measures": [
+    "continuite"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-028-v1",
+   "domain": "atex",
+   "title": "Statique : matériaux isolants ou plastiques",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-028",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Parties plastiques, revêtements ou tuyaux isolants susceptibles de se charger en zone classée.",
+   "action": "Remplacer par des matériaux dissipateurs ou justifier le risque par une analyse.",
+   "refs_to_check": [
+    "60079-32-1",
+    "60079-0"
+   ],
+   "keywords": [
+    "plastique",
+    "isolant",
+    "flexible plastique",
+    "tuyau",
+    "revetement",
+    "chargeable",
+    "film",
+    "courroie"
+   ],
+   "points": [
+    "ATEX-01",
+    "ATEX-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-029-v1",
+   "domain": "atex",
+   "title": "Statique : sol et vêtements dissipateurs",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-029",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Sol, chaussures ou vêtements de travail non dissipateurs en zone à risque d'explosion.",
+   "action": "Mettre en place des revêtements et équipements dissipateurs et en vérifier l'état.",
+   "refs_to_check": [
+    "60079-32-1",
+    "1999-92"
+   ],
+   "keywords": [
+    "sol dissipateur",
+    "chaussures antistatiques",
+    "vetements",
+    "charge electrostatique",
+    "personnel"
+   ],
+   "points": [
+    "ATEX-13",
+    "ATEX-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-030-v1",
+   "domain": "atex",
+   "title": "Statique : poussières et transport pneumatique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-030",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Installations de transport pneumatique ou de dépoussiérage sans maîtrise des charges électrostatiques.",
+   "action": "Assurer la continuité des conduits et des filtres et la mise à la terre de l'ensemble.",
+   "refs_to_check": [
+    "60079-32-1",
+    "60079-10-2"
+   ],
+   "keywords": [
+    "poussiere",
+    "transport pneumatique",
+    "silo",
+    "filtre",
+    "depoussierage",
+    "gaine",
+    "manche"
+   ],
+   "points": [
+    "ATEX-11",
+    "ATEX-09"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-atx-031-v1",
+   "domain": "atex",
+   "title": "Statique : décharge ou étincelle signalée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "ATX-031",
+   "category": "ATEX",
+   "criticality": "Majeure",
+   "wording": "Étincelle, décharge ou choc électrostatique signalé par le personnel à un poste.",
+   "action": "Rechercher la cause, corriger la mise à la terre et analyser le risque d'inflammation.",
+   "refs_to_check": [
+    "60079-32-1"
+   ],
+   "keywords": [
+    "etincelle",
+    "decharge",
+    "choc statique",
+    "pique",
+    "arc statique",
+    "signale par operateur"
+   ],
+   "points": [
+    "ATEX-09",
+    "ATEX-04"
+   ],
+   "measures": [],
+   "visual": null
   }
  ]
 }
