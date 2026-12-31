@@ -32,7 +32,9 @@ const marquage=({zone,cat,gEx,gLu,tEx,tLu})=>{const z=C().zones.find(x=>x.zone==
 
 /* ---------- Fenêtre ---------- */
 let d,rend=null,S=null;
-const fin=v=>{const r=rend;rend=null;if(d.open)d.close();r?.(v)};
+// Une seule fenêtre à la fois : la capture se ferme pendant le choix d'une phrase, puis revient au même endroit
+let dessous=null;
+const fin=v=>{const r=rend,q=dessous;rend=dessous=null;if(d.open)d.close();if(q){q.x.showModal();q.x.scrollTop=q.y}r?.(v)};
 const cadre=()=>{if(d)return;d=document.createElement('dialog');d.id='phrd';d.setAttribute('aria-labelledby','phrt');d.innerHTML='<header><h2 id="phrt">Phrasier</h2><button type="button" data-p="ferme" aria-label="Fermer">×</button></header><div id="phrc"></div>';document.body.append(d);
  d.addEventListener('close',()=>fin(null));
  d.addEventListener('click',e=>{const t=e.target.closest('[data-p]');if(!t)return;const p=t.dataset.p;
@@ -56,7 +58,7 @@ const avis=()=>{const k=d.querySelector('#phrk').value,O=C().criticites,z=d.quer
 function edite(){const x=S.x,e=S.e;d.querySelector('#phrc').innerHTML=`<p><b>${E(e.code)}</b> ${E(e.title)}</p><div><label for="phrw">Formulation, modifiable</label><textarea id="phrw" class="champ" rows="4">${E(x.constat)}</textarea></div><div><label for="phra">Action corrective ou exigence</label><textarea id="phra" class="champ" rows="3">${E(x.action)}</textarea></div><div><label for="phrk">Criticité</label><select id="phrk" class="champ">${C().criticites.map(c=>`<option${c===x.criticite?' selected':''}>${c}</option>`).join('')}</select><p class="aide" id="phrn"></p></div><p class="aide">Référence à vérifier : ${C().textes(e.refs_to_check,S.ref).map(r=>E(r.citation)).join(', ')}. Formulation type, sans caractère officiel.</p><div class="l"><button type="button" class="bouton-principal grand" data-p="ok">Utiliser cette phrase</button><button type="button" class="bouton grand" data-p="retour">Retour à la liste</button></div>`;avis();d.scrollTop=0}
 async function ouvreListe(){const z=d.querySelector('#phrc'),moi=S;z.innerHTML='<p role="status">Lecture du phrasier…</p>';try{const L=await charge(S.cats);if(S!==moi)return;S.L=L;const e=S.id&&L.find(e=>e.id===S.id);if(e){S.e=e;S.x=choix(e,S.ctx);edite()}else liste()}catch(x){console.warn(x);if(S===moi)z.innerHTML='<p class="erreur" role="alert">Le phrasier n\'a pas pu être lu. Vérifiez la connexion, ou écrivez le constat librement.</p><button type="button" class="bouton" data-p="relire">Réessayer</button>'}}
 // o : {ctx, cats, ref, min:criticité du point, id:formulation à relire tout de suite}. Rend la formulation relue, ou null
-const ouvre=o=>{cadre();rend?.(null);S={L:[],...o};d.showModal();ouvreListe();return new Promise(r=>rend=r)};
+const ouvre=o=>{cadre();rend?.(null);S={L:[],...o};const x=document.querySelector('dialog[open]:not(#phrd)');if(x){dessous={x,y:x.scrollTop};x.close()}d.showModal();ouvreListe();return new Promise(r=>rend=r)};
 
 /* ---------- Sur chaque point de contrôle (composants affichés par l'application) ---------- */
 const h=(t,p,...k)=>C().jsx(t,{...p,children:k.length>1?k:k[0]});

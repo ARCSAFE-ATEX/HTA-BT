@@ -233,6 +233,45 @@
       "status": "draft",
       "scope": "Opérations sur les ouvrages et installations électriques, prévention du risque électrique",
       "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-60364-7-712-edition-tbc",
+      "domain": "lv-installations",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60364-7-712",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Installations photovoltaïques",
+      "source_notes": "Référence ajoutée avec les nouveaux types de mission, non vérifiée à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-62446-1-edition-tbc",
+      "domain": "lv-installations",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 62446-1",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Systèmes photovoltaïques raccordés au réseau : documentation, essais et inspection",
+      "source_notes": "Référence ajoutée avec les nouveaux types de mission, non vérifiée à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-60364-7-704-edition-tbc",
+      "domain": "lv-installations",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60364-7-704",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Installations de chantier",
+      "source_notes": "Référence ajoutée avec les nouveaux types de mission, non vérifiée à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
     }
   ]
 }

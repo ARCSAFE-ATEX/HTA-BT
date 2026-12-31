@@ -1,0 +1,677 @@
+{
+ "entries": [
+  {
+   "id": "activite-centre-emplisseur-ou-depot-gpl-v1",
+   "domain": "mission",
+   "title": "Centre emplisseur ou dépôt GPL",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Hydrocarbures",
+   "risque": null,
+   "risques": [
+    "Fuite de gaz et formation d’une atmosphère explosive",
+    "Électricité statique au transfert",
+    "Arrêt d’urgence et coupure à distance"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_FO001",
+    "AS_TR01"
+   ]
+  },
+  {
+   "id": "activite-depot-petrolier-v1",
+   "domain": "mission",
+   "title": "Dépôt pétrolier",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Hydrocarbures",
+   "risque": null,
+   "risques": [
+    "Vapeurs inflammables aux bacs et aux postes de chargement",
+    "Mise à la terre des camions",
+    "Foudre sur les bacs"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_FO001",
+    "AS_TR01"
+   ]
+  },
+  {
+   "id": "activite-station-service-v1",
+   "domain": "mission",
+   "title": "Station-service",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Hydrocarbures",
+   "risque": null,
+   "risques": [
+    "Vapeurs inflammables aux distributeurs et regards",
+    "Coupure d’urgence accessible",
+    "Chocs de véhicules"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_IN004",
+    "AS_VE01"
+   ]
+  },
+  {
+   "id": "activite-societe-de-cablage-v1",
+   "domain": "mission",
+   "title": "Société de câblage",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Machines nombreuses et armoires encombrées",
+    "Câbles souples sollicités",
+    "Chocs mécaniques"
+   ],
+   "missions": [
+    "EL_IN001",
+    "EL_TH001"
+   ]
+  },
+  {
+   "id": "activite-agroalimentaire-v1",
+   "domain": "mission",
+   "title": "Agroalimentaire",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Lavage et humidité : étanchéité des enveloppes",
+    "Poussières combustibles (farine, sucre)",
+    "Froid à l’ammoniac à identifier"
+   ],
+   "missions": [
+    "EL_IN001",
+    "AS_AX01"
+   ]
+  },
+  {
+   "id": "activite-automobile-et-aeronautique-v1",
+   "domain": "mission",
+   "title": "Automobile et aéronautique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Cabines de peinture et solvants",
+    "Robots et consignation",
+    "Harmoniques"
+   ],
+   "missions": [
+    "EL_IN001",
+    "AS_AX01",
+    "EL_TE001"
+   ]
+  },
+  {
+   "id": "activite-chimie-et-pharmacie-v1",
+   "domain": "mission",
+   "title": "Chimie et pharmacie",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Solvants et poussières actives",
+    "Atmosphères corrosives",
+    "Continuité de service"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_IN001",
+    "AS_SE01"
+   ]
+  },
+  {
+   "id": "activite-cimenterie-et-materiaux-v1",
+   "domain": "mission",
+   "title": "Cimenterie et matériaux",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Empoussièrement des tableaux",
+    "Moteurs de forte puissance",
+    "Stockage de combustibles"
+   ],
+   "missions": [
+    "EL_IN003",
+    "EL_TH001",
+    "AS_PO01"
+   ]
+  },
+  {
+   "id": "activite-energie-et-eau-v1",
+   "domain": "mission",
+   "title": "Énergie et eau",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Locaux humides",
+    "Postes HTA",
+    "Continuité de service"
+   ],
+   "missions": [
+    "AS_PO01",
+    "AS_SE01",
+    "EL_IN001"
+   ]
+  },
+  {
+   "id": "activite-logistique-et-entrepot-v1",
+   "domain": "mission",
+   "title": "Logistique et entrepôt",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Charge de batteries et dégagement d’hydrogène",
+    "Matières combustibles",
+    "Chocs d’engins"
+   ],
+   "missions": [
+    "EL_IN003",
+    "AS_AX01"
+   ]
+  },
+  {
+   "id": "activite-metallurgie-et-mecanique-v1",
+   "domain": "mission",
+   "title": "Métallurgie et mécanique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Température et vibrations",
+    "Poussières métalliques à caractériser",
+    "Fours et charges importantes"
+   ],
+   "missions": [
+    "EL_TH001",
+    "EL_TE001"
+   ]
+  },
+  {
+   "id": "activite-mine-et-carriere-v1",
+   "domain": "mission",
+   "title": "Mine et carrière",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Câbles souples et engins mobiles",
+    "Poussières et eau",
+    "Explosifs : zones à identifier"
+   ],
+   "missions": [
+    "EL_IN001",
+    "AS_TR01",
+    "AS_PO01"
+   ]
+  },
+  {
+   "id": "activite-textile-v1",
+   "domain": "mission",
+   "title": "Textile",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Fibres et bourres combustibles",
+    "Empoussièrement des moteurs",
+    "Humidité"
+   ],
+   "missions": [
+    "EL_IN003",
+    "AS_AX01"
+   ]
+  },
+  {
+   "id": "activite-autre-activite-industrielle-v1",
+   "domain": "mission",
+   "title": "Autre activité industrielle",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Risques propres au procédé à identifier avec le client"
+   ],
+   "missions": [
+    "EL_IN001"
+   ]
+  },
+  {
+   "id": "activite-bureaux-v1",
+   "domain": "mission",
+   "title": "Bureaux",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Surcharge des prises et multiprises",
+    "Éclairage de sécurité"
+   ],
+   "missions": [
+    "EL_IN001",
+    "EL_IN003"
+   ]
+  },
+  {
+   "id": "activite-commerce-hotel-lieu-public-v1",
+   "domain": "mission",
+   "title": "Commerce, hôtel, lieu public",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Présence du public",
+    "Éclairage de sécurité et évacuation",
+    "Cuisines"
+   ],
+   "missions": [
+    "EL_IN002",
+    "AS_SE01"
+   ]
+  },
+  {
+   "id": "activite-etablissement-de-sante-v1",
+   "domain": "mission",
+   "title": "Établissement de santé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Continuité d’alimentation",
+    "Locaux à usage médical à identifier",
+    "Groupe électrogène et essais"
+   ],
+   "missions": [
+    "EL_IN002",
+    "AS_SE01"
+   ]
+  },
+  {
+   "id": "activite-autre-activite-v1",
+   "domain": "mission",
+   "title": "Autre activité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Risques propres à l’activité à identifier avec le client"
+   ],
+   "missions": [
+    "EL_IN001"
+   ]
+  },
+  {
+   "id": "activite-silo-cereales-et-aliments-pour-animaux-v1",
+   "domain": "mission",
+   "title": "Silo, céréales et aliments pour animaux",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": "autre",
+   "risques": [
+    "Poussières combustibles",
+    "Échauffement des organes de manutention",
+    "Électricité statique et foudre"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_FO001"
+   ]
+  },
+  {
+   "id": "activite-bois-menuiserie-et-ameublement-v1",
+   "domain": "mission",
+   "title": "Bois, menuiserie et ameublement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": "autre",
+   "risques": [
+    "Sciures et poussières combustibles",
+    "Vernis et solvants",
+    "Machines et arrêts d’urgence"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_IN003"
+   ]
+  },
+  {
+   "id": "activite-peinture-imprimerie-et-solvants-v1",
+   "domain": "mission",
+   "title": "Peinture, imprimerie et solvants",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": "autre",
+   "risques": [
+    "Vapeurs inflammables",
+    "Électricité statique",
+    "Ventilation des zones"
+   ],
+   "missions": [
+    "AS_AX01"
+   ]
+  },
+  {
+   "id": "activite-station-depuration-ou-de-pompage-v1",
+   "domain": "mission",
+   "title": "Station d’épuration ou de pompage",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": "autre",
+   "risques": [
+    "Biogaz et gaz de fermentation à identifier",
+    "Locaux humides ou corrosifs",
+    "Risque de noyade du matériel"
+   ],
+   "missions": [
+    "AS_AX01",
+    "EL_IN001"
+   ]
+  },
+  {
+   "id": "activite-centrale-solaire-v1",
+   "domain": "mission",
+   "title": "Centrale solaire",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Tension continue présente de jour",
+    "Exposition à la foudre",
+    "Accès au site"
+   ],
+   "missions": [
+    "AS_PV01",
+    "EL_FO001",
+    "AS_PO01"
+   ]
+  },
+  {
+   "id": "activite-exploitation-agricole-v1",
+   "domain": "mission",
+   "title": "Exploitation agricole",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Humidité et animaux",
+    "Prises extérieures",
+    "Poussières de fourrage"
+   ],
+   "missions": [
+    "EL_IN004",
+    "AS_TR01"
+   ]
+  },
+  {
+   "id": "activite-chantier-de-construction-v1",
+   "domain": "mission",
+   "title": "Chantier de construction",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Industrie",
+   "risque": null,
+   "risques": [
+    "Installation provisoire modifiée souvent",
+    "Engins et câbles au sol",
+    "Lignes voisines"
+   ],
+   "missions": [
+    "AS_CH01",
+    "AS_OR01"
+   ]
+  },
+  {
+   "id": "activite-centre-de-donnees-v1",
+   "domain": "mission",
+   "title": "Centre de données",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Continuité de service",
+    "Harmoniques",
+    "Batteries et climatisation"
+   ],
+   "missions": [
+    "AS_SE01",
+    "EL_TE001",
+    "EL_TH001"
+   ]
+  },
+  {
+   "id": "activite-etablissement-denseignement-v1",
+   "domain": "mission",
+   "title": "Établissement d’enseignement",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Présence du public",
+    "Ateliers et laboratoires",
+    "Éclairage de sécurité"
+   ],
+   "missions": [
+    "EL_IN002"
+   ]
+  },
+  {
+   "id": "activite-immeuble-dhabitation-v1",
+   "domain": "mission",
+   "title": "Immeuble d’habitation",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Risques à examiner et missions proposées pour cette activité.",
+   "source_notes": "Aide-mémoire rédigé pour l'application, à valider par une personne compétente. Ne remplace pas l'analyse des risques du site.",
+   "groupe": "Tertiaire",
+   "risque": null,
+   "risques": [
+    "Parties communes et gaines techniques",
+    "Ascenseurs et éclairage de sécurité",
+    "Bornes de recharge"
+   ],
+   "missions": [
+    "EL_IN001",
+    "AS_VE01"
+   ]
+  }
+ ]
+}

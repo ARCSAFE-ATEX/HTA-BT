@@ -39,6 +39,12 @@ reserved for the Critique and Majeure criticality badges (`theme-arcsafe.css`).
 reference data in JavaScript and predate these rules. Add new reference data to `data/`,
 not to them. Migrate them only when asked, one file at a time, with identical values.
 
+### Mission types (`controle-atex.html`)
+
+New mission types, activities, documents to request and themes to verify go in
+`data/procedures/` and `data/regulations/`, read by `parcours.js`. Codes start with `AS_`.
+Never rename or remove a code or a point `id`: saved missions refer to them.
+
 ## 2. Repository layout
 
 Application files stay at the root. `data/` is the target layout: create each folder

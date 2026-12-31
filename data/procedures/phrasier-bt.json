@@ -627,6 +627,235 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-bt-019-v1",
+   "domain": "lv-installations",
+   "title": "Consignation non organisée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-019",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Absence de procédure de consignation écrite ou appliquée avant intervention.",
+   "action": "Arrêter les interventions concernées, rédiger la procédure et former les intervenants.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "consignation",
+    "procedure de consignation",
+    "cadenas"
+   ],
+   "points": [
+    "OR-03",
+    "OR-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-020-v1",
+   "domain": "lv-installations",
+   "title": "Protection individuelle non conforme",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-020",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Équipement de protection individuelle ou détecteur de tension absent, détérioré ou hors date de contrôle.",
+   "action": "Fournir un équipement en état et contrôlé avant toute opération.",
+   "refs_to_check": [
+    "50110-1"
+   ],
+   "keywords": [
+    "epi",
+    "gants",
+    "tapis isolant",
+    "detecteur de tension",
+    "vat"
+   ],
+   "points": [
+    "PO-03",
+    "OR-05",
+    "OR-04"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-021-v1",
+   "domain": "lv-installations",
+   "title": "Connecteurs photovoltaïques",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-021",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Connecteur en courant continu échauffé, mal enclenché ou assemblé avec un type différent.",
+   "action": "Mettre la chaîne hors service et remplacer la paire de connecteurs.",
+   "refs_to_check": [
+    "60364-7-712"
+   ],
+   "keywords": [
+    "connecteur",
+    "mc4",
+    "chaine photovoltaique",
+    "panneau"
+   ],
+   "points": [
+    "PV-03"
+   ],
+   "measures": [],
+   "visual": "Connecteur photovoltaïque"
+  },
+  {
+   "id": "phrase-bt-022-v1",
+   "domain": "lv-installations",
+   "title": "Double source non signalée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-022",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Présence de deux sources d'alimentation non signalée aux points de coupure.",
+   "action": "Poser la signalisation sur chaque point de coupure.",
+   "refs_to_check": [
+    "60364-7-712"
+   ],
+   "keywords": [
+    "double source",
+    "deux sources",
+    "signalisation"
+   ],
+   "points": [
+    "PV-05"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-bt-023-v1",
+   "domain": "lv-installations",
+   "title": "Câble de chantier détérioré",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-023",
+   "category": "BT",
+   "criticality": "Critique",
+   "wording": "Câble souple de chantier détérioré ou exposé au passage des engins.",
+   "action": "Retirer le câble du service, le remplacer et protéger le cheminement.",
+   "refs_to_check": [
+    "60364-7-704",
+    "60364-5-52"
+   ],
+   "keywords": [
+    "chantier",
+    "rallonge",
+    "cable souple",
+    "engin"
+   ],
+   "points": [
+    "CH-04",
+    "CH-05"
+   ],
+   "measures": [],
+   "visual": "Câble de chantier"
+  },
+  {
+   "id": "phrase-bt-024-v1",
+   "domain": "lv-installations",
+   "title": "Batterie dégradée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-024",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Batterie gonflée, corrodée ou fuyante.",
+   "action": "Remplacer la batterie et contrôler le chargeur et la ventilation.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "batterie",
+    "gonflee",
+    "fuyante",
+    "onduleur"
+   ],
+   "points": [
+    "SE-03"
+   ],
+   "measures": [],
+   "visual": "Batteries"
+  },
+  {
+   "id": "phrase-bt-025-v1",
+   "domain": "lv-installations",
+   "title": "Borne de recharge exposée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "BT-025",
+   "category": "BT",
+   "criticality": "Majeure",
+   "wording": "Borne de recharge exposée aux chocs de véhicules ou mal fixée.",
+   "action": "Fixer la borne et installer une protection mécanique.",
+   "refs_to_check": [
+    "60364-7-722",
+    "60364-5-51"
+   ],
+   "keywords": [
+    "borne de recharge",
+    "vehicule electrique",
+    "arceau"
+   ],
+   "points": [
+    "VE-03",
+    "IN004-03"
+   ],
+   "measures": [],
+   "visual": "Borne de recharge"
   }
  ]
 }
