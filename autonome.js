@@ -5,7 +5,7 @@ const tx=async(m,f)=>{const d=await bd;return new Promise((ok,no)=>{const t=d.tr
 let sur=0;const persiste=()=>{if(!sur++)navigator.storage?.persist?.().catch(()=>{})};
 const db={collection:b=>({get:async()=>({docs:(await tx('readonly',o=>o.getAll(IDBKeyRange.bound(b+'/',b+'/\uffff')))).map(v=>({data:()=>v}))})}),doc:p=>({set:v=>{persiste();return tx('readwrite',o=>o.put(v,p))},delete:()=>tx('readwrite',o=>o.delete(p))})};
 // iPhone : le partage doit partir d'un appui, d'où la petite fenêtre « Fichier prêt »
-const TY={pdf:'application/pdf',png:'image/png',svg:'image/svg+xml',json:'application/json',txt:'text/plain'};
+const TY={pdf:'application/pdf',png:'image/png',svg:'image/svg+xml',json:'application/json',txt:'text/plain',csv:'text/csv'};
 const lien=f=>{const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=f.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),6e4)};
 const save=({filename,data})=>{const ty=TY[filename.split('.').pop()]||'application/octet-stream',f=new File([data],filename,{type:ty});if(!matchMedia('(pointer:coarse)').matches){lien(f);return Promise.resolve({status:'saved'})}
  return new Promise((ok,no)=>{document.querySelector('.fpret')?.querySelector('.x').click();const d=document.createElement('div');d.className='fpret';d.setAttribute('role','dialog');d.setAttribute('aria-label','Fichier prêt');d.innerHTML='<p><b>Fichier prêt</b><br><span></span></p><div class="row"><button class="p">Partager ou enregistrer</button><button class="x">Fermer</button></div>';d.querySelector('span').textContent=filename;const[p,x]=d.querySelectorAll('button'),fin=()=>{d.remove();ok({status:'saved'})};

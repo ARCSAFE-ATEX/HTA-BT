@@ -118,4 +118,4 @@ $('rapb').addEventListener('click',async e=>{const b=e.target.closest('button');
 const pret=async()=>{if(PHs!==S().id)await photos().catch(()=>{});lien();return pages()};
 $('rapw').onclick=async()=>{const b=$('rapw');b.disabled=true;try{const P=await pret();$('rapv').innerHTML=P.map((p,i)=>`<figure aria-label="Page ${i+1}">${p.s}</figure>`).join('');$('rapv').scrollIntoView({block:'start'});dit('')}catch{dit("L'aperçu n'a pas pu être créé.")}b.disabled=false};
 $('rapp').onclick=async()=>{const b=$('rapp');b.disabled=true;dit('Création du PDF…');try{const P=await pret(),f=await PDFV(P,'A4',["Rapport d'inspection",S().nom].filter(Boolean).join(', '));try{await c.dl().save({filename:c.nomf()+'-rapport-inspection.pdf',data:f});dit(`Rapport créé, ${pl(P.length,'page')}.`)}catch(x){dit(/cancel|declin|denied/i.test(x?.code||'')?'':"Le fichier n'a pas pu être enregistré.")}}catch{dit("Le PDF n'a pas pu être créé.")}b.disabled=false};
-return{ouvre,rendu,reprend,oublie,pages,auto,pret}};
+return{ouvre,rendu,reprend,oublie,pages,auto,pret,MEP:{larg,lignes,T,im,boite}}};

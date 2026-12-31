@@ -109,7 +109,7 @@ return{pages,svg,compo,bande,nomen,enr}};
 // PDF vectoriel : [{s,w,h}] -> Blob. Traits et textes restent nets et cherchables ; un texte hors police (arabe, par exemple) devient une image
 window.PDFV=async(PG,fmt='A3',titre='')=>{
 const e8=new TextEncoder(),B=[],off=[];let n=0;const w=b=>{const u=typeof b==='string'?e8.encode(b):b;B.push(u);n+=u.length},N=v=>String(+v.toFixed(2)),dim=f=>f==='A4'?[841.89,595.28]:[1190.55,841.89];
-const WA={'€':128,'‚':130,'„':132,'…':133,'Œ':140,'‘':145,'’':146,'“':147,'”':148,'•':149,'–':150,'—':151,'œ':156,'™':153},SYM={'Δ':68,'Ω':87,'≥':179,'≤':163,'≠':185,'→':174,'←':172,'≈':187},oc=c=>'\\'+c.toString(8).padStart(3,'0');
+const WA={'€':128,'‚':130,'„':132,'…':133,'Œ':140,'‘':145,'’':146,'“':147,'”':148,'•':149,'–':150,'—':151,'œ':156,'™':153},SYM={'Δ':68,'Ω':87,'≥':179,'≤':163,'≠':185,'→':174,'←':172,'≈':187,'√':214,'φ':106,'λ':108,'ρ':114},oc=c=>'\\'+c.toString(8).padStart(3,'0');
 const code=c=>{const k=c.charCodeAt(0);return c==='−'?[0,45]:c==='\u202f'||c==='\u2009'?[0,32]:WA[c]?[0,WA[c]]:SYM[c]?[1,SYM[c]]:k<256&&k>31?[0,k]:null},rgb=c=>{const m=/rgba?\(([^)]+)\)/.exec(c);if(!m)return null;const q=m[1].split(/[ ,/]+/).map(Number);return q.length>3&&!q[3]?null:q.slice(0,3).map(v=>N(v/255)).join(' ')};
 const mes=document.createElement('canvas').getContext('2d'),oct=u=>Uint8Array.from(atob(u.split(',')[1]),c=>c.charCodeAt(0)),objs=[],aj=o=>objs.push(o)+5;
 const pg=[];for(const d of PG){const box=document.createElement('div');box.style.cssText='position:fixed;left:-99999px;top:0';box.innerHTML=d.s;document.body.append(box);const S=box.firstChild;S.setAttribute('width',d.w);S.setAttribute('height',d.h);
