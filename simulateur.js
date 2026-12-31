@@ -28,7 +28,7 @@ function volet(){const P=x.poste(),q=sim(),s=q.s,V=MAN.plan(P),nv=V.filter(v=>!P
 const zone=(P,m)=>{const d=String(m.d),n=+d.slice(-1);if(m.a==='vat'||m.a==='mt')return d[0]==='c'?'a'+d[1]:d==='b2'?'g':d==='b1'||d==='mb'?'p':d;if(/^(a\d|ta|r\d|tr)/.test(d)||/^[XY]/.test(d))return'a'+(/^[XY]/.test(d)?n-1:n);return P.tr.length?'t0':'p'};
 function scene(){const P=x.poste(),q=sim(),v=$('siv3'),w=$('siv2');for(const e of $('s23').children)e.setAttribute('aria-pressed',(e.dataset.s23==='3')===!!en3);$('sicam').hidden=!en3;$('siz').hidden=!!en3;v.hidden=!en3;w.hidden=!!en3;$('sil3').hidden=!en3;
  if(!en3){anim=null;const d=PO.etape(q.s,null),W=w.clientWidth||600,H=w.clientHeight||400;if(!z2)z2=Math.max(.5,Math.min(1.6,Math.min(W/d.w,H/d.h)));w.innerHTML=d.s;w.firstChild.setAttribute('width',d.w*z2);w.firstChild.setAttribute('height',d.h*z2);return}
- if(!window.P3||!window.GESTE){x.attend(v);x.charge().then(()=>{if(x.ici()&&en3)scene()},()=>{if(en3)v.textContent="La vue 3D n'a pas pu être chargée. Revenez en 2D : la simulation continue."});return}
+ if(!window.P3||!window.GESTE){const sors=()=>$('s23').querySelector('[data-s23="2"]').click();x.attend(v,sors);x.charge().then(()=>{if(x.ici()&&en3)scene()},()=>{if(en3)x.panne(v,()=>scene(),sors)});return}
  let e=$('sib3');if(!e){e=document.createElement('div');e.id='sib3';v.replaceChildren(e);vu=''}
  try{P3.monte(e,P,x.o3(),()=>{});GESTE.dire(t=>{$('sig').textContent=t});const a=anim;anim=null;
   if(a){GESTE.pret(P,zone(P,a.m));GESTE.joue([{ph:'',t:'',st:a.s0},{ph:a.m.a==='vat'?"Vérification d'absence de tension":'Manœuvre',t:a.t,st:a.s1}],1,{fin:()=>{}})}
