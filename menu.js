@@ -17,7 +17,7 @@ const M=[
  {nom:'Transfos',ic:'M12 3.500a5 5 0 1 0 0 10a5 5 0 1 0 0-10M12 10.500a5 5 0 1 0 0 10a5 5 0 1 0 0-10',p:[['pos','trf','Transformateurs'],['pos','dis','Disjoncteur général']]},
  {nom:'Terre',long:'Terre et neutre',ic:'M12 3v10M4 13h16M7 17h10M10 21h4',p:[['pos','ter','Plan de terre']]},
  {nom:'Verrous',long:'Verrouillages',ic:'M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4M12 15v3',p:[['pos','ver','Verrouillages']]}]},
-{id:'dos',nom:'Dossier & Export',ic:'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7',e:[{nom:'Dossier &amp; Export',ic:'',p:[['arm','prj','Cartouche'],['pos','car','',1],['arm','ind','Révisions'],['exp','','Exports']]}]},
+{id:'dos',nom:'Dossier & Export',ic:'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7',e:[{nom:'Dossier &amp; Export',ic:'',p:[['arm','prj','Cartouche'],['pos','car','',1],['arm','ind','Révisions'],['exp','not','Note de calcul'],['exp','exp','Exports']]}]},
 {id:'prj',g:'Archive',nom:'Mes études',ic:'M3 6h7l2 3h9v11H3z',e:[{nom:'Mes études',ic:'',p:[['aff','lis','Études'],['aff','cor','Corbeille'],['aff','sec','Fichier de secours']]}]},
 {id:'sim',g:'Outils',nom:'Simulateur',ic:'M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10',e:[
  {nom:'Démonstration',ic:'M4 12h7M11 12l7-6M18 12h3M4 9v6M21 9v6M9 19h6',p:[['pos','sim','Démonstration']]},
