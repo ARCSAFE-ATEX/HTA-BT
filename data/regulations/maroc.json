@@ -1,0 +1,43 @@
+{
+  "entries": [
+    {
+      "id": "loi-n-65-99-edition-tbc",
+      "domain": "regulation",
+      "title": null,
+      "issuing_body": null,
+      "reference_code": "Loi n° 65-99",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Code du travail (Maroc)",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition. Organisme à préciser."
+    },
+    {
+      "id": "arrete-conjoint-n-1263-91-du-01-04-1993-edition-tbc",
+      "domain": "regulation",
+      "title": null,
+      "issuing_body": null,
+      "reference_code": "Arrêté conjoint n° 1263-91 du 01/04/1993",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Règlement général de sécurité des centres emplisseurs, dépôts et stockages fixes de GPL (Maroc)",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition. Organisme à préciser."
+    },
+    {
+      "id": "arrete-conjoint-n-2538-23-du-11-10-2023-edition-tbc",
+      "domain": "regulation",
+      "title": null,
+      "issuing_body": null,
+      "reference_code": "Arrêté conjoint n° 2538-23 du 11/10/2023",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Modalités et conditions du contrôle des installations électriques (Maroc)",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition. Organisme à préciser."
+    }
+  ]
+}

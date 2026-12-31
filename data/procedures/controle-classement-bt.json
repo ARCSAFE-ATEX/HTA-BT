@@ -1,0 +1,771 @@
+{
+  "entries": [
+    {
+      "id": "classement-isolement-v1",
+      "domain": "lv-installations",
+      "title": "Résistance d'isolement",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : résistance d'isolement.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "isolement",
+        "megohm",
+        "megohmmetre",
+        "courant de fuite"
+      ],
+      "points": [
+        "PR001-08",
+        "PR004-04",
+        "IN001-08",
+        "IN005-04"
+      ]
+    },
+    {
+      "id": "classement-continuite-v1",
+      "domain": "lv-installations",
+      "title": "Continuité et liaisons équipotentielles",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : continuité et liaisons équipotentielles.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "continuite",
+        "conducteur de protection",
+        "liaison equipotentielle",
+        "equipotentialite",
+        "masse non reliee",
+        "non relie a la terre",
+        "fil de terre",
+        "vert jaune",
+        "conducteur pe"
+      ],
+      "points": [
+        "PR001-09",
+        "PR003-10",
+        "PR004-06",
+        "IN001-07",
+        "IN001-03",
+        "IN004-07",
+        "TE001-10"
+      ]
+    },
+    {
+      "id": "classement-prise-terre-v1",
+      "domain": "lv-installations",
+      "title": "Prise de terre",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : prise de terre.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "prise de terre",
+        "resistance de terre",
+        "barrette de terre",
+        "piquet de terre",
+        "puits de terre",
+        "reseau de terre",
+        "boucle de defaut",
+        "regime de neutre"
+      ],
+      "points": [
+        "PR003-09",
+        "PR004-06",
+        "IN001-07",
+        "IN004-06"
+      ]
+    },
+    {
+      "id": "classement-differentiel-v1",
+      "domain": "lv-installations",
+      "title": "Dispositifs différentiels",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : dispositifs différentiels.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "differentiel",
+        "ddr",
+        "30 ma",
+        "300 ma",
+        "500 ma",
+        "ne declenche pas",
+        "temps de declenchement"
+      ],
+      "points": [
+        "IN001-09",
+        "IN003-05",
+        "IN004-02",
+        "IN004-06"
+      ]
+    },
+    {
+      "id": "classement-echauffement-v1",
+      "domain": "lv-installations",
+      "title": "Échauffements",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : échauffements.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "echauffement",
+        "point chaud",
+        "surchauffe",
+        "brule",
+        "noirci",
+        "fondu",
+        "carbonise",
+        "thermographie",
+        "thermogramme",
+        "infrarouge"
+      ],
+      "points": [
+        "IN001-06",
+        "IN003-04",
+        "TH001-04",
+        "TH001-05",
+        "TH001-06",
+        "TH001-07"
+      ]
+    },
+    {
+      "id": "classement-enveloppe-v1",
+      "domain": "lv-installations",
+      "title": "Enveloppes et indices de protection",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : enveloppes et indices de protection.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "presse etoupe",
+        "obturateur",
+        "couvercle",
+        "capot",
+        "plastron",
+        "porte ouverte",
+        "armoire ouverte",
+        "enveloppe",
+        "coffret casse",
+        "indice de protection",
+        "etancheite",
+        "ip",
+        "ik"
+      ],
+      "points": [
+        "IN001-05",
+        "IN001-10",
+        "PR003-11",
+        "IN004-04"
+      ]
+    },
+    {
+      "id": "classement-contact-direct-v1",
+      "domain": "lv-installations",
+      "title": "Parties actives accessibles",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : parties actives accessibles.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "contact direct",
+        "partie active",
+        "piece nue",
+        "nu sous tension",
+        "fil nu",
+        "conducteur denude",
+        "borne accessible",
+        "cable denude",
+        "isolant abime"
+      ],
+      "points": [
+        "IN002-02",
+        "PR003-08",
+        "IN001-05",
+        "IN001-03"
+      ]
+    },
+    {
+      "id": "classement-surintensite-v1",
+      "domain": "lv-installations",
+      "title": "Protections contre les surintensités",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : protections contre les surintensités.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "fusible",
+        "shunt",
+        "ponte",
+        "pontage",
+        "disjoncteur",
+        "calibre",
+        "surcharge",
+        "court circuit",
+        "pouvoir de coupure",
+        "selectivite"
+      ],
+      "points": [
+        "IN001-04",
+        "IN001-10",
+        "PR002-04",
+        "PR002-05",
+        "PR002-07",
+        "PR004-02"
+      ]
+    },
+    {
+      "id": "classement-acces-local-v1",
+      "domain": "lv-installations",
+      "title": "Accès aux locaux et tableaux",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : accès aux locaux et tableaux.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "verrou",
+        "serrure",
+        "local electrique",
+        "local ouvert",
+        "acces public",
+        "accessible au public",
+        "cadenas"
+      ],
+      "points": [
+        "IN002-01",
+        "US001-03",
+        "PR002-09"
+      ]
+    },
+    {
+      "id": "classement-serrage-v1",
+      "domain": "lv-installations",
+      "title": "Serrage et connexions",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : serrage et connexions.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "serrage",
+        "desserre",
+        "connexion",
+        "borne",
+        "cosse"
+      ],
+      "points": [
+        "PR003-08",
+        "IN001-03"
+      ]
+    },
+    {
+      "id": "classement-cheminement-v1",
+      "domain": "lv-installations",
+      "title": "Câbles et cheminements",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : câbles et cheminements.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "chemin de cable",
+        "goulotte",
+        "cable",
+        "rayon de courbure",
+        "fixation",
+        "cable volant",
+        "cable aerien",
+        "conduit"
+      ],
+      "points": [
+        "PR003-03",
+        "PR003-04",
+        "PR003-05",
+        "PR003-06",
+        "IN004-05"
+      ]
+    },
+    {
+      "id": "classement-coupe-feu-v1",
+      "domain": "lv-installations",
+      "title": "Traversées coupe-feu",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : traversées coupe-feu.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "coupe feu",
+        "calfeutrement",
+        "rebouchage",
+        "rebouche",
+        "traversee",
+        "tremie"
+      ],
+      "points": [
+        "PR001-07",
+        "IN002-03"
+      ]
+    },
+    {
+      "id": "classement-eclairage-securite-v1",
+      "domain": "lv-installations",
+      "title": "Éclairage de sécurité",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : éclairage de sécurité.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "eclairage de securite",
+        "bloc de secours",
+        "baes",
+        "balisage",
+        "issue de secours",
+        "evacuation"
+      ],
+      "points": [
+        "PR001-10",
+        "IN002-05"
+      ]
+    },
+    {
+      "id": "classement-combustible-v1",
+      "domain": "lv-installations",
+      "title": "Stockage près des matériels électriques",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : stockage près des matériels électriques.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "carton",
+        "stockage",
+        "stocke",
+        "combustible",
+        "encombre",
+        "archive",
+        "palette",
+        "papier"
+      ],
+      "points": [
+        "IN003-01",
+        "IN003-02"
+      ]
+    },
+    {
+      "id": "classement-poussiere-v1",
+      "domain": "lv-installations",
+      "title": "Empoussièrement",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : empoussièrement.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "poussiere",
+        "empoussierement",
+        "encrassement"
+      ],
+      "points": [
+        "IN003-03"
+      ]
+    },
+    {
+      "id": "classement-arret-urgence-v1",
+      "domain": "lv-installations",
+      "title": "Arrêt et coupure d'urgence",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : arrêt et coupure d'urgence.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "arret d urgence",
+        "coupure d urgence",
+        "coup de poing",
+        "coupure generale"
+      ],
+      "points": [
+        "PR004-11",
+        "IN002-07"
+      ]
+    },
+    {
+      "id": "classement-secours-v1",
+      "domain": "lv-installations",
+      "title": "Sources de secours",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : sources de secours.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "groupe electrogene",
+        "onduleur",
+        "batterie",
+        "inverseur",
+        "basculement",
+        "transfert de source",
+        "normal secours"
+      ],
+      "points": [
+        "PR001-03",
+        "PR001-04",
+        "PR004-10",
+        "IN002-04",
+        "PR002-03"
+      ]
+    },
+    {
+      "id": "classement-dossier-v1",
+      "domain": "lv-installations",
+      "title": "Dossier et documents",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : dossier et documents.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "schema",
+        "dossier",
+        "note de calcul",
+        "documentation",
+        "plan absent",
+        "plan non a jour",
+        "rapport precedent",
+        "rapport initial"
+      ],
+      "points": [
+        "IN001-01",
+        "PR001-01",
+        "PR003-01",
+        "TE001-01",
+        "IN005-01",
+        "IN005-02"
+      ]
+    },
+    {
+      "id": "classement-reperage-v1",
+      "domain": "lv-installations",
+      "title": "Repérage",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : repérage.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "reperage",
+        "repere",
+        "etiquette",
+        "etiquetage",
+        "non identifie",
+        "signalisation"
+      ],
+      "points": [
+        "PR003-06",
+        "PR004-07",
+        "IN001-01"
+      ]
+    },
+    {
+      "id": "classement-transformateur-v1",
+      "domain": "lv-installations",
+      "title": "Transformateurs",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : transformateurs.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "transformateur",
+        "transfo",
+        "huile",
+        "dessiccateur",
+        "silicagel",
+        "buchholz",
+        "gaz dissous",
+        "rigidite dielectrique",
+        "claquage"
+      ],
+      "points": [
+        "TE002-03",
+        "TE002-04",
+        "TE002-05",
+        "TE002-06",
+        "TE002-07",
+        "TE002-08",
+        "TE002-12",
+        "TH001-06",
+        "US001-05",
+        "PR002-02"
+      ]
+    },
+    {
+      "id": "classement-relais-v1",
+      "domain": "lv-installations",
+      "title": "Relais de protection",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : relais de protection.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "relais de protection",
+        "relais",
+        "injection secondaire",
+        "seuil de declenchement",
+        "reglage"
+      ],
+      "points": [
+        "PR004-08",
+        "PR004-02",
+        "TE002-09",
+        "TE002-10",
+        "TE002-11"
+      ]
+    },
+    {
+      "id": "classement-qualite-energie-v1",
+      "domain": "lv-installations",
+      "title": "Qualité de l'énergie",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : qualité de l'énergie.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "harmonique",
+        "thd",
+        "flicker",
+        "papillotement",
+        "creux de tension",
+        "surtension",
+        "microcoupure",
+        "desequilibre",
+        "frequence",
+        "variation de tension"
+      ],
+      "points": [
+        "TE001-04",
+        "TE001-05",
+        "TE001-06",
+        "TE001-07",
+        "TE001-08",
+        "TH001-08"
+      ]
+    },
+    {
+      "id": "classement-decharge-partielle-v1",
+      "domain": "lv-installations",
+      "title": "Décharges partielles et ultrasons",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : décharges partielles et ultrasons.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "decharge partielle",
+        "effet corona",
+        "ultrason",
+        "crepitement",
+        "tete de cable",
+        "isolateur",
+        "jeu de barres",
+        "cellule hta"
+      ],
+      "points": [
+        "US001-04",
+        "US001-05",
+        "US001-06",
+        "US001-07",
+        "US001-08"
+      ]
+    },
+    {
+      "id": "classement-corrosion-v1",
+      "domain": "lv-installations",
+      "title": "Corrosion des liaisons de terre",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : corrosion des liaisons de terre.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "corrosion",
+        "corrode",
+        "rouille",
+        "oxyde",
+        "oxydation"
+      ],
+      "points": [
+        "IN004-07",
+        "IN001-03"
+      ]
+    },
+    {
+      "id": "classement-exterieur-v1",
+      "domain": "lv-installations",
+      "title": "Matériels extérieurs",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : matériels extérieurs.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "candelabre",
+        "lampadaire",
+        "trappe",
+        "prise exterieure",
+        "borne de recharge",
+        "irve",
+        "uv"
+      ],
+      "points": [
+        "IN004-01",
+        "IN004-02",
+        "IN004-03",
+        "IN004-04"
+      ]
+    },
+    {
+      "id": "classement-consignation-v1",
+      "domain": "lv-installations",
+      "title": "Consignation",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : consignation.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "consignation",
+        "consigne",
+        "condamnation",
+        "hors tension"
+      ],
+      "points": [
+        "TE002-02",
+        "PR004-03"
+      ]
+    },
+    {
+      "id": "classement-incendie-v1",
+      "domain": "lv-installations",
+      "title": "Installations de sécurité incendie",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : installations de sécurité incendie.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "desenfumage",
+        "alarme incendie",
+        "sprinkler",
+        "surpresseur",
+        "ascenseur",
+        "monte pompier",
+        "cable resistant au feu",
+        "ssi",
+        "detection incendie"
+      ],
+      "points": [
+        "PR001-05",
+        "PR001-06",
+        "PR001-11",
+        "PR001-12",
+        "PR001-13",
+        "PR002-11",
+        "IN002-06"
+      ]
+    }
+  ]
+}

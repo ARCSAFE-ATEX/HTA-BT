@@ -1,0 +1,243 @@
+{
+  "entries": [
+    {
+      "id": "classement-atex-adequation-v1",
+      "domain": "atex",
+      "title": "Adéquation du matériel à la zone",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : adéquation du matériel à la zone.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "non atex",
+        "materiel ex",
+        "zone 0",
+        "zone 1",
+        "zone 2",
+        "zone 20",
+        "zone 21",
+        "zone 22",
+        "groupe de gaz",
+        "classe de temperature",
+        "epl",
+        "categorie"
+      ],
+      "points": [
+        "ATEX-01",
+        "ATEX-06"
+      ]
+    },
+    {
+      "id": "classement-atex-document-v1",
+      "domain": "atex",
+      "title": "Document et certificats",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : document et certificats.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "drpce",
+        "epd",
+        "certificat",
+        "iecex",
+        "compex",
+        "document relatif a la protection"
+      ],
+      "points": [
+        "ATEX-02",
+        "ATEX-03",
+        "ATEX-12"
+      ]
+    },
+    {
+      "id": "classement-atex-zonage-v1",
+      "domain": "atex",
+      "title": "Zonage et signalisation",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : zonage et signalisation.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "zonage",
+        "plan de zone",
+        "zone classee",
+        "panneau ex",
+        "signalisation",
+        "pictogramme"
+      ],
+      "points": [
+        "ATEX-04",
+        "ATEX-05"
+      ]
+    },
+    {
+      "id": "classement-atex-marquage-v1",
+      "domain": "atex",
+      "title": "Marquage",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : marquage.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "marquage",
+        "plaque signaletique",
+        "plaque illisible"
+      ],
+      "points": [
+        "ATEX-06"
+      ]
+    },
+    {
+      "id": "classement-atex-entree-cable-v1",
+      "domain": "atex",
+      "title": "Entrées de câbles et obturateurs",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : entrées de câbles et obturateurs.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "presse etoupe",
+        "obturateur",
+        "entree de cable",
+        "bouchon"
+      ],
+      "points": [
+        "ATEX-07"
+      ]
+    },
+    {
+      "id": "classement-atex-enveloppe-v1",
+      "domain": "atex",
+      "title": "Enveloppes et joints",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : enveloppes et joints.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "joint",
+        "boulon",
+        "vis manquante",
+        "enveloppe",
+        "antideflagrant",
+        "ex d",
+        "couvercle",
+        "corrosion"
+      ],
+      "points": [
+        "ATEX-08"
+      ]
+    },
+    {
+      "id": "classement-atex-terre-v1",
+      "domain": "atex",
+      "title": "Terre et équipotentialité",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : terre et équipotentialité.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "terre",
+        "equipotentielle",
+        "equipotentialite",
+        "electrostatique",
+        "continuite"
+      ],
+      "points": [
+        "ATEX-09"
+      ]
+    },
+    {
+      "id": "classement-atex-si-v1",
+      "domain": "atex",
+      "title": "Sécurité intrinsèque",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : sécurité intrinsèque.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "securite intrinseque",
+        "ex i",
+        "barriere zener",
+        "cable bleu"
+      ],
+      "points": [
+        "ATEX-10"
+      ]
+    },
+    {
+      "id": "classement-atex-poussiere-v1",
+      "domain": "atex",
+      "title": "Dépôts de poussières",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : dépôts de poussières.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "poussiere",
+        "depot",
+        "farine",
+        "silo"
+      ],
+      "points": [
+        "ATEX-11"
+      ]
+    },
+    {
+      "id": "classement-atex-travaux-v1",
+      "domain": "atex",
+      "title": "Travaux en zone",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : travaux en zone.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "permis de feu",
+        "permis de travail",
+        "mode operatoire"
+      ],
+      "points": [
+        "ATEX-13"
+      ]
+    }
+  ]
+}

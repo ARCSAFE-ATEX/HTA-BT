@@ -1,0 +1,264 @@
+{
+  "entries": [
+    {
+      "id": "classement-foudre-dossier-v1",
+      "domain": "lightning",
+      "title": "Dossier foudre",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : dossier foudre.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "arf",
+        "etf",
+        "analyse du risque",
+        "etude technique",
+        "carnet de bord",
+        "notice de maintenance",
+        "dossier foudre",
+        "doe"
+      ],
+      "points": [
+        "FO001-01",
+        "FO001-02",
+        "FO001-03"
+      ]
+    },
+    {
+      "id": "classement-foudre-capture-v1",
+      "domain": "lightning",
+      "title": "Dispositif de capture",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : dispositif de capture.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "paratonnerre",
+        "pda",
+        "pointe",
+        "tete active",
+        "dispositif de capture",
+        "mat",
+        "maillage",
+        "cage maillee",
+        "rayon de protection"
+      ],
+      "points": [
+        "FO001-04",
+        "FO001-05",
+        "FO001-06",
+        "FO001-07",
+        "FO001-08"
+      ]
+    },
+    {
+      "id": "classement-foudre-descente-v1",
+      "domain": "lightning",
+      "title": "Conducteurs de descente",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : conducteurs de descente.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "descente",
+        "conducteur de descente",
+        "fourreau",
+        "collier",
+        "ruban de cuivre",
+        "borne de coupure",
+        "joint de controle"
+      ],
+      "points": [
+        "FO001-09",
+        "FO001-10",
+        "FO001-11",
+        "FO001-12",
+        "FO001-13",
+        "FO001-14"
+      ]
+    },
+    {
+      "id": "classement-foudre-terre-v1",
+      "domain": "lightning",
+      "title": "Prises de terre foudre",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : prises de terre foudre.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "terre foudre",
+        "prise de terre",
+        "resistance de terre",
+        "barrette de coupure",
+        "regard",
+        "patte d oie",
+        "piquet",
+        "interconnexion"
+      ],
+      "points": [
+        "FO001-15",
+        "FO001-16",
+        "FO001-17",
+        "FO001-18"
+      ]
+    },
+    {
+      "id": "classement-foudre-compteur-v1",
+      "domain": "lightning",
+      "title": "Compteur, liaisons et séparation",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : compteur, liaisons et séparation.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "compteur",
+        "coup de foudre",
+        "distance de separation",
+        "liaison equipotentielle",
+        "antenne"
+      ],
+      "points": [
+        "FO001-19",
+        "FO001-20",
+        "FO001-21"
+      ]
+    },
+    {
+      "id": "classement-foudre-interne-v1",
+      "domain": "lightning",
+      "title": "Équipotentialité interne et blindages",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : équipotentialité interne et blindages.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "blindage",
+        "ecran de cable",
+        "equipotentialite interne",
+        "barre d equipotentialite"
+      ],
+      "points": [
+        "FO001-22",
+        "FO001-23"
+      ]
+    },
+    {
+      "id": "classement-foudre-parafoudre-v1",
+      "domain": "lightning",
+      "title": "Parafoudres",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : parafoudres.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "parafoudre",
+        "spd",
+        "longueur de cablage"
+      ],
+      "points": [
+        "FO001-24",
+        "FO001-25",
+        "FO001-26",
+        "FO001-27"
+      ]
+    },
+    {
+      "id": "classement-foudre-corrosion-v1",
+      "domain": "lightning",
+      "title": "Corrosion des conducteurs et connexions foudre",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : corrosion des conducteurs et connexions foudre.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "corrosion",
+        "corrode",
+        "rouille",
+        "oxyde",
+        "oxydation"
+      ],
+      "points": [
+        "FO001-12",
+        "FO001-16"
+      ]
+    },
+    {
+      "id": "classement-foudre-parafoudre-etat-v1",
+      "domain": "lightning",
+      "title": "État des parafoudres",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : état des parafoudres.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "cartouche",
+        "deconnecteur",
+        "fin de vie",
+        "voyant",
+        "hors service"
+      ],
+      "points": [
+        "FO001-25",
+        "FO001-27"
+      ]
+    },
+    {
+      "id": "classement-foudre-orage-v1",
+      "domain": "lightning",
+      "title": "Prévention en période orageuse",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mots de terrain qui orientent une capture vers des points de contrôle : prévention en période orageuse.",
+      "source_notes": "Mots-clés rédigés pour l'application, sans source normative, à relire par une personne compétente. Points repris de l'export « Contrôle électrique, ATEX et foudre ». Organisme, référence et date d'effet : sans objet à ce stade.",
+      "keywords": [
+        "orage",
+        "orageux",
+        "alerte foudre",
+        "detecteur d orage"
+      ],
+      "points": [
+        "FO001-28"
+      ]
+    }
+  ]
+}

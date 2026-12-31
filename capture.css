@@ -1,0 +1,43 @@
+/* Capture rapide et classement : couleurs et boutons repris de controle-atex.html */
+main{padding-bottom:6.5rem!important}
+#capb{position:fixed;z-index:15;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 22px;border-radius:28px;background:var(--color-bleu);color:#fff;font-weight:600;box-shadow:0 4px 16px #10304f59}
+#capb:hover{background:var(--color-bleu-fonce)}
+#capb svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#capb b{min-width:24px;padding:1px 7px;border-radius:12px;background:#fff;color:var(--color-marine);text-align:center;font-size:.875rem}
+#capd{width:min(720px,100vw);max-width:none;max-height:min(94dvh,960px);margin:auto;padding:0;border:0;border-radius:12px;background:var(--color-fond);color:var(--color-encre);overflow:auto;overscroll-behavior:contain}
+#capd::backdrop{background:#10304f99}
+#capd header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;background:var(--color-marine);color:#fff}
+#capd header h2{flex:1;font-size:1.2rem;font-weight:600}
+#capd header button{min-width:44px;min-height:44px;font-size:1.5rem}
+#capd nav{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--color-trait);background:#fff}
+#capd nav button{min-height:48px;font-weight:600;border-bottom:3px solid transparent}
+#capd nav button[aria-pressed=true]{border-color:var(--color-bleu);color:var(--color-bleu-fonce)}
+#capc{display:grid;gap:16px;padding:16px}
+#capc label,#capc legend{display:block;margin-bottom:4px;font-size:.875rem;font-weight:600}
+#capc .l{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#capc .g{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr))}
+#capc .val{display:grid;grid-template-columns:minmax(0,1fr) 7.5rem;gap:8px}
+#capc .val input{font-size:1.25rem;font-weight:600}
+#capc .grand{min-height:56px;flex:1 1 140px}
+#capc img{max-height:200px;max-width:100%;border-radius:6px;border:1px solid var(--color-trait)}
+#capc li img{height:72px;width:72px;object-fit:cover}
+#capc audio{width:100%;max-width:340px;height:44px}
+#capc .aide{font-size:.875rem;color:var(--color-gris)}
+#capc .alerte{padding:10px 12px;border-radius:6px;background:var(--color-alerte-pale);color:var(--color-alerte);font-weight:600}
+#capc .erreur{padding:10px 12px;border-radius:6px;background:var(--color-danger-pale);color:var(--color-danger);font-weight:600}
+#capc .ok{padding:10px 12px;border-radius:6px;background:var(--color-conforme-pale);color:var(--color-conforme);font-weight:600}
+#capc .enr{background:var(--color-danger);border-color:var(--color-danger);color:#fff}
+#capc li.carte,#capc .carte{display:flex;gap:12px;padding:12px;border:1px solid var(--color-trait);border-radius:8px;background:#fff}
+#capc .carte>div{flex:1;min-width:0;overflow-wrap:anywhere}
+#capc ul{display:grid;gap:10px}
+#capc .choix{display:flex;gap:12px;padding:12px;margin:0;border:1px solid var(--color-trait);border-radius:8px;background:#fff;font-size:1rem;font-weight:400;cursor:pointer}
+#capc .choix:has(:checked){border-color:var(--color-bleu);background:var(--color-bleu-pale);box-shadow:inset 0 0 0 1px var(--color-bleu)}
+#capc .choix input{flex:none;width:20px;height:20px;margin-top:2px;accent-color:var(--color-bleu)}
+#capc .choix:has(:disabled){opacity:.55;cursor:default}
+#capc .choix span{display:block;min-width:0}
+#capc .choix>span{flex:1}
+#capc .choix .st{display:inline-block}
+#capc .st{display:inline-block;margin-left:4px;padding:0 6px;border-radius:4px;background:var(--color-alerte-pale);color:var(--color-alerte);font-size:.8rem;font-weight:600}
+#capc .st.v{background:var(--color-conforme-pale);color:var(--color-conforme)}
+@media(max-width:640px){#capd{width:100vw;height:100dvh;max-height:none;border-radius:0}}
+@media print{#capb,#capd{display:none!important}main{padding-bottom:0!important}}

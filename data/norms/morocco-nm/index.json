@@ -168,6 +168,71 @@
       "status": "pending_imanor_check",
       "scope": null,
       "source_notes": "Référence et édition reprises de la liste de travail de CLAUDE.md, non vérifiées auprès de l'IMANOR. À compléter : domaine, titre officiel, date d'effet, domaine d'application, normes remplacées."
+    },
+    {
+      "id": "nm-06-1-012-edition-tbc",
+      "domain": "hv-installations",
+      "title": null,
+      "issuing_body": "IMANOR",
+      "reference_code": "NM 06.1.012",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "pending_imanor_check",
+      "scope": "Postes de livraison alimentés par un réseau HTA jusqu’à 33 kV",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Existence et édition à confirmer auprès de l'IMANOR. Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "nm-06-1-225-edition-tbc",
+      "domain": "electrical-safety",
+      "title": null,
+      "issuing_body": "IMANOR",
+      "reference_code": "NM 06.1.225",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "pending_imanor_check",
+      "scope": "Opérations sur les ouvrages et installations électriques, prévention du risque électrique",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Existence et édition à confirmer auprès de l'IMANOR. Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "nm-iec-62305-1-edition-tbc",
+      "domain": "lightning",
+      "title": null,
+      "issuing_body": "IMANOR",
+      "reference_code": "NM IEC 62305-1",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "pending_imanor_check",
+      "scope": "Protection contre la foudre, principes généraux",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Existence et édition à confirmer auprès de l'IMANOR. Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "nm-iec-62305-2-edition-tbc",
+      "domain": "lightning",
+      "title": null,
+      "issuing_body": "IMANOR",
+      "reference_code": "NM IEC 62305-2",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "pending_imanor_check",
+      "scope": "Protection contre la foudre, évaluation des risques",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Existence et édition à confirmer auprès de l'IMANOR. Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "nm-iec-62305-3-edition-tbc",
+      "domain": "lightning",
+      "title": null,
+      "issuing_body": "IMANOR",
+      "reference_code": "NM IEC 62305-3",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "pending_imanor_check",
+      "scope": "Protection contre la foudre, dommages physiques sur les structures et risques humains",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Existence et édition à confirmer auprès de l'IMANOR. Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
     }
   ]
 }

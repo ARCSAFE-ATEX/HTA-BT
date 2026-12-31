@@ -1,0 +1,82 @@
+{
+  "entries": [
+    {
+      "id": "iec-60079-0-edition-tbc",
+      "domain": "atex",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60079-0",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Matériel, exigences générales",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-60079-10-1-edition-tbc",
+      "domain": "atex",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60079-10-1",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Classement des emplacements, gaz",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-60079-10-2-edition-tbc",
+      "domain": "atex",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60079-10-2",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Classement des emplacements, poussières",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-60079-14-edition-tbc",
+      "domain": "atex",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60079-14",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Conception, choix et construction des installations",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-60079-17-edition-tbc",
+      "domain": "atex",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC 60079-17",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Inspection et entretien des installations",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    },
+    {
+      "id": "iec-ts-60079-32-1-edition-tbc",
+      "domain": "atex",
+      "title": null,
+      "issuing_body": "IEC",
+      "reference_code": "IEC TS 60079-32-1",
+      "edition_or_year": null,
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Dangers électrostatiques, recommandations",
+      "source_notes": "Référence et objet repris de l'export de l'application « Contrôle électrique, ATEX et foudre ». Non vérifié à la source. À compléter : titre officiel, édition, date d'effet, textes remplacés. Identifiant provisoire, à fixer avec l'édition."
+    }
+  ]
+}
