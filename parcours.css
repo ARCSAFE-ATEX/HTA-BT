@@ -1,18 +1,8 @@
 /* Parcours guidé de controle-atex.html : étapes, écrans courts, blocs repliés, réserves. Couleurs : theme-arcsafe.css. */
-.nav4{grid-template-columns:repeat(4,1fr)}
-@media(min-width:48rem){.nav4{grid-template-columns:1fr}}
 /* Titre sur toute la ligne : numéro, statut et aperçu tiennent sur la suivante */
 .titre-m{flex:1 1 100%;font-size:1.375rem}
 header:has(>.titre-m){column-gap:8px}.titre-m~span{font-size:.9375rem}.titre-m~.bouton{padding-inline:12px}
 @media(min-width:64rem){.titre-m{flex:none;font-size:1.5rem}}
-/* Cinq étapes. Téléphone : numéros, et le nom de l'étape en cours */
-.etapes{display:flex;gap:4px;margin-bottom:12px}
-.etapes button{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:4px;border:1px solid var(--color-trait);border-radius:8px;background:#fff;font-weight:600}
-.etapes i{font-style:normal;font-variant-numeric:tabular-nums}
-.etapes button:hover{background:var(--color-bleu-pale)}
-.etapes [aria-current]{flex:none;padding:4px 16px;background:var(--color-marine)!important;border-color:var(--color-marine);color:#fff}
-@media(max-width:47.99rem){.etapes button:not([aria-current]) span{display:none}}
-@media(min-width:48rem){.etapes [aria-current]{flex:1}}
 .ecrans{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--color-trait);margin-bottom:16px}
 .ecrans button{flex:none;min-height:48px;padding:0 14px;border-bottom:4px solid transparent;font-weight:600;color:var(--color-gris);white-space:nowrap}
 .ecrans [aria-current]{border-color:var(--color-bleu);color:var(--color-encre)}
@@ -57,3 +47,33 @@ header:has(>.titre-m){column-gap:8px}.titre-m~span{font-size:.9375rem}.titre-m~.
 @media print{.etapes,.ecrans,.pied{display:none}}
 .deroule{list-style:none;counter-reset:d;display:grid;gap:6px;margin:8px 0 16px;padding:0}.deroule li{counter-increment:d;display:flex;gap:10px;align-items:baseline}.deroule li::before{content:counter(d);flex:none;width:26px;height:26px;border-radius:50%;background:var(--color-marine);color:#fff;font-weight:600;text-align:center;line-height:26px}
 .types>h2{font-size:1.25rem}
+
+/* Menu latéral vertical, sur téléphone comme sur grand écran : navigation, puis parcours de la mission */
+.lateral{display:grid;grid-template-columns:5rem minmax(0,1fr);min-height:100dvh}
+@media(min-width:48rem){.lateral{grid-template-columns:5.5rem minmax(0,1fr)}}
+@media(min-width:80rem){.lateral{grid-template-columns:15.5rem minmax(0,1fr)}}
+.rail-c{position:sticky;top:0;display:flex;flex-direction:column;height:calc(100dvh - 64px - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain}
+@media(min-width:48rem){.rail-c{height:100dvh;padding-bottom:150px}}
+.nav4{display:flex;flex-direction:column;gap:2px;padding:0 4px}
+.nav4 a{padding:8px 2px;font-size:.8125rem;line-height:1.15;text-align:center;border-radius:6px}
+@media(min-width:80rem){.nav4{padding:0 12px}.nav4 a{padding:8px 12px;font-size:1rem;text-align:left}}
+.rail-p{margin-top:12px;padding:10px 4px 8px;border-top:1px solid rgb(255 255 255/.3)}
+.rail-p ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.rail-t{margin-bottom:6px;font-size:.6875rem;font-weight:700;letter-spacing:.06em;text-align:center;text-transform:uppercase;color:rgb(255 255 255/.8)}
+.rail-e{position:relative;display:flex;flex-direction:column;align-items:center;gap:3px;width:100%;min-height:58px;padding:6px 2px;border-radius:6px;color:#fff;font-size:.75rem;line-height:1.1;text-align:center}
+.rail-e:hover{background:var(--color-marine-clair)}
+.rail-e i{display:grid;place-items:center;flex:none;width:30px;height:30px;border:2px solid #fff;border-radius:50%;font-style:normal;font-weight:700;font-variant-numeric:tabular-nums}
+.rail-e i.ok{border-color:var(--color-bleu);background:var(--color-bleu)}
+.rail-e b{position:absolute;top:2px;right:6px;min-width:18px;padding:0 4px;border-radius:9px;background:#fff;color:var(--color-marine);font-size:.6875rem;line-height:18px}
+.rail-e[aria-current]{background:#fff;color:var(--color-marine);font-weight:700}
+.rail-e[aria-current] i{border-color:var(--color-marine);background:var(--color-marine);color:#fff}
+.rail-e[aria-current] b{background:var(--color-marine);color:#fff}
+@media(min-width:80rem){.rail-p{padding:10px 12px}.rail-t{padding-left:12px;text-align:left}.rail-e{flex-direction:row;gap:12px;min-height:48px;padding:6px 12px;font-size:1rem;text-align:left}.rail-e b{position:static;margin-left:auto}}
+/* Où j'en suis */
+.ou{display:grid;gap:8px;margin-bottom:12px}.ou-e{font-size:1.0625rem;font-weight:700}
+.ou-s{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:56px;padding:8px 12px;border:2px solid var(--color-bleu);border-radius:8px;background:#fff;color:var(--color-encre);text-align:left;text-decoration:none}
+.ou-s small{font-size:.8125rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--color-gris)}.ou-s b{font-size:1rem}
+.ou-s:hover{background:var(--color-bleu-pale)}.ou-s.ok{background:var(--color-bleu);color:#fff}.ou-s.ok small{color:#fff}
+@media print{.lateral{display:block}}
+/* Petit téléphone : menu et marges resserrés, rien ne dépasse */
+@media(max-width:23.99rem){.lateral{grid-template-columns:4.5rem minmax(0,1fr)}main{padding-inline:10px!important}.rail-e{font-size:.6875rem}.bloc,.plus,.panneau,.types,.types-l{min-width:0}.champ,select,textarea,input{max-width:100%}.bloc{padding:8px}}

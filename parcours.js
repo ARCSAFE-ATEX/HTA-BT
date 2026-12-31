@@ -70,13 +70,25 @@ const Types=({types,icones,choisie,surChoix})=>{const[q,Q]=R().useState(''),[o,O
   return F.map(f=>h('details',{key:f,name:'famille',className:'plus',open:choisie?types.find(t=>t.code===choisie)?.famille===f:undefined},h('summary',{key:'s'},h('span',{key:'t'},f),h('span',{key:'n',className:'nb'},types.filter(t=>t.famille===f).length)),h('div',{key:'c',className:'types-l'},types.filter(t=>t.famille===f).map(carte))))};
  return h('div',{className:'types'},h(Panne,{key:'p'}),debut&&!o?h('h2',{key:'e'},'Que venez-vous faire ?'):null,h('input',{key:'q',type:'search',className:'champ','aria-label':'Rechercher un type de mission',placeholder:'Rechercher : chantier, solaire, terre…',value:q,onChange:e=>Q(e.target.value)}),choix())};
 
+/* ---------- Où j'en suis : liste de ce qui reste à faire, affichée dans le menu latéral ---------- */
+let ctx=null;const ecoute=new Set(),publie=v=>{ctx=v;ecoute.forEach(f=>f())};
+const aFaire=(m,bilan)=>{const L=[],aj=(etape,ecran,texte)=>L.push({etape,ecran,texte});
+ if(!m.client?.trim())aj(0,0,'Client à renseigner');if(!m.site?.trim())aj(0,0,'Site à renseigner');
+ L.push(...manques(m));const n=bilan.total-bilan.faits;if(n>0)aj(3,0,s(n,'point')+' non contrôlé'+(n>1?'s':''));
+ const rang=x=>SUITE.findIndex(y=>y.e===x.etape&&y.x===(x.ecran??0));return L.sort((a,b)=>rang(a)-rang(b))};
+const Rail=()=>{const[,F]=R().useState(0);R().useEffect(()=>{const f=()=>F(x=>x+1);ecoute.add(f);return()=>{ecoute.delete(f)}},[]);if(!ctx)return null;
+ const{etape,items,aller}=ctx;
+ return h('div',{className:'rail-p'},h('p',{key:'t',className:'rail-t'},'Parcours'),h('ol',{key:'o','aria-label':'Étapes de la mission'},ETAPES.map((x,n)=>{const q=items.filter(i=>SUITE.find(y=>y.e===i.etape&&y.x===(i.ecran??0))?.etape===n).length,fait=!q&&n<etape;
+  return h('li',{key:x.nom},h('button',{type:'button',className:'rail-e','aria-current':n===etape?'step':undefined,'aria-label':`Étape ${n+1} sur 5 : ${x.nom}${q?', '+q+' à compléter':fait?', terminée':''}`,onClick:()=>aller(SUITE.find(y=>y.etape===n))},h('i',{key:'i','aria-hidden':true,className:fait?'ok':''},fait?'✓':n+1),h('span',{key:'s'},x.nom),q?h('b',{key:'q','aria-hidden':true},q):null))})))};
+
 /* ---------- Étapes et écrans ---------- */
 // e : numéro d'étape enregistré. t : titre de l'écran
 const ETAPES=[{nom:'Mission',ecrans:[{e:0,t:'Mission'}]},{nom:'Site',ecrans:[{e:2,t:'Activité'},{e:2,t:'Risques'},{e:2,t:'Installation'}]},{nom:'Documents',ecrans:[{e:1,t:'Référentiel'},{e:1,t:'Reçus et CPS'},{e:1,t:'Textes'}]},{nom:'Contrôles',ecrans:[{e:3,t:'Points'},{e:4,t:'Réserves'}]},{nom:'Conclusion',ecrans:[{e:5,t:'Avis'},{e:5,t:'Texte'},{e:5,t:'Signature'}]}];
 const SUITE=ETAPES.flatMap((x,i)=>x.ecrans.map((y,j)=>({...y,etape:i,nom:x.nom,x:x.ecrans.filter((z,k)=>k<j&&z.e===y.e).length})));
-const Mission=p=>{const{m,etape,ecran,aller,bilan,reserves,Conclusion,modifier,set}=p,i=Math.max(0,SUITE.findIndex(y=>y.e===etape&&y.x===ecran)),ici=SUITE[i],E=ETAPES[ici.etape],va=y=>aller(y.e,y.x),premier=n=>SUITE.find(y=>y.etape===n),nr=reserves.filter(r=>!r.levee).length+origine(m).ouvertes.length;
+const Mission=p=>{const{m,etape,ecran,aller,bilan,reserves,Conclusion,modifier,set}=p,i=Math.max(0,SUITE.findIndex(y=>y.e===etape&&y.x===ecran)),ici=SUITE[i],E=ETAPES[ici.etape],va=y=>aller(y.e,y.x),nr=reserves.filter(r=>!r.levee).length+origine(m).ouvertes.length,L=aFaire(m,bilan),suite=L[0];
+ R().useEffect(()=>{publie({etape:ici.etape,items:L,aller:va})});R().useEffect(()=>()=>publie(null),[]);
  const corps={'0.0':()=>h(EcranMission,p),'2.0':()=>h(EcranSite,p),'2.1':()=>h(EcranRisques,p),'2.2':()=>h(EcranInstallation,p),'1.0':()=>h(EcranReferentiel,p),'1.1':()=>h(EcranDocuments,p),'1.2':()=>h(EcranTextes,p),'3.0':()=>h(Points,p),'4.0':()=>h(EcranReserves,p)}[ici.e+'.'+ici.x]||(()=>h(Conclusion,{m,set,aller,modifier,ecran:ici.x}));
- return h('div',{},h('nav',{key:'n','aria-label':'Étapes',className:'etapes'},ETAPES.map((x,n)=>h('button',{key:x.nom,type:'button','aria-current':n===ici.etape?'step':undefined,'aria-label':`Étape ${n+1} sur 5 : ${x.nom}`,onClick:()=>va(premier(n))},h('i',{key:'i','aria-hidden':true},n+1),h('span',{key:'s'},x.nom)))),
+ return h('div',{},h('div',{key:'n',className:'ou'},h('p',{key:'e',className:'ou-e'},`Étape ${ici.etape+1} sur 5 : ${E.nom}`),suite?h('button',{key:'s',type:'button',className:'ou-s',onClick:()=>va(SUITE.find(y=>y.e===suite.etape&&y.x===(suite.ecran??0))||ici)},h('small',{key:'a'},'À faire ensuite'),h('b',{key:'b'},suite.texte)):h('a',{key:'s',href:'#rapport-'+m.id,className:'ou-s ok'},h('small',{key:'a'},'Tout est renseigné'),h('b',{key:'b'},'Voir l’aperçu du rapport'))),
   E.ecrans.length>1?h('div',{key:'o',role:'group','aria-label':`Écrans de l'étape ${E.nom}`,className:'ecrans'},SUITE.filter(y=>y.etape===ici.etape).map(y=>h('button',{key:y.t,type:'button','aria-current':y===ici?'true':undefined,onClick:()=>va(y)},y.t,y.e===3?` ${bilan.faits}/${bilan.total}`:y.e===4&&nr?` ${nr}`:''))):null,
   h(Panne,{key:'p'}),h('div',{key:ici.e+'.'+ici.x,className:'ecran'},corps()),
   h('footer',{key:'f',className:'pied'},i?h('button',{key:'a',type:'button',className:'bouton',onClick:()=>va(SUITE[i-1])},'Précédent'):h('span',{key:'a'}),i<SUITE.length-1?h('button',{key:'b',type:'button',className:'bouton-principal',onClick:()=>va(SUITE[i+1])},`Suivant : ${SUITE[i+1].t.toLowerCase()}`):h('a',{key:'b',href:'#rapport-'+m.id,className:'bouton-principal'},'Aperçu du rapport')))};
@@ -174,4 +186,4 @@ const rapport=m=>{const cadre=[],suivi=[],P=m.profil||{},o=m.origine,X=Object.en
  const S=C().reserves(m).filter(e=>['responsable','echeance','etat','preuve','leveeLe'].some(k=>e.suivi?.[k]));
  if(S.length)suivi.push({titre:'Suivi des réserves',tete:['N°','Responsable','Échéance','Avancement','Preuve'],corps:S.map(e=>[String(e.numero),e.suivi.responsable||'-',e.suivi.echeance?jour(e.suivi.echeance):'-',e.levee?'Levée'+(e.suivi.leveeLe?' le '+jour(e.suivi.leveeLe):''):e.suivi.etat||'À traiter',e.suivi.preuve||'-'])});
  return{cadre,suivi}};
-return{prepare,chargeTitres,inconnue,propre,origine,Plus,Types,Mission,Suivi,montre,manques,rapport}})();
+return{prepare,chargeTitres,inconnue,propre,origine,Plus,Types,Mission,Suivi,Rail,montre,manques,rapport}})();
