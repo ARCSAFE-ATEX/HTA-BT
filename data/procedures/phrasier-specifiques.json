@@ -949,6 +949,515 @@
    ],
    "measures": [],
    "visual": null
+  },
+  {
+   "id": "phrase-spe-029-v1",
+   "domain": "special-installations",
+   "title": "Calfeutrement coupe-feu manquant",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-029",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Traversée de paroi coupe-feu non rebouchée ou calfeutrement dégradé (gaine, chemin de câbles, local électrique).",
+   "action": "Reboucher avec un procédé adapté à la paroi et conserver la justification du procédé.",
+   "refs_to_check": [
+    "60364-4-42",
+    "local"
+   ],
+   "keywords": [
+    "calfeutrement",
+    "coupe feu",
+    "traversee",
+    "paroi",
+    "rebouchage",
+    "trou",
+    "gaine technique",
+    "compartimentage"
+   ],
+   "points": [
+    "IN002-03",
+    "PR001-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-030-v1",
+   "domain": "special-installations",
+   "title": "Tenue au feu des câbles de sécurité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-030",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Câbles ou fixations des circuits de sécurité sans justification de tenue au feu.",
+   "action": "Fournir les justificatifs ou remplacer par des câbles et fixations adaptés.",
+   "refs_to_check": [
+    "60331",
+    "60332",
+    "60364-5-56"
+   ],
+   "keywords": [
+    "tenue au feu",
+    "cr1",
+    "c2",
+    "resistant au feu",
+    "cable de securite",
+    "fixation metallique",
+    "collier plastique"
+   ],
+   "points": [
+    "PR001-06",
+    "IN002-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-031-v1",
+   "domain": "special-installations",
+   "title": "Circuits de sécurité non séparés",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-031",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Circuits de sécurité incendie cheminant avec les circuits normaux, sans séparation ni repérage.",
+   "action": "Séparer et repérer les cheminements des circuits de sécurité.",
+   "refs_to_check": [
+    "60364-5-56",
+    "60364-5-52"
+   ],
+   "keywords": [
+    "circuit de securite",
+    "cheminement commun",
+    "non separe",
+    "repere securite"
+   ],
+   "points": [
+    "PR001-05",
+    "IN002-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-032-v1",
+   "domain": "special-installations",
+   "title": "SSI : alimentation de sécurité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-032",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Alimentation du système de sécurité incendie absente, non secourue ou non vérifiée.",
+   "action": "Rétablir l'alimentation et la source de secours, puis essayer le basculement.",
+   "refs_to_check": [
+    "nfs61931",
+    "60364-5-56"
+   ],
+   "keywords": [
+    "ssi",
+    "centrale incendie",
+    "alimentation de securite",
+    "source de secours",
+    "batterie centrale",
+    "secours ssi"
+   ],
+   "points": [
+    "PR001-03",
+    "PR001-11",
+    "PR002-11"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-033-v1",
+   "domain": "special-installations",
+   "title": "SSI en défaut ou neutralisé",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-033",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Centrale ou dispositif du système de sécurité incendie en défaut, en dérangement ou mis hors service sans mesure compensatoire.",
+   "action": "Corriger le défaut, remettre en service et tracer toute neutralisation au registre.",
+   "refs_to_check": [
+    "nfs61931",
+    "local"
+   ],
+   "keywords": [
+    "ssi",
+    "centrale en defaut",
+    "derangement",
+    "hors service",
+    "neutralise",
+    "detecteur masque",
+    "alarme coupee"
+   ],
+   "points": [
+    "PR002-11",
+    "PR001-11"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-034-v1",
+   "domain": "special-installations",
+   "title": "Détection ou alarme non essayée",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-034",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Essai de la détection et de l'alarme incendie non réalisé ou non consigné.",
+   "action": "Réaliser l'essai par zone et consigner le résultat.",
+   "refs_to_check": [
+    "nfs61931"
+   ],
+   "keywords": [
+    "detecteur",
+    "declencheur manuel",
+    "alarme incendie",
+    "essai detection",
+    "sirene",
+    "diffuseur sonore"
+   ],
+   "points": [
+    "PR001-11",
+    "OR-07"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-035-v1",
+   "domain": "special-installations",
+   "title": "Mise en sécurité non asservie",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-035",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Asservissement (désenfumage, portes coupe-feu, arrêt ventilation, ascenseurs) non vérifié ou non fonctionnel.",
+   "action": "Essayer les scénarios de mise en sécurité et corriger les asservissements.",
+   "refs_to_check": [
+    "nfs61931",
+    "60364-5-56"
+   ],
+   "keywords": [
+    "asservissement",
+    "desenfumage",
+    "porte coupe feu",
+    "clapet",
+    "arret ventilation",
+    "scenario ssi",
+    "mise en securite"
+   ],
+   "points": [
+    "PR002-11",
+    "PR001-11",
+    "PR004-11"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-036-v1",
+   "domain": "special-installations",
+   "title": "Alimentation de surpresseur ou sprinkler",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-036",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Alimentation des pompes sprinklers, surpresseurs ou ascenseurs de secours non justifiée ou non essayée.",
+   "action": "Justifier l'alimentation dédiée et essayer le fonctionnement sur source de secours.",
+   "refs_to_check": [
+    "60364-5-56"
+   ],
+   "keywords": [
+    "sprinkler",
+    "pompe incendie",
+    "surpresseur",
+    "rias",
+    "ascenseur pompier",
+    "monte pompier"
+   ],
+   "points": [
+    "PR001-12",
+    "PR001-13"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-037-v1",
+   "domain": "special-installations",
+   "title": "Matière combustible près des équipements",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-037",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Matière combustible stockée contre un tableau, un transformateur ou dans un local électrique.",
+   "action": "Évacuer le stockage et définir une zone dégagée autour des équipements.",
+   "refs_to_check": [
+    "60364-4-42",
+    "local"
+   ],
+   "keywords": [
+    "stockage",
+    "combustible",
+    "carton",
+    "palette",
+    "produit inflammable",
+    "local electrique",
+    "encombre"
+   ],
+   "points": [
+    "IN003-01",
+    "PO-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-038-v1",
+   "domain": "special-installations",
+   "title": "Traces d’échauffement ou départ de feu",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-038",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Traces de fusion, de noircissement ou d'échauffement sur un appareil, un câble ou une connexion.",
+   "action": "Mettre hors tension si le risque est immédiat, remplacer l'élément et rechercher la cause.",
+   "refs_to_check": [
+    "60364-4-42"
+   ],
+   "keywords": [
+    "echauffement",
+    "brule",
+    "noirci",
+    "fondu",
+    "connexion chaude",
+    "odeur de brule",
+    "depart de feu",
+    "etincelle"
+   ],
+   "points": [
+    "IN001-06",
+    "IN003-04",
+    "TH001-10"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-039-v1",
+   "domain": "special-installations",
+   "title": "Différentiel 300 mA en local à risque d’incendie",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-039",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Protection différentielle de 300 mA au plus absente dans un local à risque d'incendie.",
+   "action": "Installer la protection différentielle prévue pour ce type de local.",
+   "refs_to_check": [
+    "60364-4-42",
+    "60364-4-41"
+   ],
+   "keywords": [
+    "300 ma",
+    "risque d incendie",
+    "differentiel",
+    "local a risque",
+    "hangar",
+    "stockage"
+   ],
+   "points": [
+    "IN003-05"
+   ],
+   "measures": [
+    "idn-300"
+   ],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-040-v1",
+   "domain": "special-installations",
+   "title": "Détection d’arc ou contrôle d’isolement absent",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-040",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Dispositif de détection d'arc ou contrôleur d'isolement absent alors que le dossier le prévoit.",
+   "action": "Installer et régler le dispositif, puis consigner l'essai.",
+   "refs_to_check": [
+    "60364-4-42",
+    "60364-4-41"
+   ],
+   "keywords": [
+    "afdd",
+    "detection d arc",
+    "arc electrique",
+    "controleur d isolement",
+    "schema it"
+   ],
+   "points": [
+    "IN003-06"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-041-v1",
+   "domain": "special-installations",
+   "title": "Extincteur et plan d’intervention",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-041",
+   "category": "Specifiques",
+   "criticality": "Majeure",
+   "wording": "Extincteur adapté, plan d'évacuation ou consignes d'incendie absents ou non à jour dans le local.",
+   "action": "Installer ou remplacer le matériel et afficher les consignes.",
+   "refs_to_check": [
+    "local"
+   ],
+   "keywords": [
+    "extincteur",
+    "plan d evacuation",
+    "consigne incendie",
+    "affichage",
+    "co2",
+    "verification extincteur"
+   ],
+   "points": [
+    "IN003-01",
+    "PO-02"
+   ],
+   "measures": [],
+   "visual": null
+  },
+  {
+   "id": "phrase-spe-042-v1",
+   "domain": "special-installations",
+   "title": "Coupure d’urgence inaccessible",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Formulation type de réserve, à adapter au constat.",
+   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
+   "code": "SPE-042",
+   "category": "Specifiques",
+   "criticality": "Critique",
+   "wording": "Organe de coupure d'urgence absent, inaccessible ou non repéré pour l'intervention des secours.",
+   "action": "Installer ou repérer la coupure, la rendre accessible et l'indiquer sur le plan.",
+   "refs_to_check": [
+    "60364-5-53",
+    "local"
+   ],
+   "keywords": [
+    "coupure d urgence",
+    "arret d urgence",
+    "coupure pompiers",
+    "coup de poing",
+    "non repere",
+    "inaccessible"
+   ],
+   "points": [
+    "IN002-07",
+    "CH-03"
+   ],
+   "measures": [],
+   "visual": null
   }
  ]
 }
