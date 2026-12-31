@@ -15,10 +15,13 @@ const liste=async(t='')=>{L=(await tx('readonly',o=>o.getAll()).catch(()=>[])).s
 const dg=document.createElement('dialog');dg.id='relg';dg.setAttribute('aria-labelledby','relt');dg.innerHTML='<h2 id="relt">Garder ce relevé</h2><form><label>Nom de l\'armoire<input id="reln" maxlength="80" autocomplete="off"></label><div class="row"><button class="p">Garder</button><button type="button" id="relx">Annuler</button></div></form><p id="relk" role="status"></p>';document.body.append(dg);
 $('relx').onclick=()=>dg.close();
 const garder=()=>{const P=c.photos();if(!P.length||c.occupe())return;const a=L.find(r=>P.some(p=>p.rl===r.id));$('reln').value=a?.nom||c.nom()||'';$('reln').placeholder='Relevé du '+quand(Date.now());$('relk').textContent='';dg.showModal()};
-dg.querySelector('form').onsubmit=async e=>{e.preventDefault();const b=dg.querySelector('.p');b.disabled=true;try{
- const P=c.photos(),a=L.find(r=>P.some(p=>p.rl===r.id)),nom=$('reln').value.trim()||$('reln').placeholder,photos=[];
+const ecrit=async nom=>{const P=c.photos(),a=L.find(r=>P.some(p=>p.rl===r.id)),photos=[];
  for(const p of P){const{b,rl,...q}=p;photos.push({...q,ty:b.type||'image/jpeg',ab:await b.arrayBuffer()})}
- const r={id:a?.id||uid(),nom,le:Date.now(),etat:c.etat(),photos};await tx('readwrite',o=>o.put(r));navigator.storage?.persist?.().catch(()=>{});
+ const r={id:a?.id||uid(),nom:nom||a?.nom||c.nom()||'Relevé du '+quand(Date.now()),le:Date.now(),etat:c.etat(),photos};await tx('readwrite',o=>o.put(r));navigator.storage?.persist?.().catch(()=>{});return r.nom};
+// Rangement sans question, avant de commencer ou d'ouvrir une autre étude. Rend le nom du relevé, ou '' si rien n'a pu être écrit : les photos ne doivent alors pas être effacées
+const range=async()=>{try{const nom=await ecrit('');liste();return nom}catch{return''}};
+dg.querySelector('form').onsubmit=async e=>{e.preventDefault();const b=dg.querySelector('.p');b.disabled=true;try{
+ const nom=await ecrit($('reln').value.trim()||$('reln').placeholder);
  c.libere();dg.close();await liste(`« ${nom} » est gardé. Vous pouvez photographier l'armoire suivante.`)
  }catch{$('relk').textContent="Le relevé n'a pas pu être gardé : l'appareil manque peut-être de place. Vos photos sont toujours là."}b.disabled=false};
 const ouvre=async r=>{if(c.occupe())return;if(await c.pose(r.photos.map(({ab,ty,...q})=>({...q,rl:r.id,b:new Blob([ab],{type:ty})})),r.etat||{},r.nom)){r.ouv=1;await tx('readwrite',o=>o.put(r)).catch(()=>{});await liste();c.msg(AUTO?`« ${r.nom} » est ouvert.`:`« ${r.nom} » est prêt : touchez « Générer le schéma ».`)}};
@@ -35,4 +38,4 @@ const lit=async f=>{const t=await f.slice(0,16).text();if(!t.startsWith(SIG)){if
 zone.onclick=async e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='rele')return envoie();const r=L.find(q=>q.id===b.closest('[data-i]')?.dataset.i);if(!r)return;if(b.dataset.f==='o')return ouvre(r);if(await c.demande(`Supprimer le relevé « ${r.nom} » ?`,`${pl(r.photos.length,'photo')} : cette action ne peut pas être annulée.${r.env||!AUTO?'':" Ce relevé n'a pas encore été envoyé."}`,'Supprimer')){await tx('readwrite',o=>o.delete(r.id));liste()}};
 if(AUTO){const g=document.createElement('button');g.className='p';g.id='relb';g.textContent='Garder ce relevé';g.onclick=garder;$('gen').before(g);$('gen').hidden=true;const p=document.createElement('p');p.className='aide';p.textContent='Les photos seront lues plus tard, avec la connexion. Sans attendre, vous pouvez ajouter les équipements à la main.';$('go').append(p)}
 else{const s=document.createElement('span');s.className='btn cap';s.innerHTML='Reprendre un relevé sans connexion<input id="relf" type="file" aria-label="Reprendre un relevé fait sans connexion">';$('mainr').append(s);$('relf').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;c.msg('Lecture du fichier…');try{const t=await lit(f);await liste(t);c.msg(t)}catch{c.msg("Ce fichier n'est pas un relevé de l'application, ou il est incomplet.")}}}
-liste();return{liste,paquet,lit}};
+liste();return{liste,paquet,lit,range,nombre:()=>L.length}};
