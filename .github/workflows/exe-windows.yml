@@ -1,0 +1,26 @@
+name: Application Windows (.exe)
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/inspiring-cray-uw2hnz]
+    paths: ['desktop/**', '.github/workflows/exe-windows.yml']
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Copier les fichiers de l'application
+        shell: bash
+        run: |
+          mkdir desktop/app
+          cp *.html *.js *.css *.png *.webmanifest desktop/app/ 2>/dev/null || true
+          cp -r data fonts desktop/app/
+      - name: Construire
+        working-directory: desktop
+        run: |
+          npm install
+          npm run dist
+      - uses: actions/upload-artifact@v4
+        with: { name: ArcSafe-exe, path: desktop/dist/ArcSafe.exe }

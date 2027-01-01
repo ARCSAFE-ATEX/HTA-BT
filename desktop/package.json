@@ -1,0 +1,17 @@
+{
+  "name": "arcsafe-bureau-controle",
+  "version": "1.0.0",
+  "description": "ArcSafe : Étude HTA/BT et Bureau de contrôle, version Windows",
+  "author": "ArcSafe",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win portable --x64" },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" },
+  "build": {
+    "appId": "ma.arcsafe.bureau-controle",
+    "productName": "ArcSafe",
+    "files": ["main.js", "app/**/*"],
+    "win": { "icon": "icone-512.png", "signAndEditExecutable": false },
+    "portable": { "artifactName": "ArcSafe.exe" },
+    "directories": { "output": "dist" }
+  }
+}
