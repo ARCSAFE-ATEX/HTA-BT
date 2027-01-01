@@ -1,1401 +1,1395 @@
 {
- "entries": [
-  {
-   "id": "mission-as-vi01-v1",
-   "domain": "mission",
-   "title": "Vérification initiale avant mise en service",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Installation neuve, étendue ou modifiée, examinée et mesurée avant sa première mise sous tension.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_VI01",
-   "famille": "Vérification initiale et chantiers",
-   "normes": [
-    "60364-6",
-    "60364-4-41",
-    "60364-4-43",
-    "60364-5-51",
-    "60364-5-54"
-   ],
-   "contextes": [
-    "Neuf",
-    "Hors tension / Consigné"
-   ],
-   "points": [
+  "entries": [
     {
-     "reprend": "IN001-01",
-     "section": "Dossier"
+      "id": "mission-as-vi01-v1",
+      "domain": "mission",
+      "title": "Vérification initiale avant mise en service",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Installation neuve, étendue ou modifiée, examinée et mesurée avant sa première mise sous tension.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_VI01",
+      "famille": "Vérification initiale et chantiers",
+      "normes": [
+        "60364-6",
+        "60364-4-41",
+        "60364-4-43",
+        "60364-5-51",
+        "60364-5-54"
+      ],
+      "contextes": [
+        "Neuf",
+        "Hors tension / Consigné"
+      ],
+      "points": [
+        {
+          "reprend": "IN001-01",
+          "section": "Dossier"
+        },
+        {
+          "reprend": "PR002-05",
+          "section": "Dossier"
+        },
+        {
+          "id": "VI-01",
+          "section": "Dossier",
+          "libelle": "Installation réalisée conforme au schéma et aux plans remis",
+          "refs": [
+            "60364-6"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Installation réalisée différente du schéma remis",
+              "action": "Mettre le schéma à jour ou corriger l’installation"
+            },
+            {
+              "constat": "Circuits non repérés au tableau",
+              "action": "Repérer chaque circuit en cohérence avec le schéma"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN002-02",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "IN001-04",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "IN001-05",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "PR003-08",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "PR003-10",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "PR003-11",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "IN002-07",
+          "section": "Examen visuel hors tension"
+        },
+        {
+          "reprend": "IN001-07",
+          "section": "Mesures et essais"
+        },
+        {
+          "reprend": "IN001-08",
+          "section": "Mesures et essais"
+        },
+        {
+          "reprend": "IN001-09",
+          "section": "Mesures et essais"
+        },
+        {
+          "reprend": "IN004-06",
+          "section": "Mesures et essais"
+        },
+        {
+          "id": "VI-02",
+          "section": "Mesures et essais",
+          "libelle": "Polarité et ordre des phases vérifiés",
+          "refs": [
+            "60364-6"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Inversion entre phase et neutre",
+              "action": "Rétablir le raccordement et refaire l’essai"
+            },
+            {
+              "constat": "Ordre des phases incorrect sur une arrivée triphasée",
+              "action": "Rétablir l’ordre des phases avant de raccorder les moteurs"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "VI-03",
+          "section": "Mesures et essais",
+          "libelle": "Essais fonctionnels des commandes, verrouillages et automatismes",
+          "refs": [
+            "60364-6"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Commande ou verrouillage sans effet lors de l’essai",
+              "action": "Corriger le câblage et refaire l’essai"
+            },
+            {
+              "constat": "Essai fonctionnel non réalisé",
+              "action": "L’essai reste à réaliser avant mise en service"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "VI-04",
+          "section": "Décision",
+          "libelle": "Aucune réserve critique ouverte avant mise sous tension",
+          "refs": [
+            "60364-6"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Réserve critique ouverte à la date prévue de mise sous tension",
+              "action": "Ne pas mettre sous tension avant levée de la réserve"
+            }
+          ],
+          "mesures": []
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Inspection par thermographie infrarouge (EL_TH001) après mise en charge",
+        "Vérification périodique (EL_IN001)"
+      ],
+      "atex": false,
+      "mots": "reception neuf consuel conformite mise sous tension",
+      "textes": []
     },
     {
-     "reprend": "PR002-05",
-     "section": "Dossier"
+      "id": "mission-as-ch01-v1",
+      "domain": "mission",
+      "title": "Installation temporaire de chantier",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Coffrets, câbles, prises et groupes d’un chantier, à la mise en place puis après chaque modification.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_CH01",
+      "famille": "Vérification initiale et chantiers",
+      "normes": [
+        "60364-7-704",
+        "60364-4-41",
+        "60364-6"
+      ],
+      "contextes": [
+        "Neuf",
+        "Sous tension (charge > 40 %)"
+      ],
+      "points": [
+        {
+          "id": "CH-01",
+          "section": "Alimentation et coffrets",
+          "libelle": "Coffrets adaptés au chantier, fermés et fixés",
+          "refs": [
+            "60364-7-704",
+            "60364-5-51"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Coffret ouvert ou à l’indice de protection non maintenu",
+              "action": "Fermer le coffret et rétablir l’étanchéité"
+            },
+            {
+              "constat": "Coffret posé au sol ou instable",
+              "action": "Fixer le coffret sur un support stable"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "CH-02",
+          "section": "Alimentation et coffrets",
+          "libelle": "Prises protégées par un dispositif différentiel de 30 mA au plus",
+          "refs": [
+            "60364-7-704",
+            "60364-4-41"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Prise de chantier sans protection différentielle de 30 mA au plus",
+              "action": "Installer la protection avant toute utilisation"
+            },
+            {
+              "constat": "Dispositif différentiel non fonctionnel lors de l’essai",
+              "action": "Remplacer le dispositif et refaire l’essai"
+            }
+          ],
+          "mesures": [
+            "idn-30",
+            "ddr-temps"
+          ]
+        },
+        {
+          "id": "CH-03",
+          "section": "Alimentation et coffrets",
+          "libelle": "Coupure générale et coupure d’urgence accessibles et signalées",
+          "refs": [
+            "60364-7-704",
+            "60364-5-53"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Dispositif de coupure inaccessible ou non signalé",
+              "action": "Dégager et signaler le dispositif"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN001-04",
+          "section": "Alimentation et coffrets"
+        },
+        {
+          "id": "CH-04",
+          "section": "Câbles et appareils",
+          "libelle": "Câbles souples en bon état, protégés des engins et de l’eau",
+          "refs": [
+            "60364-7-704",
+            "60364-5-52"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Câble souple blessé ou réparé avec du ruban isolant",
+              "action": "Retirer le câble du service et le remplacer"
+            },
+            {
+              "constat": "Câble exposé au passage des engins",
+              "action": "Dévier, enterrer ou protéger mécaniquement le câble"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "CH-05",
+          "section": "Câbles et appareils",
+          "libelle": "Outils portatifs, rallonges et éclairage adaptés",
+          "refs": [
+            "60364-7-704"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Rallonge domestique utilisée sur le chantier",
+              "action": "Remplacer par une rallonge adaptée au chantier"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "CH-06",
+          "section": "Terre et sources",
+          "libelle": "Prise de terre et continuité des masses mesurées",
+          "refs": [
+            "60364-5-54",
+            "60364-6"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Prise de terre absente ou non raccordée",
+              "action": "Réaliser la prise de terre et refaire la mesure"
+            },
+            {
+              "constat": "Continuité du conducteur de protection non assurée",
+              "action": "Rétablir la continuité et refaire la mesure"
+            }
+          ],
+          "mesures": [
+            "terre",
+            "continuite"
+          ]
+        },
+        {
+          "id": "CH-07",
+          "section": "Terre et sources",
+          "libelle": "Groupe électrogène : liaison à la terre et protection contre les contacts indirects",
+          "refs": [
+            "60364-4-41",
+            "60364-5-54"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Groupe électrogène raccordé sans mesure de protection contre les contacts indirects définie",
+              "action": "Définir le schéma des liaisons à la terre et raccorder le groupe en conséquence"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "CH-08",
+          "section": "Voisinage",
+          "libelle": "Lignes aériennes et réseaux enterrés identifiés",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Ligne aérienne ou réseau enterré à proximité sans mesure de prévention",
+              "action": "Arrêter les travaux proches, contacter l’exploitant et définir les mesures"
+            }
+          ],
+          "mesures": []
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Vérification après chaque modification importante",
+        "Audit de la sécurité électrique (AS_OR01)"
+      ],
+      "atex": false,
+      "mots": "btp temporaire coffret",
+      "textes": [
+        {
+          "cle": "60364-7-704",
+          "reference": "IEC 60364-7-704",
+          "titre": "Installations de chantier"
+        }
+      ]
     },
     {
-     "id": "VI-01",
-     "section": "Dossier",
-     "libelle": "Installation réalisée conforme au schéma et aux plans remis",
-     "refs": [
-      "60364-6"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Installation réalisée différente du schéma remis",
-       "action": "Mettre le schéma à jour ou corriger l’installation"
-      },
-      {
-       "constat": "Circuits non repérés au tableau",
-       "action": "Repérer chaque circuit en cohérence avec le schéma"
-      }
-     ],
-     "mesures": []
+      "id": "mission-as-po01-v1",
+      "domain": "mission",
+      "title": "Poste HTA/BT en exploitation",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "État, sécurité et exploitation d’un poste de livraison ou de transformation.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_PO01",
+      "famille": "Installations spécifiques",
+      "normes": [
+        "61936-1",
+        "50110-1",
+        "60364-6"
+      ],
+      "contextes": [
+        "En exploitation normale"
+      ],
+      "points": [
+        {
+          "id": "PO-01",
+          "section": "Accès et sécurité",
+          "libelle": "Poste fermé à clé, accès et dangers signalés",
+          "refs": [
+            "61936-1",
+            "50110-1"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Poste non verrouillé ou accessible à des personnes non autorisées",
+              "action": "Verrouiller le poste et limiter l’accès"
+            },
+            {
+              "constat": "Signalisation de danger absente",
+              "action": "Mettre en place la signalisation sur chaque accès"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PO-02",
+          "section": "Accès et sécurité",
+          "libelle": "Schéma, consignes d’exploitation et de secours affichés",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Schéma du poste absent ou non à jour",
+              "action": "Afficher un schéma à jour"
+            },
+            {
+              "constat": "Consignes de secours non affichées",
+              "action": "Afficher les consignes"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PO-03",
+          "section": "Accès et sécurité",
+          "libelle": "Équipements de protection et détecteur de tension présents, en état et contrôlés",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Équipement de protection absent ou détérioré",
+              "action": "Remplacer l’équipement"
+            },
+            {
+              "constat": "Date de contrôle de l’équipement dépassée ou inconnue",
+              "action": "Faire contrôler ou remplacer l’équipement"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PO-04",
+          "section": "Cellules HTA",
+          "libelle": "Verrouillages mécaniques et à clés opérationnels",
+          "refs": [
+            "61936-1"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Verrouillage neutralisé ou inopérant",
+              "action": "Rétablir le verrouillage avant toute manœuvre"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "US001-03",
+          "section": "Cellules HTA"
+        },
+        {
+          "reprend": "TE002-11",
+          "section": "Cellules HTA"
+        },
+        {
+          "reprend": "TE002-08",
+          "section": "Transformateur"
+        },
+        {
+          "id": "PO-05",
+          "section": "Transformateur",
+          "libelle": "Rétention du diélectrique adaptée et libre",
+          "refs": [
+            "61936-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Rétention absente, encombrée ou contenant de l’eau",
+              "action": "Rétablir une rétention libre et adaptée au volume de diélectrique"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PO-06",
+          "section": "Local",
+          "libelle": "Ventilation, propreté et absence d’eau ou de stockage",
+          "refs": [
+            "61936-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Ventilation obstruée",
+              "action": "Dégager les ouvertures de ventilation"
+            },
+            {
+              "constat": "Infiltration d’eau dans le poste",
+              "action": "Supprimer l’infiltration et contrôler l’isolement"
+            },
+            {
+              "constat": "Matières stockées dans le poste",
+              "action": "Évacuer les matières"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN002-03",
+          "section": "Local"
+        },
+        {
+          "reprend": "IN001-06",
+          "section": "Basse tension et terres"
+        },
+        {
+          "reprend": "IN001-07",
+          "section": "Basse tension et terres"
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Ultrasons HTA (EL_US001)",
+        "Transformateurs et relais HT (EL_TE002)"
+      ],
+      "atex": false,
+      "mots": "livraison cellule transformateur",
+      "textes": []
     },
     {
-     "reprend": "IN002-02",
-     "section": "Examen visuel hors tension"
+      "id": "mission-as-tr01-v1",
+      "domain": "mission",
+      "title": "Prises de terre et liaisons équipotentielles",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Mesure et état du réseau de terre, des barrettes et des liaisons de protection.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_TR01",
+      "famille": "Installations spécifiques",
+      "normes": [
+        "60364-5-54",
+        "60364-6"
+      ],
+      "contextes": [
+        "En exploitation normale"
+      ],
+      "points": [
+        {
+          "id": "TR-01",
+          "section": "Dossier",
+          "libelle": "Plan du réseau de terre et points de mesure disponibles",
+          "refs": [
+            "60364-5-54"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Plan du réseau de terre absent",
+              "action": "Établir le plan avec les points de mesure"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "TR-02",
+          "section": "Examen visuel",
+          "libelle": "Barrettes et bornes de terre accessibles et repérées",
+          "refs": [
+            "60364-5-54"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Barrette de terre inaccessible",
+              "action": "Dégager l’accès à la barrette"
+            },
+            {
+              "constat": "Barrette de terre non repérée",
+              "action": "Repérer la barrette"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN004-07",
+          "section": "Examen visuel"
+        },
+        {
+          "id": "TR-03",
+          "section": "Examen visuel",
+          "libelle": "Interconnexion ou séparation des terres conforme au schéma des liaisons à la terre",
+          "refs": [
+            "60364-5-54",
+            "60364-4-41"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Terres séparées alors que l’étude prévoit leur interconnexion",
+              "action": "Réaliser l’interconnexion prévue"
+            },
+            {
+              "constat": "Prises de terre reliées sans justification",
+              "action": "Justifier la liaison ou rétablir la séparation prévue"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN001-07",
+          "section": "Mesures"
+        },
+        {
+          "reprend": "IN004-06",
+          "section": "Mesures"
+        },
+        {
+          "id": "TR-04",
+          "section": "Mesures",
+          "libelle": "Méthode, conditions de sol et appareil de mesure consignés",
+          "refs": [
+            "60364-6"
+          ],
+          "criticite": "Mineure",
+          "observations": [
+            {
+              "constat": "Méthode ou conditions de mesure non consignées",
+              "action": "Compléter le relevé de mesure"
+            }
+          ],
+          "mesures": []
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Inspection de la protection contre la foudre (EL_FO001)"
+      ],
+      "atex": false,
+      "mots": "equipotentialite resistance barrette",
+      "textes": []
     },
     {
-     "reprend": "IN001-04",
-     "section": "Examen visuel hors tension"
+      "id": "mission-as-se01-v1",
+      "domain": "mission",
+      "title": "Groupe électrogène, onduleur et batteries",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Sources de remplacement et de sécurité : état, autonomie et basculement.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_SE01",
+      "famille": "Installations spécifiques",
+      "normes": [
+        "60364-5-56",
+        "60364-6",
+        "60364-4-41"
+      ],
+      "contextes": [
+        "En exploitation normale"
+      ],
+      "points": [
+        {
+          "reprend": "IN002-04",
+          "section": "Source"
+        },
+        {
+          "id": "SE-01",
+          "section": "Source",
+          "libelle": "Local ventilé, échappement évacué et accès dégagé",
+          "refs": [
+            "60364-5-56"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Gaz d’échappement non évacués à l’extérieur",
+              "action": "Arrêter le groupe et rétablir l’évacuation"
+            },
+            {
+              "constat": "Ventilation du local obstruée",
+              "action": "Dégager la ventilation"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "SE-02",
+          "section": "Source",
+          "libelle": "Carburant disponible, sans fuite, avec rétention",
+          "refs": [
+            "60364-5-56"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Fuite de carburant",
+              "action": "Réparer la fuite et nettoyer la zone"
+            },
+            {
+              "constat": "Niveau de carburant insuffisant pour l’autonomie attendue",
+              "action": "Compléter le niveau et organiser le suivi"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "SE-03",
+          "section": "Batteries",
+          "libelle": "Batteries en état, datées, dans un local ventilé",
+          "refs": [
+            "60364-5-56"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Batterie gonflée, corrodée ou fuyante",
+              "action": "Remplacer la batterie"
+            },
+            {
+              "constat": "Âge des batteries inconnu ou supérieur à la durée indiquée par le fabricant",
+              "action": "Planifier le remplacement"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "SE-04",
+          "section": "Essais",
+          "libelle": "Autonomie vérifiée par un essai en charge",
+          "refs": [
+            "60364-5-56"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Autonomie inférieure à la valeur attendue",
+              "action": "Remplacer les batteries ou réduire la charge secourue"
+            },
+            {
+              "constat": "Essai d’autonomie non réalisé",
+              "action": "L’essai reste à réaliser"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "PR004-10",
+          "section": "Essais"
+        },
+        {
+          "reprend": "IN002-07",
+          "section": "Essais"
+        },
+        {
+          "id": "SE-05",
+          "section": "Protection",
+          "libelle": "Protection contre les contacts indirects assurée sur la source de remplacement",
+          "refs": [
+            "60364-4-41",
+            "60364-5-54"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Liaison du neutre à la terre non assurée en fonctionnement sur groupe",
+              "action": "Réaliser la liaison prévue par l’étude"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN002-06",
+          "section": "Protection"
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Qualité de l’énergie et CEM (EL_TE001)"
+      ],
+      "atex": false,
+      "mots": "asi ups secours",
+      "textes": []
     },
     {
-     "reprend": "IN001-05",
-     "section": "Examen visuel hors tension"
+      "id": "mission-as-pv01-v1",
+      "domain": "mission",
+      "title": "Installation photovoltaïque",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Champ photovoltaïque, liaisons en courant continu, onduleurs et raccordement au réseau.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_PV01",
+      "famille": "Installations spécifiques",
+      "normes": [
+        "60364-7-712",
+        "62446-1",
+        "60364-6"
+      ],
+      "contextes": [],
+      "points": [
+        {
+          "id": "PV-01",
+          "section": "Dossier",
+          "libelle": "Dossier complet : schéma, fiches techniques, relevés d’essais",
+          "refs": [
+            "62446-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Dossier de l’installation absent ou incomplet",
+              "action": "Fournir le dossier complet"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PV-02",
+          "section": "Champ photovoltaïque",
+          "libelle": "Modules, fixations et câbles en bon état",
+          "refs": [
+            "60364-7-712"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Module cassé ou présentant un point chaud",
+              "action": "Remplacer le module"
+            },
+            {
+              "constat": "Câble en courant continu non fixé ou exposé au frottement",
+              "action": "Refixer et protéger le câble"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PV-03",
+          "section": "Champ photovoltaïque",
+          "libelle": "Connecteurs compatibles entre eux et correctement enclenchés",
+          "refs": [
+            "60364-7-712"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Connecteurs de types différents assemblés",
+              "action": "Remplacer par une paire du même type et du même fabricant"
+            },
+            {
+              "constat": "Connecteur échauffé ou mal enclenché",
+              "action": "Remplacer le connecteur"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PV-04",
+          "section": "Coupure et signalisation",
+          "libelle": "Coupures en courant continu et alternatif accessibles et repérées",
+          "refs": [
+            "60364-7-712"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Dispositif de coupure en courant continu absent ou inaccessible",
+              "action": "Installer ou dégager le dispositif"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PV-05",
+          "section": "Coupure et signalisation",
+          "libelle": "Présence de deux sources et danger en courant continu signalés",
+          "refs": [
+            "60364-7-712"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Signalisation de la double source absente",
+              "action": "Poser la signalisation aux points de coupure"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PV-06",
+          "section": "Mesures et essais",
+          "libelle": "Isolement du champ, polarité et tension des chaînes relevés",
+          "refs": [
+            "62446-1"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Polarité inversée sur une chaîne",
+              "action": "Corriger le raccordement et refaire l’essai"
+            },
+            {
+              "constat": "Isolement du champ inférieur à la valeur retenue",
+              "action": "Rechercher le défaut et refaire la mesure"
+            },
+            {
+              "constat": "Mesures des chaînes non réalisées",
+              "action": "Les mesures restent à réaliser"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "PV-07",
+          "section": "Mesures et essais",
+          "libelle": "Mise à la terre et équipotentialité des structures et des cadres",
+          "refs": [
+            "60364-7-712",
+            "60364-5-54"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Structure ou cadre non relié à la terre",
+              "action": "Réaliser la liaison et vérifier la continuité"
+            }
+          ],
+          "mesures": [
+            "continuite"
+          ]
+        },
+        {
+          "id": "PV-08",
+          "section": "Onduleur et raccordement",
+          "libelle": "Onduleur, protection de découplage et parafoudres en service",
+          "refs": [
+            "60364-7-712",
+            "60364-5-53"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Défaut permanent affiché par l’onduleur",
+              "action": "Traiter le défaut"
+            },
+            {
+              "constat": "Parafoudre en fin de vie",
+              "action": "Remplacer le parafoudre"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN001-06",
+          "section": "Onduleur et raccordement"
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Inspection de la protection contre la foudre (EL_FO001)",
+        "Inspection par thermographie infrarouge (EL_TH001)"
+      ],
+      "atex": false,
+      "mots": "solaire pv panneaux",
+      "textes": [
+        {
+          "cle": "60364-7-712",
+          "reference": "IEC 60364-7-712",
+          "titre": "Installations photovoltaïques"
+        },
+        {
+          "cle": "62446-1",
+          "reference": "IEC 62446-1",
+          "titre": "Systèmes photovoltaïques raccordés au réseau : documentation, essais et inspection"
+        }
+      ]
     },
     {
-     "reprend": "PR003-08",
-     "section": "Examen visuel hors tension"
+      "id": "mission-as-ve01-v1",
+      "domain": "mission",
+      "title": "Bornes de recharge de véhicules électriques",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Alimentation, protection et état des points de charge.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_VE01",
+      "famille": "Installations spécifiques",
+      "normes": [
+        "60364-7-722",
+        "60364-4-41",
+        "60364-6"
+      ],
+      "contextes": [],
+      "points": [
+        {
+          "id": "VE-01",
+          "section": "Alimentation",
+          "libelle": "Circuit dédié à chaque point de charge, dimensionné pour la charge",
+          "refs": [
+            "60364-7-722",
+            "60364-4-43"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Circuit partagé entre plusieurs usages",
+              "action": "Créer un circuit dédié"
+            },
+            {
+              "constat": "Protection non adaptée au courant de charge",
+              "action": "Adapter la protection et la section"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "VE-02",
+          "section": "Alimentation",
+          "libelle": "Protection différentielle adaptée, défauts en courant continu compris",
+          "refs": [
+            "60364-7-722"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Détection des défauts en courant continu non justifiée",
+              "action": "Fournir la justification ou installer la protection adaptée"
+            },
+            {
+              "constat": "Dispositif différentiel non fonctionnel lors de l’essai",
+              "action": "Remplacer le dispositif et refaire l’essai"
+            }
+          ],
+          "mesures": [
+            "idn-30",
+            "ddr-temps"
+          ]
+        },
+        {
+          "id": "VE-03",
+          "section": "Borne",
+          "libelle": "Borne protégée des chocs de véhicules et fixée",
+          "refs": [
+            "60364-7-722",
+            "60364-5-51"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Borne exposée aux chocs sans protection",
+              "action": "Installer une protection mécanique"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN004-03",
+          "section": "Borne"
+        },
+        {
+          "reprend": "IN004-04",
+          "section": "Borne"
+        },
+        {
+          "id": "VE-04",
+          "section": "Essais",
+          "libelle": "Essai de charge ou au simulateur réalisé",
+          "refs": [
+            "60364-7-722",
+            "60364-6"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Essai fonctionnel non réalisé",
+              "action": "L’essai reste à réaliser"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "reprend": "IN001-07",
+          "section": "Essais"
+        },
+        {
+          "reprend": "IN001-08",
+          "section": "Essais"
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Vérification périodique en extérieur (EL_IN004)"
+      ],
+      "atex": false,
+      "mots": "irve voiture recharge",
+      "textes": []
     },
     {
-     "reprend": "PR003-10",
-     "section": "Examen visuel hors tension"
+      "id": "mission-as-ax01-v1",
+      "domain": "mission",
+      "title": "Inspection ATEX des matériels",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Adéquation, état et suivi des matériels installés en zone à risque d’explosion.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_AX01",
+      "famille": "Installations spécifiques",
+      "normes": [
+        "60079-14",
+        "60079-17",
+        "1999-92"
+      ],
+      "contextes": [
+        "En exploitation normale"
+      ],
+      "points": [
+        {
+          "id": "AX-01",
+          "section": "Suivi des matériels en zone",
+          "libelle": "Inventaire des matériels à jour, avec repère, marquage et certificat",
+          "refs": [
+            "60079-17"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Matériel présent en zone absent de l’inventaire",
+              "action": "Compléter l’inventaire et vérifier l’adéquation"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "AX-02",
+          "section": "Suivi des matériels en zone",
+          "libelle": "Réparations confiées à un atelier compétent et tracées",
+          "refs": [
+            "60079-17"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Réparation d’un matériel Ex sans justificatif",
+              "action": "Fournir le justificatif ou remplacer le matériel"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "AX-03",
+          "section": "Suivi des matériels en zone",
+          "libelle": "Appareils portatifs et mobiles autorisés en zone",
+          "refs": [
+            "1999-92"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Appareil portatif non certifié utilisé en zone",
+              "action": "Retirer l’appareil de la zone"
+            }
+          ],
+          "mesures": []
+        }
+      ],
+      "limites": [
+        "Parties accessibles sans démontage destructif",
+        "Distribution publique d’énergie électrique exclue",
+        "Circuits internes des machines exclus"
+      ],
+      "complementaires": [
+        "Révision du classement des zones",
+        "Prises de terre et liaisons équipotentielles (AS_TR01)"
+      ],
+      "atex": true,
+      "mots": "explosion zone gaz poussiere ex",
+      "textes": []
     },
     {
-     "reprend": "PR003-11",
-     "section": "Examen visuel hors tension"
-    },
-    {
-     "reprend": "IN002-07",
-     "section": "Examen visuel hors tension"
-    },
-    {
-     "reprend": "IN001-07",
-     "section": "Mesures et essais"
-    },
-    {
-     "reprend": "IN001-08",
-     "section": "Mesures et essais"
-    },
-    {
-     "reprend": "IN001-09",
-     "section": "Mesures et essais"
-    },
-    {
-     "reprend": "IN004-06",
-     "section": "Mesures et essais"
-    },
-    {
-     "id": "VI-02",
-     "section": "Mesures et essais",
-     "libelle": "Polarité et ordre des phases vérifiés",
-     "refs": [
-      "60364-6"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Inversion entre phase et neutre",
-       "action": "Rétablir le raccordement et refaire l’essai"
-      },
-      {
-       "constat": "Ordre des phases incorrect sur une arrivée triphasée",
-       "action": "Rétablir l’ordre des phases avant de raccorder les moteurs"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "VI-03",
-     "section": "Mesures et essais",
-     "libelle": "Essais fonctionnels des commandes, verrouillages et automatismes",
-     "refs": [
-      "60364-6"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Commande ou verrouillage sans effet lors de l’essai",
-       "action": "Corriger le câblage et refaire l’essai"
-      },
-      {
-       "constat": "Essai fonctionnel non réalisé",
-       "action": "L’essai reste à réaliser avant mise en service"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "VI-04",
-     "section": "Décision",
-     "libelle": "Aucune réserve critique ouverte avant mise sous tension",
-     "refs": [
-      "60364-6"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Réserve critique ouverte à la date prévue de mise sous tension",
-       "action": "Ne pas mettre sous tension avant levée de la réserve"
-      }
-     ],
-     "mesures": []
+      "id": "mission-as-or01-v1",
+      "domain": "mission",
+      "title": "Audit de la sécurité électrique",
+      "issuing_body": null,
+      "reference_code": null,
+      "edition_or_year": "1",
+      "effective_date": null,
+      "supersedes": [],
+      "status": "draft",
+      "scope": "Organisation, habilitations, consignation et moyens de prévention.",
+      "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
+      "code": "AS_OR01",
+      "famille": "Études et expertises",
+      "normes": [
+        "50110-1"
+      ],
+      "contextes": [
+        "En exploitation normale"
+      ],
+      "points": [
+        {
+          "id": "OR-01",
+          "section": "Personnel",
+          "libelle": "Habilitations électriques à jour et adaptées aux tâches",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Titre d’habilitation absent ou périmé",
+              "action": "Former et habiliter la personne avant toute opération"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "OR-02",
+          "section": "Personnel",
+          "libelle": "Entreprises extérieures informées et encadrées",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Intervention d’une entreprise extérieure sans analyse des risques communs",
+              "action": "Établir l’analyse avant intervention"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "OR-03",
+          "section": "Consignation",
+          "libelle": "Procédure de consignation écrite, connue et appliquée",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Absence de procédure de consignation",
+              "action": "Rédiger la procédure et former les intervenants"
+            },
+            {
+              "constat": "Intervention réalisée sans consignation",
+              "action": "Arrêter l’intervention et consigner"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "OR-04",
+          "section": "Consignation",
+          "libelle": "Cadenas, étiquettes et détecteur de tension disponibles et contrôlés",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Critique",
+          "observations": [
+            {
+              "constat": "Détecteur de tension absent ou hors contrôle",
+              "action": "Fournir un détecteur contrôlé avant toute opération"
+            },
+            {
+              "constat": "Matériel de condamnation insuffisant",
+              "action": "Compléter le matériel"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "OR-05",
+          "section": "Prévention",
+          "libelle": "Équipements de protection adaptés, en état et suivis",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Équipement de protection détérioré ou hors date",
+              "action": "Remplacer l’équipement"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "OR-06",
+          "section": "Prévention",
+          "libelle": "Autorisations de travail et permis de feu utilisés",
+          "refs": [
+            "50110-1"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Travaux par point chaud sans permis de feu",
+              "action": "Mettre en œuvre le permis de feu"
+            }
+          ],
+          "mesures": []
+        },
+        {
+          "id": "OR-07",
+          "section": "Suivi",
+          "libelle": "Registre des vérifications et suivi des réserves à jour",
+          "refs": [
+            "60364-6"
+          ],
+          "criticite": "Majeure",
+          "observations": [
+            {
+              "constat": "Réserves antérieures sans suivi",
+              "action": "Désigner un responsable et une échéance par réserve"
+            },
+            {
+              "constat": "Registre des vérifications absent",
+              "action": "Ouvrir et tenir le registre"
+            }
+          ],
+          "mesures": []
+        }
+      ],
+      "limites": [
+        "Audit par échantillonnage : visite, entretiens et documents présentés",
+        "Aucune mesure électrique dans cette prestation"
+      ],
+      "complementaires": [
+        "Vérification périodique (EL_IN001)"
+      ],
+      "atex": false,
+      "mots": "consignation habilitation epi organisation",
+      "textes": []
     }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Inspection par thermographie infrarouge (EL_TH001) après mise en charge",
-    "Vérification périodique (EL_IN001)"
-   ],
-   "atex": false,
-   "mots": "reception neuf consuel conformite mise sous tension",
-   "textes": []
-  },
-  {
-   "id": "mission-as-ch01-v1",
-   "domain": "mission",
-   "title": "Installation temporaire de chantier",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Coffrets, câbles, prises et groupes d’un chantier, à la mise en place puis après chaque modification.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_CH01",
-   "famille": "Vérification initiale et chantiers",
-   "normes": [
-    "60364-7-704",
-    "60364-4-41",
-    "60364-6"
-   ],
-   "contextes": [
-    "Neuf",
-    "Sous tension (charge > 40 %)"
-   ],
-   "points": [
-    {
-     "id": "CH-01",
-     "section": "Alimentation et coffrets",
-     "libelle": "Coffrets adaptés au chantier, fermés et fixés",
-     "refs": [
-      "60364-7-704",
-      "60364-5-51"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Coffret ouvert ou à l’indice de protection non maintenu",
-       "action": "Fermer le coffret et rétablir l’étanchéité"
-      },
-      {
-       "constat": "Coffret posé au sol ou instable",
-       "action": "Fixer le coffret sur un support stable"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "CH-02",
-     "section": "Alimentation et coffrets",
-     "libelle": "Prises protégées par un dispositif différentiel de 30 mA au plus",
-     "refs": [
-      "60364-7-704",
-      "60364-4-41"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Prise de chantier sans protection différentielle de 30 mA au plus",
-       "action": "Installer la protection avant toute utilisation"
-      },
-      {
-       "constat": "Dispositif différentiel non fonctionnel lors de l’essai",
-       "action": "Remplacer le dispositif et refaire l’essai"
-      }
-     ],
-     "mesures": [
-      "idn-30",
-      "ddr-temps"
-     ]
-    },
-    {
-     "id": "CH-03",
-     "section": "Alimentation et coffrets",
-     "libelle": "Coupure générale et coupure d’urgence accessibles et signalées",
-     "refs": [
-      "60364-7-704",
-      "60364-5-53"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Dispositif de coupure inaccessible ou non signalé",
-       "action": "Dégager et signaler le dispositif"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN001-04",
-     "section": "Alimentation et coffrets"
-    },
-    {
-     "id": "CH-04",
-     "section": "Câbles et appareils",
-     "libelle": "Câbles souples en bon état, protégés des engins et de l’eau",
-     "refs": [
-      "60364-7-704",
-      "60364-5-52"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Câble souple blessé ou réparé avec du ruban isolant",
-       "action": "Retirer le câble du service et le remplacer"
-      },
-      {
-       "constat": "Câble exposé au passage des engins",
-       "action": "Dévier, enterrer ou protéger mécaniquement le câble"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "CH-05",
-     "section": "Câbles et appareils",
-     "libelle": "Outils portatifs, rallonges et éclairage adaptés",
-     "refs": [
-      "60364-7-704"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Rallonge domestique utilisée sur le chantier",
-       "action": "Remplacer par une rallonge adaptée au chantier"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "CH-06",
-     "section": "Terre et sources",
-     "libelle": "Prise de terre et continuité des masses mesurées",
-     "refs": [
-      "60364-5-54",
-      "60364-6"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Prise de terre absente ou non raccordée",
-       "action": "Réaliser la prise de terre et refaire la mesure"
-      },
-      {
-       "constat": "Continuité du conducteur de protection non assurée",
-       "action": "Rétablir la continuité et refaire la mesure"
-      }
-     ],
-     "mesures": [
-      "terre",
-      "continuite"
-     ]
-    },
-    {
-     "id": "CH-07",
-     "section": "Terre et sources",
-     "libelle": "Groupe électrogène : liaison à la terre et protection contre les contacts indirects",
-     "refs": [
-      "60364-4-41",
-      "60364-5-54"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Groupe électrogène raccordé sans mesure de protection contre les contacts indirects définie",
-       "action": "Définir le schéma des liaisons à la terre et raccorder le groupe en conséquence"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "CH-08",
-     "section": "Voisinage",
-     "libelle": "Lignes aériennes et réseaux enterrés identifiés",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Ligne aérienne ou réseau enterré à proximité sans mesure de prévention",
-       "action": "Arrêter les travaux proches, contacter l’exploitant et définir les mesures"
-      }
-     ],
-     "mesures": []
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Vérification après chaque modification importante",
-    "Audit de la sécurité électrique (AS_OR01)"
-   ],
-   "atex": false,
-   "mots": "btp temporaire coffret",
-   "textes": [
-    {
-     "cle": "60364-7-704",
-     "reference": "IEC 60364-7-704",
-     "titre": "Installations de chantier"
-    }
-   ]
-  },
-  {
-   "id": "mission-as-po01-v1",
-   "domain": "mission",
-   "title": "Poste HTA/BT en exploitation",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "État, sécurité et exploitation d’un poste de livraison ou de transformation.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_PO01",
-   "famille": "Installations spécifiques",
-   "normes": [
-    "61936-1",
-    "50110-1",
-    "60364-6"
-   ],
-   "contextes": [
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "id": "PO-01",
-     "section": "Accès et sécurité",
-     "libelle": "Poste fermé à clé, accès et dangers signalés",
-     "refs": [
-      "61936-1",
-      "50110-1"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Poste non verrouillé ou accessible à des personnes non autorisées",
-       "action": "Verrouiller le poste et limiter l’accès"
-      },
-      {
-       "constat": "Signalisation de danger absente",
-       "action": "Mettre en place la signalisation sur chaque accès"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PO-02",
-     "section": "Accès et sécurité",
-     "libelle": "Schéma, consignes d’exploitation et de secours affichés",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Schéma du poste absent ou non à jour",
-       "action": "Afficher un schéma à jour"
-      },
-      {
-       "constat": "Consignes de secours non affichées",
-       "action": "Afficher les consignes"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PO-03",
-     "section": "Accès et sécurité",
-     "libelle": "Équipements de protection et détecteur de tension présents, en état et contrôlés",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Équipement de protection absent ou détérioré",
-       "action": "Remplacer l’équipement"
-      },
-      {
-       "constat": "Date de contrôle de l’équipement dépassée ou inconnue",
-       "action": "Faire contrôler ou remplacer l’équipement"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PO-04",
-     "section": "Cellules HTA",
-     "libelle": "Verrouillages mécaniques et à clés opérationnels",
-     "refs": [
-      "61936-1"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Verrouillage neutralisé ou inopérant",
-       "action": "Rétablir le verrouillage avant toute manœuvre"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "US001-03",
-     "section": "Cellules HTA"
-    },
-    {
-     "reprend": "TE002-11",
-     "section": "Cellules HTA"
-    },
-    {
-     "reprend": "TE002-08",
-     "section": "Transformateur"
-    },
-    {
-     "id": "PO-05",
-     "section": "Transformateur",
-     "libelle": "Rétention du diélectrique adaptée et libre",
-     "refs": [
-      "61936-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Rétention absente, encombrée ou contenant de l’eau",
-       "action": "Rétablir une rétention libre et adaptée au volume de diélectrique"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PO-06",
-     "section": "Local",
-     "libelle": "Ventilation, propreté et absence d’eau ou de stockage",
-     "refs": [
-      "61936-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Ventilation obstruée",
-       "action": "Dégager les ouvertures de ventilation"
-      },
-      {
-       "constat": "Infiltration d’eau dans le poste",
-       "action": "Supprimer l’infiltration et contrôler l’isolement"
-      },
-      {
-       "constat": "Matières stockées dans le poste",
-       "action": "Évacuer les matières"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN002-03",
-     "section": "Local"
-    },
-    {
-     "reprend": "IN001-06",
-     "section": "Basse tension et terres"
-    },
-    {
-     "reprend": "IN001-07",
-     "section": "Basse tension et terres"
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Ultrasons HTA (EL_US001)",
-    "Transformateurs et relais HT (EL_TE002)"
-   ],
-   "atex": false,
-   "mots": "livraison cellule transformateur",
-   "textes": []
-  },
-  {
-   "id": "mission-as-tr01-v1",
-   "domain": "mission",
-   "title": "Prises de terre et liaisons équipotentielles",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Mesure et état du réseau de terre, des barrettes et des liaisons de protection.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_TR01",
-   "famille": "Installations spécifiques",
-   "normes": [
-    "60364-5-54",
-    "60364-6"
-   ],
-   "contextes": [
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "id": "TR-01",
-     "section": "Dossier",
-     "libelle": "Plan du réseau de terre et points de mesure disponibles",
-     "refs": [
-      "60364-5-54"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Plan du réseau de terre absent",
-       "action": "Établir le plan avec les points de mesure"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "TR-02",
-     "section": "Examen visuel",
-     "libelle": "Barrettes et bornes de terre accessibles et repérées",
-     "refs": [
-      "60364-5-54"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Barrette de terre inaccessible",
-       "action": "Dégager l’accès à la barrette"
-      },
-      {
-       "constat": "Barrette de terre non repérée",
-       "action": "Repérer la barrette"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN004-07",
-     "section": "Examen visuel"
-    },
-    {
-     "id": "TR-03",
-     "section": "Examen visuel",
-     "libelle": "Interconnexion ou séparation des terres conforme au schéma des liaisons à la terre",
-     "refs": [
-      "60364-5-54",
-      "60364-4-41"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Terres séparées alors que l’étude prévoit leur interconnexion",
-       "action": "Réaliser l’interconnexion prévue"
-      },
-      {
-       "constat": "Prises de terre reliées sans justification",
-       "action": "Justifier la liaison ou rétablir la séparation prévue"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN001-07",
-     "section": "Mesures"
-    },
-    {
-     "reprend": "IN004-06",
-     "section": "Mesures"
-    },
-    {
-     "id": "TR-04",
-     "section": "Mesures",
-     "libelle": "Méthode, conditions de sol et appareil de mesure consignés",
-     "refs": [
-      "60364-6"
-     ],
-     "criticite": "Mineure",
-     "observations": [
-      {
-       "constat": "Méthode ou conditions de mesure non consignées",
-       "action": "Compléter le relevé de mesure"
-      }
-     ],
-     "mesures": []
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Inspection de la protection contre la foudre (EL_FO001)"
-   ],
-   "atex": false,
-   "mots": "equipotentialite resistance barrette",
-   "textes": []
-  },
-  {
-   "id": "mission-as-se01-v1",
-   "domain": "mission",
-   "title": "Groupe électrogène, onduleur et batteries",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Sources de remplacement et de sécurité : état, autonomie et basculement.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_SE01",
-   "famille": "Installations spécifiques",
-   "normes": [
-    "60364-5-56",
-    "60364-6",
-    "60364-4-41"
-   ],
-   "contextes": [
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "reprend": "IN002-04",
-     "section": "Source"
-    },
-    {
-     "id": "SE-01",
-     "section": "Source",
-     "libelle": "Local ventilé, échappement évacué et accès dégagé",
-     "refs": [
-      "60364-5-56"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Gaz d’échappement non évacués à l’extérieur",
-       "action": "Arrêter le groupe et rétablir l’évacuation"
-      },
-      {
-       "constat": "Ventilation du local obstruée",
-       "action": "Dégager la ventilation"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "SE-02",
-     "section": "Source",
-     "libelle": "Carburant disponible, sans fuite, avec rétention",
-     "refs": [
-      "60364-5-56"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Fuite de carburant",
-       "action": "Réparer la fuite et nettoyer la zone"
-      },
-      {
-       "constat": "Niveau de carburant insuffisant pour l’autonomie attendue",
-       "action": "Compléter le niveau et organiser le suivi"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "SE-03",
-     "section": "Batteries",
-     "libelle": "Batteries en état, datées, dans un local ventilé",
-     "refs": [
-      "60364-5-56"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Batterie gonflée, corrodée ou fuyante",
-       "action": "Remplacer la batterie"
-      },
-      {
-       "constat": "Âge des batteries inconnu ou supérieur à la durée indiquée par le fabricant",
-       "action": "Planifier le remplacement"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "SE-04",
-     "section": "Essais",
-     "libelle": "Autonomie vérifiée par un essai en charge",
-     "refs": [
-      "60364-5-56"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Autonomie inférieure à la valeur attendue",
-       "action": "Remplacer les batteries ou réduire la charge secourue"
-      },
-      {
-       "constat": "Essai d’autonomie non réalisé",
-       "action": "L’essai reste à réaliser"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "PR004-10",
-     "section": "Essais"
-    },
-    {
-     "reprend": "IN002-07",
-     "section": "Essais"
-    },
-    {
-     "id": "SE-05",
-     "section": "Protection",
-     "libelle": "Protection contre les contacts indirects assurée sur la source de remplacement",
-     "refs": [
-      "60364-4-41",
-      "60364-5-54"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Liaison du neutre à la terre non assurée en fonctionnement sur groupe",
-       "action": "Réaliser la liaison prévue par l’étude"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN002-06",
-     "section": "Protection"
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Qualité de l’énergie et CEM (EL_TE001)"
-   ],
-   "atex": false,
-   "mots": "asi ups secours",
-   "textes": []
-  },
-  {
-   "id": "mission-as-pv01-v1",
-   "domain": "mission",
-   "title": "Installation photovoltaïque",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Champ photovoltaïque, liaisons en courant continu, onduleurs et raccordement au réseau.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_PV01",
-   "famille": "Installations spécifiques",
-   "normes": [
-    "60364-7-712",
-    "62446-1",
-    "60364-6"
-   ],
-   "contextes": [
-    "Neuf",
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "id": "PV-01",
-     "section": "Dossier",
-     "libelle": "Dossier complet : schéma, fiches techniques, relevés d’essais",
-     "refs": [
-      "62446-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Dossier de l’installation absent ou incomplet",
-       "action": "Fournir le dossier complet"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PV-02",
-     "section": "Champ photovoltaïque",
-     "libelle": "Modules, fixations et câbles en bon état",
-     "refs": [
-      "60364-7-712"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Module cassé ou présentant un point chaud",
-       "action": "Remplacer le module"
-      },
-      {
-       "constat": "Câble en courant continu non fixé ou exposé au frottement",
-       "action": "Refixer et protéger le câble"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PV-03",
-     "section": "Champ photovoltaïque",
-     "libelle": "Connecteurs compatibles entre eux et correctement enclenchés",
-     "refs": [
-      "60364-7-712"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Connecteurs de types différents assemblés",
-       "action": "Remplacer par une paire du même type et du même fabricant"
-      },
-      {
-       "constat": "Connecteur échauffé ou mal enclenché",
-       "action": "Remplacer le connecteur"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PV-04",
-     "section": "Coupure et signalisation",
-     "libelle": "Coupures en courant continu et alternatif accessibles et repérées",
-     "refs": [
-      "60364-7-712"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Dispositif de coupure en courant continu absent ou inaccessible",
-       "action": "Installer ou dégager le dispositif"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PV-05",
-     "section": "Coupure et signalisation",
-     "libelle": "Présence de deux sources et danger en courant continu signalés",
-     "refs": [
-      "60364-7-712"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Signalisation de la double source absente",
-       "action": "Poser la signalisation aux points de coupure"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PV-06",
-     "section": "Mesures et essais",
-     "libelle": "Isolement du champ, polarité et tension des chaînes relevés",
-     "refs": [
-      "62446-1"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Polarité inversée sur une chaîne",
-       "action": "Corriger le raccordement et refaire l’essai"
-      },
-      {
-       "constat": "Isolement du champ inférieur à la valeur retenue",
-       "action": "Rechercher le défaut et refaire la mesure"
-      },
-      {
-       "constat": "Mesures des chaînes non réalisées",
-       "action": "Les mesures restent à réaliser"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "PV-07",
-     "section": "Mesures et essais",
-     "libelle": "Mise à la terre et équipotentialité des structures et des cadres",
-     "refs": [
-      "60364-7-712",
-      "60364-5-54"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Structure ou cadre non relié à la terre",
-       "action": "Réaliser la liaison et vérifier la continuité"
-      }
-     ],
-     "mesures": [
-      "continuite"
-     ]
-    },
-    {
-     "id": "PV-08",
-     "section": "Onduleur et raccordement",
-     "libelle": "Onduleur, protection de découplage et parafoudres en service",
-     "refs": [
-      "60364-7-712",
-      "60364-5-53"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Défaut permanent affiché par l’onduleur",
-       "action": "Traiter le défaut"
-      },
-      {
-       "constat": "Parafoudre en fin de vie",
-       "action": "Remplacer le parafoudre"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN001-06",
-     "section": "Onduleur et raccordement"
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Inspection de la protection contre la foudre (EL_FO001)",
-    "Inspection par thermographie infrarouge (EL_TH001)"
-   ],
-   "atex": false,
-   "mots": "solaire pv panneaux",
-   "textes": [
-    {
-     "cle": "60364-7-712",
-     "reference": "IEC 60364-7-712",
-     "titre": "Installations photovoltaïques"
-    },
-    {
-     "cle": "62446-1",
-     "reference": "IEC 62446-1",
-     "titre": "Systèmes photovoltaïques raccordés au réseau : documentation, essais et inspection"
-    }
-   ]
-  },
-  {
-   "id": "mission-as-ve01-v1",
-   "domain": "mission",
-   "title": "Bornes de recharge de véhicules électriques",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Alimentation, protection et état des points de charge.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_VE01",
-   "famille": "Installations spécifiques",
-   "normes": [
-    "60364-7-722",
-    "60364-4-41",
-    "60364-6"
-   ],
-   "contextes": [
-    "Neuf",
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "id": "VE-01",
-     "section": "Alimentation",
-     "libelle": "Circuit dédié à chaque point de charge, dimensionné pour la charge",
-     "refs": [
-      "60364-7-722",
-      "60364-4-43"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Circuit partagé entre plusieurs usages",
-       "action": "Créer un circuit dédié"
-      },
-      {
-       "constat": "Protection non adaptée au courant de charge",
-       "action": "Adapter la protection et la section"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "VE-02",
-     "section": "Alimentation",
-     "libelle": "Protection différentielle adaptée, défauts en courant continu compris",
-     "refs": [
-      "60364-7-722"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Détection des défauts en courant continu non justifiée",
-       "action": "Fournir la justification ou installer la protection adaptée"
-      },
-      {
-       "constat": "Dispositif différentiel non fonctionnel lors de l’essai",
-       "action": "Remplacer le dispositif et refaire l’essai"
-      }
-     ],
-     "mesures": [
-      "idn-30",
-      "ddr-temps"
-     ]
-    },
-    {
-     "id": "VE-03",
-     "section": "Borne",
-     "libelle": "Borne protégée des chocs de véhicules et fixée",
-     "refs": [
-      "60364-7-722",
-      "60364-5-51"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Borne exposée aux chocs sans protection",
-       "action": "Installer une protection mécanique"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN004-03",
-     "section": "Borne"
-    },
-    {
-     "reprend": "IN004-04",
-     "section": "Borne"
-    },
-    {
-     "id": "VE-04",
-     "section": "Essais",
-     "libelle": "Essai de charge ou au simulateur réalisé",
-     "refs": [
-      "60364-7-722",
-      "60364-6"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Essai fonctionnel non réalisé",
-       "action": "L’essai reste à réaliser"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "reprend": "IN001-07",
-     "section": "Essais"
-    },
-    {
-     "reprend": "IN001-08",
-     "section": "Essais"
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Vérification périodique en extérieur (EL_IN004)"
-   ],
-   "atex": false,
-   "mots": "irve voiture recharge",
-   "textes": []
-  },
-  {
-   "id": "mission-as-ax01-v1",
-   "domain": "mission",
-   "title": "Inspection ATEX des matériels",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Adéquation, état et suivi des matériels installés en zone à risque d’explosion.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_AX01",
-   "famille": "Installations spécifiques",
-   "normes": [
-    "60079-14",
-    "60079-17",
-    "1999-92"
-   ],
-   "contextes": [
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "id": "AX-01",
-     "section": "Suivi des matériels en zone",
-     "libelle": "Inventaire des matériels à jour, avec repère, marquage et certificat",
-     "refs": [
-      "60079-17"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Matériel présent en zone absent de l’inventaire",
-       "action": "Compléter l’inventaire et vérifier l’adéquation"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "AX-02",
-     "section": "Suivi des matériels en zone",
-     "libelle": "Réparations confiées à un atelier compétent et tracées",
-     "refs": [
-      "60079-17"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Réparation d’un matériel Ex sans justificatif",
-       "action": "Fournir le justificatif ou remplacer le matériel"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "AX-03",
-     "section": "Suivi des matériels en zone",
-     "libelle": "Appareils portatifs et mobiles autorisés en zone",
-     "refs": [
-      "1999-92"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Appareil portatif non certifié utilisé en zone",
-       "action": "Retirer l’appareil de la zone"
-      }
-     ],
-     "mesures": []
-    }
-   ],
-   "limites": [
-    "Parties accessibles sans démontage destructif",
-    "Distribution publique d’énergie électrique exclue",
-    "Circuits internes des machines exclus"
-   ],
-   "complementaires": [
-    "Révision du classement des zones",
-    "Prises de terre et liaisons équipotentielles (AS_TR01)"
-   ],
-   "atex": true,
-   "mots": "explosion zone gaz poussiere ex",
-   "textes": []
-  },
-  {
-   "id": "mission-as-or01-v1",
-   "domain": "mission",
-   "title": "Audit de la sécurité électrique",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Organisation, habilitations, consignation et moyens de prévention.",
-   "source_notes": "Type de mission ajouté pour l'application, sans caractère officiel. Points ajoutés : à valider par une personne compétente. Points repris : inchangés. Aucun article ni seuil cité. Organisme, référence et date d'effet : sans objet.",
-   "code": "AS_OR01",
-   "famille": "Études et expertises",
-   "normes": [
-    "50110-1"
-   ],
-   "contextes": [
-    "En exploitation normale"
-   ],
-   "points": [
-    {
-     "id": "OR-01",
-     "section": "Personnel",
-     "libelle": "Habilitations électriques à jour et adaptées aux tâches",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Titre d’habilitation absent ou périmé",
-       "action": "Former et habiliter la personne avant toute opération"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "OR-02",
-     "section": "Personnel",
-     "libelle": "Entreprises extérieures informées et encadrées",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Intervention d’une entreprise extérieure sans analyse des risques communs",
-       "action": "Établir l’analyse avant intervention"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "OR-03",
-     "section": "Consignation",
-     "libelle": "Procédure de consignation écrite, connue et appliquée",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Absence de procédure de consignation",
-       "action": "Rédiger la procédure et former les intervenants"
-      },
-      {
-       "constat": "Intervention réalisée sans consignation",
-       "action": "Arrêter l’intervention et consigner"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "OR-04",
-     "section": "Consignation",
-     "libelle": "Cadenas, étiquettes et détecteur de tension disponibles et contrôlés",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Critique",
-     "observations": [
-      {
-       "constat": "Détecteur de tension absent ou hors contrôle",
-       "action": "Fournir un détecteur contrôlé avant toute opération"
-      },
-      {
-       "constat": "Matériel de condamnation insuffisant",
-       "action": "Compléter le matériel"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "OR-05",
-     "section": "Prévention",
-     "libelle": "Équipements de protection adaptés, en état et suivis",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Équipement de protection détérioré ou hors date",
-       "action": "Remplacer l’équipement"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "OR-06",
-     "section": "Prévention",
-     "libelle": "Autorisations de travail et permis de feu utilisés",
-     "refs": [
-      "50110-1"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Travaux par point chaud sans permis de feu",
-       "action": "Mettre en œuvre le permis de feu"
-      }
-     ],
-     "mesures": []
-    },
-    {
-     "id": "OR-07",
-     "section": "Suivi",
-     "libelle": "Registre des vérifications et suivi des réserves à jour",
-     "refs": [
-      "60364-6"
-     ],
-     "criticite": "Majeure",
-     "observations": [
-      {
-       "constat": "Réserves antérieures sans suivi",
-       "action": "Désigner un responsable et une échéance par réserve"
-      },
-      {
-       "constat": "Registre des vérifications absent",
-       "action": "Ouvrir et tenir le registre"
-      }
-     ],
-     "mesures": []
-    }
-   ],
-   "limites": [
-    "Audit par échantillonnage : visite, entretiens et documents présentés",
-    "Aucune mesure électrique dans cette prestation"
-   ],
-   "complementaires": [
-    "Vérification périodique (EL_IN001)"
-   ],
-   "atex": false,
-   "mots": "consignation habilitation epi organisation",
-   "textes": []
-  }
- ]
+  ]
 }
