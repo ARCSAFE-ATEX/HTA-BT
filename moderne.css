@@ -88,3 +88,24 @@ main li>div.flex.items-center{flex-wrap:wrap;max-width:100%}
 .retour{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-bottom:14px;padding:0 16px;border:1.5px solid var(--vert);border-radius:999px;background:#fff;color:#0b0f0d;font-weight:700;font-size:1rem;text-decoration:none;box-shadow:var(--ombre);cursor:pointer}
 .retour:hover{background:var(--menthe)}
 @media print{.retour{display:none}}
+/* Accueil */
+.accueil{display:grid;gap:18px;max-width:64rem}
+.heros{position:relative;overflow:hidden;padding:26px 24px 28px;border-radius:22px;color:#fff;background:radial-gradient(520px 260px at 100% 0,rgb(255 255 255/.16),transparent 70%),linear-gradient(135deg,var(--vert-sombre) 0,var(--vert) 55%,var(--vert-vif) 130%);box-shadow:0 22px 44px -26px rgb(7 75 46/.85)}
+.heros .logo-garde{height:44px;margin-bottom:20px}
+main .heros h1{color:#fff;font-size:clamp(1.75rem,7vw,2.5rem);line-height:1.1}main .heros h1::after{display:none}
+.heros p{max-width:38rem;margin:10px 0 0;font-size:1.0625rem;line-height:1.45;color:rgb(255 255 255/.92)}
+.heros-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.heros-p,.heros-s{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;font-weight:700;text-decoration:none}
+.heros-p{background:#fff;color:#0b0f0d;box-shadow:0 10px 24px -14px rgb(0 0 0/.5)}.heros-p::after{content:'→';margin-left:10px}
+.heros-s{border:1.5px solid rgb(255 255 255/.85);color:#fff}.heros-s:hover,.heros-p:hover{filter:brightness(.96)}
+.reprise{display:grid;gap:2px;padding:14px 18px;border:1.5px solid var(--vert);border-radius:16px;background:#fff;color:#0b0f0d;text-decoration:none;box-shadow:var(--ombre)}
+.reprise small{font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--vert)}.reprise b{font-size:1.125rem}.reprise span{color:#3a4640}
+.tuiles{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr))}
+.tuile{display:grid;gap:6px;align-content:start;padding:16px 18px;border:1px solid var(--filet);border-radius:16px;background:#fff;color:#3a4640;text-decoration:none;box-shadow:var(--ombre);transition:transform .12s,box-shadow .12s}
+.tuile:hover{transform:translateY(-2px);border-color:var(--vert);box-shadow:0 14px 30px -18px rgb(7 75 46/.6)}
+.tuile b{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:1.125rem;color:#0b0f0d}
+.etapes-a{list-style:none;display:grid;gap:10px;margin:12px 0 0;padding:0;grid-template-columns:repeat(auto-fit,minmax(min(11rem,100%),1fr))}
+.etapes-a li{display:flex;gap:12px;align-items:flex-start}
+.etapes-a i{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--vert);color:#fff;font-style:normal;font-weight:700}
+.etapes-a span{display:grid;gap:2px;color:#3a4640;font-size:.9375rem}.etapes-a b{color:#0b0f0d;font-size:1rem}
+.notes{display:grid;gap:8px;padding:14px 18px;border-radius:16px;background:var(--menthe);color:#1b2a22}.notes p{margin:0}

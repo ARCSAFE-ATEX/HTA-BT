@@ -77,6 +77,19 @@ const Types=({types,icones,choisie,surChoix})=>{const[q,Q]=R().useState(''),[o,O
   return F.map(f=>h('details',{key:f,name:'famille',className:'plus',open:choisie?types.find(t=>t.code===choisie)?.famille===f:undefined},h('summary',{key:'s'},h('span',{key:'t'},f),h('span',{key:'n',className:'nb'},types.filter(t=>t.famille===f).length)),h('div',{key:'c',className:'types-l'},types.filter(t=>t.famille===f).map(carte))))};
  return h('div',{className:'types'},h(Panne,{key:'p'}),debut&&!o?h('h2',{key:'e'},'Que venez-vous faire ?'):null,h('input',{key:'q',type:'search',className:'champ','aria-label':'Rechercher un type de mission',placeholder:'Rechercher : chantier, solaire, terre…',value:q,onChange:e=>Q(e.target.value)}),choix())};
 
+/* ---------- Accueil : présentation de l'application et accès aux actions, sans état vide ---------- */
+const ETAPES_ACCUEIL=[['Mission','Type de mission, client, site, date'],['Site','Activité, risques, installation'],['Documents','Pièces reçues, photos et PDF joints'],['Contrôles','Points à vérifier, anomalies, mesures'],['Conclusion','Avis, signatures, rapport PDF']];
+const Accueil=({missions})=>{const M=(missions||[]).filter(m=>!m.exemple),cours=[...M].filter(m=>m.statut==='En cours').sort((a,b)=>b.modifieLe.localeCompare(a.modifieLe)),
+ ouv=M.flatMap(m=>C().reserves(m).filter(x=>!x.levee)),crit=ouv.filter(x=>x.criticite==='Critique').length,dern=cours[0],lg=window.ARCSAFE?.logo,
+ tuile=(href,titre,texte,n)=>h('a',{key:href,href,className:'tuile'},h('b',{key:'b'},titre,n?h('span',{key:'n',className:'nb'},n):null),h('span',{key:'s'},texte));
+ return h('div',{className:'accueil'},
+  h('section',{key:'h',className:'heros'},lg?h('img',{key:'l',src:lg,alt:'ArcSafe',className:'logo-garde'}):null,h('h1',{key:'t'},'Bureau de contrôle'),h('p',{key:'p'},'Vérifications électriques, ATEX et foudre : du relevé sur site au rapport signé.'),
+   h('div',{key:'b',className:'heros-b'},h('a',{key:'a',href:'#nouvelle-mission',className:'heros-p'},'Démarrer une mission'),M.length?h('a',{key:'c',href:'#historique',className:'heros-s'},`Mes missions (${M.length})`):null)),
+  dern?h('a',{key:'r',href:'#mission-'+dern.id,className:'reprise'},h('small',{key:'a'},'À reprendre'),h('b',{key:'b'},dern.client||'Client à renseigner'),h('span',{key:'c'},`${C().index.get(dern.prestation)?.titre||dern.prestation}${dern.site?' · '+dern.site:''}`)):null,
+  h('div',{key:'g',className:'tuiles'},tuile('#nouvelle-mission','Nouvelle mission','Réception, contrôle périodique, levée de réserves, installation spécifique, étude.'),tuile('#reserves','Suivi des réserves',ouv.length?`${s(ouv.length,'réserve')} ouverte${ouv.length>1?'s':''}${crit?`, dont ${crit} critique${crit>1?'s':''}`:''}.`:'Responsable, échéance et preuve de levée pour chaque réserve.'),tuile('#historique','Mes missions',M.length?`${s(M.length,'mission')} sur cet appareil : reprise, rapport, sauvegarde.`:'Vos missions, leurs rapports et la sauvegarde sur fichier.')),
+  h('section',{key:'e',className:'panneau pan'},h('h2',{key:'h'},'Une mission en cinq étapes'),h('ol',{key:'o',className:'etapes-a'},ETAPES_ACCUEIL.map(([t,x],i)=>h('li',{key:t},h('i',{key:'i'},i+1),h('span',{key:'s'},h('b',{key:'b'},t),x))))),
+  h('section',{key:'c',className:'notes'},h('p',{key:'1'},h('b',{key:'b'},'Capture rapide. '),'Photo, voix ou texte et valeur mesurée, depuis n’importe quel écran : le classement se fait ensuite.'),h('p',{key:'2'},h('b',{key:'b'},'Sur votre appareil. '),'Missions et photos restent sur cet appareil ; l’application fonctionne hors connexion une fois installée.')))};
+
 /* ---------- Où j'en suis : liste de ce qui reste à faire, affichée dans le menu latéral ---------- */
 let ctx=null;const ecoute=new Set(),publie=v=>{ctx=v;ecoute.forEach(f=>f())};
 const aFaire=(m,bilan)=>{const L=[],aj=(etape,ecran,texte)=>L.push({etape,ecran,texte});
@@ -93,7 +106,7 @@ const Rail=()=>{const[,F]=R().useState(0);R().useEffect(()=>{const f=()=>F(x=>x+
 const ETAPES=[{nom:'Mission',ecrans:[{e:0,t:'Mission'}]},{nom:'Site',ecrans:[{e:2,t:'Activité'},{e:2,t:'Risques'},{e:2,t:'Installation'}]},{nom:'Documents',ecrans:[{e:1,t:'Référentiel'},{e:1,t:'Reçus et CPS'},{e:1,t:'Textes'}]},{nom:'Contrôles',ecrans:[{e:3,t:'Points'},{e:4,t:'Réserves'}]},{nom:'Conclusion',ecrans:[{e:5,t:'Avis'},{e:5,t:'Texte'},{e:5,t:'Signature'}]}];
 const SUITE=ETAPES.flatMap((x,i)=>x.ecrans.map((y,j)=>({...y,etape:i,nom:x.nom,x:x.ecrans.filter((z,k)=>k<j&&z.e===y.e).length})));
 // Bouton « Retour » : l'application installée n'a pas de bouton du navigateur
-const PARENTS={'nouvelle-mission':'Tableau de bord',reserves:'Tableau de bord',historique:'Tableau de bord'};
+const PARENTS={'nouvelle-mission':'Accueil',reserves:'Accueil',historique:'Accueil'};
 const Retour=({route})=>PARENTS[route]?h('a',{className:'retour hors-impression',href:'#tableau-de-bord'},'‹ Retour : '+PARENTS[route]):null;
 const Mission=p=>{const{m,etape,ecran,aller,bilan,reserves,Conclusion,modifier,set}=p,i=Math.max(0,SUITE.findIndex(y=>y.e===etape&&y.x===ecran)),ici=SUITE[i],E=ETAPES[ici.etape],va=y=>aller(y.e,y.x),nr=reserves.filter(r=>!r.levee).length+origine(m).ouvertes.length,L=aFaire(m,bilan),suite=L[0];
  R().useEffect(()=>{publie({etape:ici.etape,items:L,aller:va})});R().useEffect(()=>()=>publie(null),[]);
@@ -225,4 +238,4 @@ const rapport=m=>{const cadre=[],suivi=[],annexes=[],P=m.profil||{},o=m.origine,
  const S=C().reserves(m).filter(e=>['responsable','echeance','etat','preuve','leveeLe'].some(k=>e.suivi?.[k]));
  if(S.length)suivi.push({titre:'Suivi des réserves',tete:['N°','Responsable','Échéance','Avancement','Preuve'],corps:S.map(e=>[String(e.numero),e.suivi.responsable||'-',e.suivi.echeance?jour(e.suivi.echeance):'-',e.levee?'Levée'+(e.suivi.leveeLe?' le '+jour(e.suivi.leveeLe):''):e.suivi.etat||'À traiter',e.suivi.preuve||'-'])});
  return{cadre,suivi,annexes}};
-return{Retour,prepare,chargeTitres,inconnue,propre,origine,Plus,Types,Mission,Suivi,Rail,montre,manques,rapport}})();
+return{Accueil,Retour,prepare,chargeTitres,inconnue,propre,origine,Plus,Types,Mission,Suivi,Rail,montre,manques,rapport}})();
