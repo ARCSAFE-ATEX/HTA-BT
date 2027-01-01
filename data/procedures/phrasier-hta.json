@@ -541,7 +541,7 @@
    "code": "HTA-017",
    "category": "HTA",
    "criticality": "Majeure",
-   "wording": "Résultat d'analyse des gaz dissous signalant une évolution anormale ({valeur}, critère {seuil}).",
+   "wording": "Résultat d'analyse des gaz dissous signalant une évolution anormale des gaz dissous.",
    "action": "Faire interpréter l'analyse par un laboratoire et programmer un contrôle complémentaire.",
    "refs_to_check": [
     "60422"

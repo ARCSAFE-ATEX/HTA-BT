@@ -621,41 +621,6 @@
    "visual": null
   },
   {
-   "id": "phrase-atx-020-v1",
-   "domain": "atex",
-   "title": "Électricité statique non maîtrisée",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "ATX-020",
-   "category": "ATEX",
-   "criticality": "Critique",
-   "wording": "Équipements mobiles ou conducteurs isolés non reliés à la terre en zone classée.",
-   "action": "Relier les équipements aux liaisons équipotentielles et vérifier la continuité.",
-   "refs_to_check": [
-    "60079-32-1",
-    "60079-14"
-   ],
-   "keywords": [
-    "electricite statique",
-    "mise a la terre",
-    "equipement mobile",
-    "fut",
-    "benne",
-    "tuyauterie"
-   ],
-   "points": [
-    "ATEX-09"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
    "id": "phrase-atx-021-v1",
    "domain": "atex",
    "title": "Modification non évaluée",

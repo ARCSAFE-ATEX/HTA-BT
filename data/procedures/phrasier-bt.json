@@ -858,78 +858,6 @@
    "visual": "Borne de recharge"
   },
   {
-   "id": "phrase-bt-026-v1",
-   "domain": "lv-installations",
-   "title": "Masse non reliée à la terre",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "BT-026",
-   "category": "BT",
-   "criticality": "Critique",
-   "wording": "Masse métallique d'un appareil ou d'une armoire non reliée au conducteur de protection.",
-   "action": "Raccorder la masse et vérifier la continuité.",
-   "refs_to_check": [
-    "60364-4-41",
-    "60364-5-54"
-   ],
-   "keywords": [
-    "masse",
-    "carcasse",
-    "armoire",
-    "pas de terre",
-    "fil vert jaune absent",
-    "moteur sans terre"
-   ],
-   "points": [
-    "IN001-07"
-   ],
-   "measures": [
-    "continuite"
-   ],
-   "visual": null
-  },
-  {
-   "id": "phrase-bt-027-v1",
-   "domain": "lv-installations",
-   "title": "Repérage des circuits absent",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "BT-027",
-   "category": "BT",
-   "criticality": "Majeure",
-   "wording": "Circuits, départs et appareils non repérés ou repérage illisible.",
-   "action": "Repérer chaque départ et mettre le schéma à jour.",
-   "refs_to_check": [
-    "60364-5-51",
-    "60364-6"
-   ],
-   "keywords": [
-    "reperage",
-    "etiquette",
-    "identification",
-    "depart non identifie",
-    "repere illisible"
-   ],
-   "points": [
-    "IN001-01",
-    "PR003-06"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
    "id": "phrase-bt-028-v1",
    "domain": "lv-installations",
    "title": "Connexion desserrée",
@@ -997,42 +925,6 @@
    "points": [
     "IN001-03",
     "PR003-03"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
-   "id": "phrase-bt-030-v1",
-   "domain": "lv-installations",
-   "title": "Empoussièrement ou corrosion",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "BT-030",
-   "category": "BT",
-   "criticality": "Majeure",
-   "wording": "Corrosion ou empoussièrement excessif des connexions et enveloppes.",
-   "action": "Nettoyer, traiter ou remplacer et rechercher la cause.",
-   "refs_to_check": [
-    "60364-5-51",
-    "60364-4-42"
-   ],
-   "keywords": [
-    "corrosion",
-    "rouille",
-    "oxydation",
-    "poussiere",
-    "vert de gris",
-    "salissure"
-   ],
-   "points": [
-    "IN001-03",
-    "IN003-03"
    ],
    "measures": [],
    "visual": null
@@ -1175,40 +1067,6 @@
    "points": [
     "IN004-02",
     "IN004-04"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
-   "id": "phrase-bt-035-v1",
-   "domain": "lv-installations",
-   "title": "Schéma ou tableau non à jour",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "BT-035",
-   "category": "BT",
-   "criticality": "Majeure",
-   "wording": "Schéma du tableau absent, illisible ou ne correspondant plus aux circuits.",
-   "action": "Établir le schéma à jour et l'afficher dans le tableau.",
-   "refs_to_check": [
-    "60364-6",
-    "60364-5-51"
-   ],
-   "keywords": [
-    "schema du tableau",
-    "tableau",
-    "plan electrique",
-    "non a jour",
-    "affiche"
-   ],
-   "points": [
-    "IN001-01"
    ],
    "measures": [],
    "visual": null

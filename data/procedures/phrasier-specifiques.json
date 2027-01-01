@@ -80,7 +80,7 @@
    "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
    "code": "SPE-003",
    "category": "Specifiques",
-   "criticality": "Majeure",
+   "criticality": "Critique",
    "wording": "Coupure générale ou coupure d'urgence du chantier absente, inaccessible ou non repérée.",
    "action": "Installer ou signaler la coupure et la rendre accessible.",
    "refs_to_check": [
@@ -263,7 +263,9 @@
    "points": [
     "PV-06"
    ],
-   "measures": [],
+   "measures": [
+    "isolement"
+   ],
    "visual": null
   },
   {
@@ -345,7 +347,7 @@
    "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
    "code": "SPE-011",
    "category": "Specifiques",
-   "criticality": "Majeure",
+   "criticality": "Critique",
    "wording": "Mise à la terre ou équipotentialité des structures et cadres du champ non assurée.",
    "action": "Réaliser les liaisons et vérifier la continuité.",
    "refs_to_check": [
@@ -498,7 +500,7 @@
   {
    "id": "phrase-spe-016-v1",
    "domain": "special-installations",
-   "title": "Autonomie non vérifiée",
+   "title": "Autonomie de la source de remplacement non vérifiée",
    "issuing_body": null,
    "reference_code": null,
    "edition_or_year": "1",
@@ -703,44 +705,6 @@
    "visual": null
   },
   {
-   "id": "phrase-spe-022-v1",
-   "domain": "special-installations",
-   "title": "Éclairage de sécurité éteint ou absent",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "SPE-022",
-   "category": "Specifiques",
-   "criticality": "Critique",
-   "wording": "Éclairage de sécurité absent ou non fonctionnel sur un cheminement d'évacuation.",
-   "action": "Remettre en état ou installer les blocs manquants, puis refaire l'essai de fonctionnement.",
-   "refs_to_check": [
-    "60598-2-22",
-    "60364-5-56"
-   ],
-   "keywords": [
-    "eclairage de securite",
-    "bes",
-    "baes",
-    "bloc autonome",
-    "bloc de secours",
-    "evacuation",
-    "lampe eteinte",
-    "sortie de secours"
-   ],
-   "points": [
-    "IN002-05",
-    "PR001-10"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
    "id": "phrase-spe-023-v1",
    "domain": "special-installations",
    "title": "Bloc autonome en défaut",
@@ -778,7 +742,7 @@
   {
    "id": "phrase-spe-024-v1",
    "domain": "special-installations",
-   "title": "Autonomie de l’éclairage de sécurité",
+   "title": "Autonomie de l’éclairage de sécurité non vérifiée",
    "issuing_body": null,
    "reference_code": null,
    "edition_or_year": "1",
@@ -1243,81 +1207,6 @@
    "visual": null
   },
   {
-   "id": "phrase-spe-037-v1",
-   "domain": "special-installations",
-   "title": "Matière combustible près des équipements",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "SPE-037",
-   "category": "Specifiques",
-   "criticality": "Critique",
-   "wording": "Matière combustible stockée contre un tableau, un transformateur ou dans un local électrique.",
-   "action": "Évacuer le stockage et définir une zone dégagée autour des équipements.",
-   "refs_to_check": [
-    "60364-4-42",
-    "local"
-   ],
-   "keywords": [
-    "stockage",
-    "combustible",
-    "carton",
-    "palette",
-    "produit inflammable",
-    "local electrique",
-    "encombre"
-   ],
-   "points": [
-    "IN003-01",
-    "PO-06"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
-   "id": "phrase-spe-038-v1",
-   "domain": "special-installations",
-   "title": "Traces d’échauffement ou départ de feu",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "SPE-038",
-   "category": "Specifiques",
-   "criticality": "Critique",
-   "wording": "Traces de fusion, de noircissement ou d'échauffement sur un appareil, un câble ou une connexion.",
-   "action": "Mettre hors tension si le risque est immédiat, remplacer l'élément et rechercher la cause.",
-   "refs_to_check": [
-    "60364-4-42"
-   ],
-   "keywords": [
-    "echauffement",
-    "brule",
-    "noirci",
-    "fondu",
-    "connexion chaude",
-    "odeur de brule",
-    "depart de feu",
-    "etincelle"
-   ],
-   "points": [
-    "IN001-06",
-    "IN003-04",
-    "TH001-10"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
    "id": "phrase-spe-039-v1",
    "domain": "special-installations",
    "title": "Différentiel 300 mA en local à risque d’incendie",
@@ -1384,77 +1273,6 @@
    ],
    "points": [
     "IN003-06"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
-   "id": "phrase-spe-041-v1",
-   "domain": "special-installations",
-   "title": "Extincteur et plan d’intervention",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "SPE-041",
-   "category": "Specifiques",
-   "criticality": "Majeure",
-   "wording": "Extincteur adapté, plan d'évacuation ou consignes d'incendie absents ou non à jour dans le local.",
-   "action": "Installer ou remplacer le matériel et afficher les consignes.",
-   "refs_to_check": [
-    "local"
-   ],
-   "keywords": [
-    "extincteur",
-    "plan d evacuation",
-    "consigne incendie",
-    "affichage",
-    "co2",
-    "verification extincteur"
-   ],
-   "points": [
-    "IN003-01",
-    "PO-02"
-   ],
-   "measures": [],
-   "visual": null
-  },
-  {
-   "id": "phrase-spe-042-v1",
-   "domain": "special-installations",
-   "title": "Coupure d’urgence inaccessible",
-   "issuing_body": null,
-   "reference_code": null,
-   "edition_or_year": "1",
-   "effective_date": null,
-   "supersedes": [],
-   "status": "draft",
-   "scope": "Formulation type de réserve, à adapter au constat.",
-   "source_notes": "Rédigée pour l'application, sans caractère officiel, à valider par une personne compétente. Références à vérifier : clés des textes de l'application, sans article cité. Organisme, référence et date d'effet : sans objet à ce stade.",
-   "code": "SPE-042",
-   "category": "Specifiques",
-   "criticality": "Critique",
-   "wording": "Organe de coupure d'urgence absent, inaccessible ou non repéré pour l'intervention des secours.",
-   "action": "Installer ou repérer la coupure, la rendre accessible et l'indiquer sur le plan.",
-   "refs_to_check": [
-    "60364-5-53",
-    "local"
-   ],
-   "keywords": [
-    "coupure d urgence",
-    "arret d urgence",
-    "coupure pompiers",
-    "coup de poing",
-    "non repere",
-    "inaccessible"
-   ],
-   "points": [
-    "IN002-07",
-    "CH-03"
    ],
    "measures": [],
    "visual": null

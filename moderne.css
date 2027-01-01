@@ -1,0 +1,75 @@
+/* Habillage moderne de controle-atex.html : vert et blanc, le noir reste réservé aux textes et aux titres. Chargé en dernier, il ne change ni la structure ni les données. */
+:root{--vert:#0b6b43;--vert-vif:#12a066;--vert-sombre:#074b2e;--menthe:#e6f5ec;--menthe-2:#f3faf6;--filet:#cfe5d8;--ombre:0 1px 2px rgb(7 75 46/.07),0 10px 28px -18px rgb(7 75 46/.35);
+--color-trait:#b3d0bf;--color-fond:#f3faf6;--color-conforme-pale:#dff5e9}
+html,body{background:var(--menthe-2)}
+body{background:radial-gradient(1200px 420px at 100% -80px,#dff3e7 0,transparent 70%),var(--menthe-2);-webkit-font-smoothing:antialiased}
+/* Menu latéral : blanc, filet vert, élément actif vert plein */
+aside.rail{background:#fff!important;color:#101a15!important;border-right:1px solid var(--filet);box-shadow:6px 0 28px -20px rgb(7 75 46/.5)}
+aside.rail :focus-visible{outline-color:var(--vert)!important}
+aside .rail-m{color:#101a15}aside .rail-m svg{color:var(--vert)}
+.nav4 a{color:#1b2a22;border-radius:12px!important;font-weight:600}
+.nav4 a svg{color:var(--vert)}
+.nav4 a:hover{background:var(--menthe)!important}
+.nav4 a[aria-current]{background:linear-gradient(135deg,var(--vert),#12945c)!important;color:#fff!important;box-shadow:0 6px 16px -8px rgb(7 75 46/.7)}
+.nav4 a[aria-current] svg{color:#fff}
+.rail-p{border-top:1px solid var(--filet)}
+.rail-t{color:#4c6b5a}
+.rail-e{color:#1b2a22;border-radius:12px}
+.rail-e:hover{background:var(--menthe)}
+.rail-e i{border-color:var(--vert);color:var(--vert);background:#fff}
+.rail-e i.ok{border-color:var(--vert);background:var(--vert);color:#fff}
+.rail-e b{background:var(--vert);color:#fff}
+.rail-e[aria-current]{background:linear-gradient(135deg,var(--vert),#12945c);color:#fff;box-shadow:0 6px 16px -8px rgb(7 75 46/.7)}
+.rail-e[aria-current] i{border-color:#fff;background:#fff;color:var(--vert)}
+.rail-e[aria-current] b{background:#fff;color:var(--vert)}
+aside p[role=status]{color:#4c6b5a!important}
+/* Titres : noirs, nets, avec une barre verte */
+main h1{font-weight:800;letter-spacing:-.02em;color:#0b0f0d}
+main h1::after{content:'';display:block;width:44px;height:4px;margin-top:8px;border-radius:2px;background:linear-gradient(90deg,var(--vert),var(--vert-vif))}
+main h2,main h3{color:#0b0f0d;letter-spacing:-.01em}
+/* Cartes */
+.panneau,.bloc,.types,.types-l,.plus,.pieces,main section.border,main .rounded-lg.border,main article.border{border-radius:16px!important;border-color:var(--filet)!important;background-color:#fff;box-shadow:var(--ombre)}
+.plus>summary,.plus summary{border-radius:16px}
+main section>h2:first-child{border-color:var(--filet)}
+/* Carte d'accueil et boutons pleins : vert au lieu de noir */
+main .bg-marine{background:linear-gradient(135deg,var(--vert-sombre) 0,var(--vert) 55%,var(--vert-vif) 130%)!important;color:#fff!important;border-radius:18px;box-shadow:0 18px 40px -22px rgb(7 75 46/.8)}
+main button.bg-marine,main a.bg-marine{border-radius:12px;font-weight:700;box-shadow:0 8px 20px -12px rgb(7 75 46/.8)}
+main .bg-marine :is(h1,h2,h3,p){color:#fff}main .bg-marine h2::after,main .bg-marine h1::after{display:none}
+main .bg-marine .bg-white{background:#fff!important;color:#0b0f0d!important}
+/* Boutons secondaires */
+main button.border,main a.border{border-radius:12px;border-color:var(--vert);color:#0b0f0d;background:#fff}
+main button.border:hover,main a.border:hover{background:var(--menthe)}
+/* Champs */
+.champ,select,textarea,input[type=text],input[type=date],input[type=search],input[type=number]{border-radius:12px;border:1.5px solid #8fb8a2;background:#fff}
+.champ:focus,select:focus,textarea:focus,input:focus{border-color:var(--vert);box-shadow:0 0 0 3px rgb(18 160 102/.25);outline:none}
+/* Puces et interrupteurs */
+.choixp[aria-pressed=true]{background:var(--vert);border-color:var(--vert);color:#fff}
+.choixp{border-radius:12px}
+/* Avancement */
+.barre,.avance{border:0!important;border-radius:999px;background:#dcefe4!important;height:14px;padding:0}
+.barre i,.avance>div{border-radius:999px;background:linear-gradient(90deg,var(--vert),#3fe08f)!important}
+.min-w-36>.h-2{border:0;border-radius:999px;background:#dcefe4}
+/* À faire ensuite et avis */
+.ou-s{border-radius:14px!important;border:1.5px solid var(--vert)!important;background:linear-gradient(180deg,#fff,var(--menthe-2));color:#0b0f0d;box-shadow:var(--ombre)}
+.ou-s:hover{background:var(--menthe)}.ou-s.ok{background:var(--vert);color:#fff}
+.avis{border-left-color:var(--vert);background:var(--menthe)}
+.tag{background:var(--menthe);border-radius:999px;color:#0b0f0d}
+/* Capture : fenêtres et bascule Anomalie */
+:is(#capd,#phrd) header{background:linear-gradient(135deg,var(--vert-sombre),var(--vert))!important}
+:is(#capc,#phrc) .enr{background:var(--vert)!important;border-color:var(--vert)!important}
+.ano input:checked+span{background:var(--vert)}.ano label>span{border-color:var(--vert)}.ano label>span::after{background:var(--vert)}.ano input:checked+span::after{background:#fff}
+#capb{background:linear-gradient(90deg,var(--vert-sombre),var(--vert) 55%,#12945c)!important;box-shadow:0 -10px 28px -14px rgb(7 75 46/.6)}
+/* Pièces jointes */
+.pieces{border:1.5px dashed var(--vert)}
+@media print{body{background:#fff}main h1::after{display:none}.panneau,.bloc,.plus{box-shadow:none}}
+/* Résultats des points : plus de noir en aplat, trois verts distincts plus le gris de « N/A » */
+.bg-conforme{background:#0b8a55!important}
+.bg-danger{background:#073d29!important}
+.bg-alerte{background:#3f7a5e!important}
+.bg-slate-600{background:#5d7267!important}
+.border-danger{border-color:#073d29!important}.border-alerte{border-color:#3f7a5e!important}.border-conforme{border-color:#0b8a55!important}
+/* Écran « Nouvelle mission » : le cadre ne rogne plus les cartes */
+.types,.types-l{border-radius:0!important;box-shadow:none!important;border:0!important;background:transparent!important}
+.type{border-radius:14px;border-color:var(--filet);box-shadow:var(--ombre);transition:transform .12s,box-shadow .12s}
+.type:hover{transform:translateY(-2px);border-color:var(--vert);box-shadow:0 14px 30px -18px rgb(7 75 46/.6)}
+.type b{color:#0b0f0d}
