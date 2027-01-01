@@ -19,6 +19,9 @@ Work on this project in both roles at once:
 
 ArcSafe identity: green, black and white. In `controle-atex.html`, warm colours are
 reserved for the Critique and Majeure criticality badges (`theme-arcsafe.css`).
+`controle-atex.html` is named « Bureau de contrôle ». Its look is in `moderne.css`, loaded last:
+white menu, green accents, black only for text and titles. The ArcSafe logo comes from
+`logo.js` (`window.ARCSAFE`), also used on the report cover and in the PDF.
 
 ## 1. Data architecture: JSON first
 

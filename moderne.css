@@ -73,3 +73,14 @@ main button.border:hover,main a.border:hover{background:var(--menthe)}
 .type{border-radius:14px;border-color:var(--filet);box-shadow:var(--ombre);transition:transform .12s,box-shadow .12s}
 .type:hover{transform:translateY(-2px);border-color:var(--vert);box-shadow:0 14px 30px -18px rgb(7 75 46/.6)}
 .type b{color:#0b0f0d}
+/* Logo ArcSafe : emblème seul dans le menu étroit, logo complet dans le grand menu, et sur le rapport */
+.logo-as{display:block;width:44px;height:44px;flex:none;object-fit:cover;object-position:left center;border-radius:10px;mix-blend-mode:multiply}
+@media(min-width:80rem){.logo-as{width:168px;height:auto;aspect-ratio:908/227;object-fit:contain;border-radius:6px}}
+.logo-garde{display:block;width:auto;height:46px;margin-bottom:22px;padding:4px 10px;border-radius:12px;background:#fff}
+@media(min-width:80rem){aside .rail-m{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:8px;padding:18px 20px 14px}aside .rail-m span{font-size:1.0625rem;font-weight:800;letter-spacing:-.01em}}
+/* Petits écrans : rien ne dépasse (liste des missions, cadre du rapport) */
+:has(>.min-w-56){flex-wrap:wrap}.min-w-56{min-width:min(14rem,100%)!important}
+.rapport dd,.rapport dt{min-width:0;overflow-wrap:anywhere}
+@media(max-width:30rem){.garde dl>div{grid-template-columns:minmax(0,6rem) minmax(0,1fr)!important}}
+main li>div.flex.items-center{flex-wrap:wrap;max-width:100%}
+.rapport h1{overflow-wrap:anywhere;font-size:clamp(1.5rem,8vw,2.25rem)}
