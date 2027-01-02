@@ -276,35 +276,35 @@
    "effective_date": null,
    "supersedes": [],
    "status": "draft",
-   "scope": "Rapport d’inspection des protections contre la foudre.",
-   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : Foudre_vérification_complète T.E.AI.025.V1 (modèle 2018-11-26), sommaire. Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
+   "scope": "Rapport d’inspection des protections contre la foudre (visuelle ou complète).",
+   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : EL_FO001_FR_RAPPORT installations de protection contre la foudre (modèle v1_12_2026) et Foudre_vérification_complète T.E.AI.025.V1, sommaires. Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
    "prestations": [
     "EL_FO001"
    ],
    "defaut": [
     {
-     "titre": "Synthèse des observations",
-     "contenu": "Résumé des constats.",
+     "titre": "Synthèse de l’inspection et des observations",
+     "contenu": "Avis général sur l’état de conservation et de conformité ; tableau des non-conformités classées C1 critique, C2 majeure, C3 mineure.",
      "cle": "reserves"
     },
     {
-     "titre": "Mission",
-     "contenu": "Contexte, objet, objectif, référentiels, limites d’intervention, documents fournis, appareils de mesure.",
+     "titre": "Cadre de la mission",
+     "contenu": "Objet, objectifs de l’inspection visuelle et complète (et paratonnerres à amorçage), référentiels, limites d’intervention, documents examinés, personnes rencontrées, instruments de mesure avec étalonnage, définitions et codes C, NC, AS.",
      "cle": "docs"
     },
     {
-     "titre": "Principales caractéristiques du site",
-     "contenu": "Activité, modifications ou extension, moyens matériels, contenu des vérifications, mesures de prévention.",
+     "titre": "Caractéristiques du site et périmètre",
+     "contenu": "Activité et évolutions, événements foudre récents, conditions météo et moyens d’accès, périmètre du système de protection et des mesures contre l’impulsion électromagnétique, prévention du risque orageux.",
      "cle": "general"
     },
     {
-     "titre": "Détails des protections par bâtiment ou structure",
-     "contenu": "Captation, descentes, prises de terre, parafoudres, liaisons équipotentielles.",
+     "titre": "Détail des installations et résultats par structure",
+     "contenu": "Synthèse par structure, puis fiche : système extérieur (capteurs, descentes, prises de terre), parafoudres et équipotentialité, commentaires.",
      "cle": "foudre"
     },
     {
      "titre": "Annexes",
-     "contenu": "Plans, descriptifs, photos.",
+     "contenu": "Attestation de l’inspecteur, plans d’implantation, reportage photographique.",
      "cle": "annexes"
     }
    ],
