@@ -6,6 +6,8 @@ window.RAPPORT_MODELE=(()=>{
 const R=()=>window.CONTROLE.react,h=(...a)=>R().createElement(...a);
 const MARQUE='\u0001'; // marque un titre dont la numérotation est déjà dans le texte
 const NR='Non renseigné';
+const TE={batiments:['Bâtiment','Affectation'],locaux:['Local ou famille de locaux','Risque ou influence externe','IP minimal','IK minimal'],secu:['Installation','Description','Effectif maximal'],appareils:['Fonction','Marque et modèle','N° de série','Échéance d’étalonnage','Certificat']};
+const etab=(n,k)=>n.plus.etab?.[k]||[];
 const trouve=(n,re)=>{const c=n.plus.cadre.find(c=>re.test(c.titre));if(c)(n.__vus||(n.__vus=new Set())).add(c);return c};
 const crit=(n,c)=>n.plus.modele.id==='foudre'?({Critique:'C1 Critique',Majeure:'C2 Majeure',Mineure:'C3 Mineure'}[c]||c):c;
 const ligneReserve=(n,r)=>[r.numero,r.reference||NR,[r.lieu&&`Lieu : ${r.lieu}`,r.constat,r.action&&`${n.libelleAction} : ${r.action}`].filter(Boolean).join('\n'),crit(n,r.criticite),r.statut];
@@ -40,18 +42,20 @@ const installation=(n,C)=>{const b=[],I=n.installation;
   b.push(t.departs.length?tab(C.i9,t.departs.map(d=>[...d.cellules,[d.adequation||'Non évalué',d.precision].filter(Boolean).join('\n')]),{cols:{1:{cellWidth:32},2:{cellWidth:15},3:{cellWidth:18},4:{cellWidth:19},5:{cellWidth:44}}}):T('p','Aucun départ décrit'))}
  if(I.tableaux.length)b.push(T('note','Adéquation : règle simplifiée, calibre de la protection comparé à la section pour un câble en cuivre isolé au PVC. Elle ne remplace pas la note de calcul : le mode de pose, l’isolant, l’aluminium, le groupement, la température, les conducteurs en parallèle et l’usage de fusibles modifient le résultat.'));
  return b};
-const securite=n=>{const I=n.installation,b=[];
- b.push(T('p','Éclairage de sécurité et autres installations de sécurité : non renseignés dans l’application, à décrire par l’inspecteur.'));
+const securite=n=>{const I=n.installation,b=[],E=etab(n,'secu');
+ b.push(E.length?tab(TE.secu,E):T('p','Éclairage de sécurité et autres installations de sécurité : non renseignés dans l’application, à décrire par l’inspecteur.'));
  if(I)b.push(T('h3','EPI et matériels de sécurité'),tab([],I.epi,{cols:{1:{cellWidth:40}}}));return b};
-const classement=n=>{const b=[T('p',`Contexte et état de l’installation : ${n.contextes.join(', ')||NR}.`)];
+const classement=n=>{const b=[T('p',`Contexte et état de l’installation : ${n.contextes.join(', ')||NR}.`),...(etab(n,'locaux').length?[tab(TE.locaux,etab(n,'locaux'))]:[T('p','Classement des locaux : non renseigné dans l’application.')])];
  if(n.atex){b.push(T('h3','Emplacements à risque d’explosion'),tab([],n.atex.lignes,{cols:{0:{cellWidth:55,fontStyle:'bold'}}}),n.atex.zones.length?tab(['Zone','Risque','Présence de l’atmosphère','Catégorie admise','EPL admis'],n.atex.zones.map(e=>[e.zone,e.risque,e.presence,e.categorie,e.epl])):T('p','Aucune zone sélectionnée.'))}
  return b};
 const foudreVolet=(n,C)=>{const F=n.foudre,b=[];if(!F)return b;
  b.push(tab([],F.generalites,{cols:{0:{cellWidth:60,fontStyle:'bold'}}}),T('h3','Documents examinés'),tab(C.e9,F.documents,{cols:{0:{cellWidth:80},1:{cellWidth:35}}}),T('h3','Synthèse par structure'));
  b.push(F.structures.length?tab(C.E7,F.structures.flatMap(e=>[e.cellules,...(e.details.length?[[{content:e.details.join('\n'),colSpan:7}]]:[])]),{cols:{1:{cellWidth:18},2:{cellWidth:32},3:{cellWidth:32},4:{cellWidth:20},5:{cellWidth:23},6:{cellWidth:18}},spanRows:true}):T('p','Aucune structure décrite'));
  if(F.note)b.push(T('note',F.note));return b};
-const instruments=(n,C)=>{const F=n.foudre;
- return F?.instruments?.length?[tab(C.t9,F.instruments)]:[T('p','Marque, type, numéro de série et échéance d’étalonnage des appareils de mesure : non renseignés dans l’application, à indiquer par l’inspecteur.')]};
+const instruments=(n,C)=>{const F=n.foudre,A=etab(n,'appareils'),b=[];
+ if(A.length)b.push(tab(TE.appareils,A));
+ if(F?.instruments?.length)b.push(T('h3','Instruments de l’inspection foudre'),tab(C.t9,F.instruments));
+ return b.length?b:[T('p','Marque, type, numéro de série et échéance d’étalonnage des appareils de mesure : non renseignés dans l’application, à indiquer par l’inspecteur.')]};
 const mesurages=(n,C)=>{const b=[];
  b.push(T('h3','Points contrôlés'),tab(['Point de contrôle','Référence','Valeur relevée','Seuil','Résultat','Réserve'],n.sections.flatMap(s=>[[{sect:s.nom}],...s.lignes.flatMap(l=>[[l.libelle,l.reference,l.mesures[0]?.valeur??'',l.mesures[0]?.seuil??'',l.resultat,l.reserves.map(e=>`n° ${e}`).join(', ')],...l.mesures.slice(1).map(m=>[[m.libelle,m.repere].filter(Boolean).join(', '),'',m.valeur,m.seuil,'',''])])]),{cols:{1:{cellWidth:33},2:{cellWidth:24},3:{cellWidth:25},4:{cellWidth:23},5:{cellWidth:16}},sections:6}));
  if(n.foudre?.suspendus.length)b.push(T('h3','Avis suspendus'),tab(C.n9,n.foudre.suspendus,{cols:{0:{cellWidth:16},2:{cellWidth:62}}}));
@@ -66,7 +70,7 @@ const ert=(n,C)=>{const ma=n.plus.modele.ma,perio=n.plus.modele.perio,B=[];
  const ch=(t,b)=>{B.push(T('h1',t),...b)};
  ch('I. Renseignements généraux de l’établissement',[T('h2','1. Renseignements généraux concernant la vérification'),tab(['Information','Valeur'],identite(n),{cols:{0:{cellWidth:60,fontStyle:'bold'}}}),T('h2','2. Renseignements complémentaires relatifs à la vérification'),...documents(n),...limites(n),...normes(n),...(perio?[T('h3','Changements importants depuis la précédente vérification'),T('p',`Contexte et modifications signalés : ${n.contextes.join(', ')||NR}.`)]:[]),...(ma?(()=>{const X=trouve(n,/^Cadre réglementaire marocain/);return X?[T('h3',X.titre),tab(X.tete,X.corps)]:[]})():[])]);
  ch('II. Liste récapitulative des observations',observations(n,true));
- ch('III. Caractéristiques principales des installations',[T('h2','1. Structure de l’établissement'),...(()=>{const P=trouve(n,/^Profil de l/);return P?[T('h3',P.titre),tab(P.tete,P.corps)]:[T('p','Nombre de bâtiments et affectation : non renseignés dans l’application.')]})(),T('h2','2. Structure des installations'),...installation(n,C),T('h2','3. Installations électriques de sécurité'),...securite(n),T('h2','4. Classement des locaux à risques'),...classement(n)]);
+ ch('III. Caractéristiques principales des installations',[T('h2','1. Structure de l’établissement'),...(()=>{const P=trouve(n,/^Profil de l/);return[...(P?[T('h3',P.titre),tab(P.tete,P.corps)]:[]),...(etab(n,'batiments').length?[tab(TE.batiments,etab(n,'batiments'))]:[T('p','Nombre de bâtiments et affectation : non renseignés dans l’application.')])]})(),T('h2','2. Structure des installations'),...installation(n,C),T('h2','3. Installations électriques de sécurité'),...securite(n),T('h2','4. Classement des locaux à risques'),...classement(n)]);
  if(ma)ch('IV. Examen des textes et des normes marocaines',[T('p','Chaque texte examiné doit recevoir un résultat : conforme, sans objet ou non conforme. Les textes ci-dessous viennent des normes sélectionnées pour la mission ; le résultat n’est jamais présumé.'),tab(['Texte','Objet','Résultat'],n.normes.length?n.normes.map(e=>[e.reference,e.titre,NR]):[['Aucun texte sélectionné','','']])]);
  ch(`${ma?'V':'IV'}. Mesurages, essais et résultats`,[T('h2','1. Méthodologie des mesurages et critères d’appréciation des résultats'),...methode(n),T('h2','2. Liste des appareils de mesures et d’essais utilisés'),...instruments(n,C),T('h2','3. Résultats'),...mesurages(n,C)]);
  if(n.foudre)ch(`${ma?'VI':'V'}. Protection contre la foudre`,foudreVolet(n,C));
