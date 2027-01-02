@@ -7,6 +7,8 @@ on:
 jobs:
   exe:
     runs-on: windows-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,3 +26,11 @@ jobs:
           npm run dist
       - uses: actions/upload-artifact@v4
         with: { name: ArcSafe-exe, path: desktop/dist/ArcSafe.exe }
+      - name: Publier une Release avec le lien de téléchargement direct
+        if: github.event_name == 'workflow_dispatch' || github.ref_name == 'claude/inspiring-cray-uw2hnz'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="exe-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" desktop/dist/ArcSafe.exe --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "ArcSafe pour Windows ($TAG)" --notes "Application Windows portable (.exe), construite à partir du dépôt. Non signée : Windows peut afficher un avertissement SmartScreen (Informations complémentaires, puis Exécuter quand même). Les études et les photos restent sur l'appareil."
