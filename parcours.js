@@ -273,5 +273,8 @@ const rapport=m=>{const cadre=[],suivi=[],annexes=[],P=m.profil||{},o=m.origine,
  if(o)suivi.push({titre:'Réserves du rapport '+o.numero,tete:['N°','Criticité','Réserve','Avis','Observation'],corps:o.reserves.map(r=>[r.numero,r.criticite,[r.lieu,r.constat].filter(Boolean).join('. '),r.statut||'Non examinée',r.observation||'-'])});
  const S=C().reserves(m).filter(e=>['responsable','echeance','etat','preuve','leveeLe'].some(k=>e.suivi?.[k]));
  if(S.length)suivi.push({titre:'Suivi des réserves',tete:['N°','Responsable','Échéance','Avancement','Preuve'],corps:S.map(e=>[String(e.numero),e.suivi.responsable||'-',e.suivi.echeance?jour(e.suivi.echeance):'-',e.levee?'Levée'+(e.suivi.leveeLe?' le '+jour(e.suivi.leveeLe):''):e.suivi.etat||'À traiter',e.suivi.preuve||'-'])});
- return{cadre,suivi,annexes}};
+ const pl=planDe(m),dom={};for(const r of C().reserves(m)){const S=[r.point?.section,r.point?.libelle].filter(Boolean).join(' ');dom[r.numero]=/HTA|haute tension|poste de (livraison|transformation)|cellule/i.test(S)?'HT':'BT'}
+ const modele=pl?{id:/foudre/.test(pl.id)?'foudre':/court/.test(pl.id)?'court':'ert',ma:m.referentiel==='MA'&&!!pl.ma,perio:/periodique|erp/.test(pl.id)}:null;
+ const identitePlus=modele?[['Rendu compte à',m.compteRendu||'Non renseigné'],['Pièces jointes',annexes.length?annexes.map(a=>a.titre).join(' ; '):'Sans objet']]:[];
+ return{cadre,suivi,annexes,modele,domaines:dom,identitePlus}};
 return{Accueil,Retour,prepare,chargeTitres,inconnue,propre,origine,Plus,Types,Mission,Suivi,Rail,montre,manques,rapport}})();
