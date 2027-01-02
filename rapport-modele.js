@@ -35,6 +35,8 @@ const observations=(n,separe)=>{const b=[];const d=n.plus.domaines||{},R=n.reser
  for(const s of n.plus.suivi)b.push(T('h3',s.titre),tab(s.tete,s.corps));
  return b};
 const installation=(n,C)=>{const b=[],I=n.installation;
+ // Fiche source BT : un tableau clé/valeur par source
+ etab(n,'sources').forEach((src,k)=>{b.push(T('h3','Source BT '+(k+1)+' : '+(src[0]!==NR?src[0]:'sans nom')));b.push(tab([],n.plus.etabTetes.sources.map((l,i)=>[l,src[i]]),{cols:{0:{cellWidth:70,fontStyle:'bold'}}}))});
  if(!I){b.push(T('p','Description technique non renseignée dans l’application : alimentation, régime de neutre, protection générale, tableaux et départs à décrire.'));return b}
  b.push(tab([],I.generalites,{cols:{0:{cellWidth:60,fontStyle:'bold'}}}));
  if(I.transformateurs.length)b.push(T('h3','Transformateurs'),tab(C.r9,I.transformateurs,{cols:{0:{cellWidth:18}}}));
