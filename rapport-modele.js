@@ -92,7 +92,31 @@ const court=(n,C)=>{const B=[],ch=(t,b)=>{B.push(T('h1',t),...b)};
  ch('5. Description',[...documents(n),...installation(n,C),...classement(n)]);
  ch('6. Mesures et essais',[...methode(n),...instruments(n,C),...mesurages(n,C)]);
  return B};
-const PLANS={ert,foudre,court};
+// Rapport de vérification en exploitation d'un ERP (risque d'incendie) : structure du modèle fourni, textes reformulés.
+// Référentiel français : il n'est pas présenté comme une exigence marocaine.
+const DOCS_ERP=['Notice de sécurité','Plans et renseignements de détail sur les installations techniques','Prescriptions du permis de construire ou de l’autorisation de travaux','Historique des principales modifications','Prescriptions notifiées après les visites de la commission de sécurité','Documents d’entretien et de maintenance','Rapports de vérification après travaux','Rapports de vérification en exploitation précédents'];
+const OBJETS_ERP=['Existence des moyens nécessaires à l’entretien et à la maintenance','Entretien et maintenance des installations','Fonctionnement des installations de sécurité (y compris les relevés d’essais de l’exploitant)','Adéquation de l’installation avec les conditions d’exploitation','État apparent des installations extérieures de protection contre la foudre'];
+const erp=(n,C)=>{const B=[],ch=(t,b)=>{B.push(T('h1',t),...b)};
+ ch('Objet et limites de la vérification',[
+  T('p','Cette vérification en exploitation informe l’exploitant sur l’état des installations électriques au regard du seul risque d’incendie et de panique. Elle ne remplace pas les vérifications prévues par d’autres textes : protection des travailleurs contre le risque électrique, machines, appareils de levage, détection et extinction d’incendie, désenfumage, alarmes, paratonnerres et parafoudres, installations soumises à d’autres réglementations.'),
+  T('h3','Ce qui est vérifié'),T('ul',['l’existence des moyens d’entretien et de maintenance des installations','l’état d’entretien et de maintenance des installations et des appareils d’éclairage','l’existence des relevés d’essais de l’exploitant pour l’éclairage normal et de sécurité','le bon état apparent de la protection contre la foudre, s’il y en a une']),
+  T('h3','Ce qui est exclu'),T('ul',['la conformité des installations neuves ou modifiées, traitée par la vérification après travaux','les observations de conception déjà signalées par un rapport antérieur : elles relèvent d’une levée de réserves par l’exploitant ou d’une demande de la commission de sécurité','les matériels d’utilisation autres que l’éclairage','les matériels présentés ou démontrés en vue de la vente']),
+  T('p','Pour un établissement recevant du public, la vérification est limitée aux locaux accessibles au public et aux locaux non accessibles pour lesquels le règlement de sécurité impose des dispositions particulières. Selon les contraintes d’exploitation, elle peut se limiter à l’état apparent.'),
+  T('h3','Entretien et maintenance'),T('p','Les propriétaires et exploitants organisent l’entretien des installations et corrigent sans attendre la prochaine vérification les défauts qui apparaissent entre deux contrôles.'),
+  T('h3','Interventions d’entreprises extérieures'),T('p','Toute intervention de maintenance, de réglage ou de nettoyage sur ou près des installations électriques exige des dispositions de sécurité définies avec les entreprises concernées, surtout près de pièces nues sous tension.'),
+  T('note','Structure reprise du modèle de rapport ERP fourni, textes reformulés. Référentiel français : il ne s’applique pas tel quel au Maroc.')]);
+ ch('I. Renseignements généraux de l’établissement',[T('h2','1. Renseignements principaux'),tab(['Information','Valeur'],[...identite(n),['Classement de l’établissement (type, catégorie)',NR],['Périodicité de la vérification',NR]],{cols:{0:{cellWidth:60,fontStyle:'bold'}}}),
+  T('h2','2. Renseignements complémentaires relatifs à la vérification'),
+  T('h3','Objectif de la vérification'),T('ul',['s’assurer de l’existence des moyens d’entretien et de maintenance','s’assurer de l’état d’entretien des installations','s’assurer du bon fonctionnement des installations de sécurité','s’assurer de l’adéquation des installations avec les conditions d’exploitation']),
+  T('h3','Références réglementaires'),T('p','Code de la construction et de l’habitation, règlement de sécurité contre l’incendie dans les ERP : dispositions électriques et d’éclairage. Les dispositions non électriques sont exclues.'),
+  ...normes(n),
+  T('h3','Documents nécessaires à la vérification'),tab(['Document','Statut'],DOCS_ERP.map(d=>[d,NR])),...documents(n),
+  T('h3','Portée de la vérification'),T('p','Précisez dans les limites d’intervention ce qui n’a pas été vérifié et pourquoi.'),...limites(n)]);
+ B.push(T('h2','3. Description sommaire de l’établissement et des installations vérifiées'),...(()=>{const P=trouve(n,/^Profil de l/);return[...(P?[T('h3',P.titre),tab(P.tete,P.corps)]:[]),...(etab(n,'batiments').length?[tab(TE.batiments,etab(n,'batiments'))]:[T('p','Bâtiments et locaux vérifiés : non renseignés dans l’application.')])]})(),T('h3','Structure des installations électriques'),...installation(n,C),T('h3','Éclairage de sécurité'),...securite(n),T('h3','Classement des locaux'),...classement(n),
+  T('h2','4. Modifications ou extensions portées à notre connaissance'),T('p',`Contexte et modifications signalés : ${n.contextes.join(', ')||NR}.`));
+ ch('II. Résultats des vérifications',[T('h2','1. Avis du vérificateur'),T('p','Chaque objet reçoit un avis : satisfaisant, non satisfaisant ou non vérifié. Aucun avis n’est présumé : tant qu’il n’est pas saisi, il reste « Non renseigné ».'),tab(['Objet de la vérification','Avis','Observation'],OBJETS_ERP.map(o=>[o,NR,'']),{cols:{1:{cellWidth:28}}}),T('h2','2. Liste récapitulative des observations'),...observations(n,false)]);
+ return B};
+const PLANS={ert,erp,foudre,court};
 const blocs=(n,C)=>{n.__vus=new Set();const id=n.plus.modele.id,P=PLANS[id]||ert,B=P(n,C);
  // Aucun tableau déjà préparé par l'application ne doit disparaître : ceux que le plan n'a pas placés vont dans le chapitre « cadre »
  const reste=n.plus.cadre.filter(c=>!n.__vus.has(c)&&!/^Plan du rapport/.test(c.titre));
