@@ -39,7 +39,7 @@ const installation=(n,C)=>{const b=[],I=n.installation;
  b.push(tab([],I.generalites,{cols:{0:{cellWidth:60,fontStyle:'bold'}}}));
  if(I.transformateurs.length)b.push(T('h3','Transformateurs'),tab(C.r9,I.transformateurs,{cols:{0:{cellWidth:18}}}));
  for(const t of I.tableaux){b.push(T('h3',t.nom));if(t.details)b.push(T('note',t.details));
-  b.push(t.departs.length?tab(C.i9,t.departs.map(d=>[...d.cellules,[d.adequation||'Non évalué',d.precision].filter(Boolean).join('\n')]),{cols:{1:{cellWidth:32},2:{cellWidth:15},3:{cellWidth:18},4:{cellWidth:19},5:{cellWidth:44}}}):T('p','Aucun départ décrit'))}
+  b.push(t.departs.length?tab(C.i9,t.departs.map(d=>[...d.cellules,[d.adequation||'Non évalué',d.precision].filter(Boolean).join('\n')]),{cols:{1:{cellWidth:28},2:{cellWidth:13},3:{cellWidth:16},4:{cellWidth:17},5:{cellWidth:15},6:{cellWidth:14}}}):T('p','Aucun départ décrit'))}
  if(I.tableaux.length)b.push(T('note','Adéquation : règle simplifiée, calibre de la protection comparé à la section pour un câble en cuivre isolé au PVC. Elle ne remplace pas la note de calcul : le mode de pose, l’isolant, l’aluminium, le groupement, la température, les conducteurs en parallèle et l’usage de fusibles modifient le résultat.'));
  return b};
 const securite=n=>{const I=n.installation,b=[],E=etab(n,'secu');
