@@ -106,6 +106,21 @@ const Rail=()=>{const[,F]=R().useState(0);R().useEffect(()=>{const f=()=>F(x=>x+
 const ETAPES=[{nom:'Mission',ecrans:[{e:0,t:'Mission'}]},{nom:'Site',ecrans:[{e:2,t:'Activité'},{e:2,t:'Risques'},{e:2,t:'Installation'}]},{nom:'Documents',ecrans:[{e:1,t:'Référentiel'},{e:1,t:'Reçus et CPS'},{e:1,t:'Textes'}]},{nom:'Contrôles',ecrans:[{e:3,t:'Points'},{e:4,t:'Réserves'}]},{nom:'Conclusion',ecrans:[{e:5,t:'Avis'},{e:5,t:'Texte'},{e:5,t:'Signature'}]}];
 const SUITE=ETAPES.flatMap((x,i)=>x.ecrans.map((y,j)=>({...y,etape:i,nom:x.nom,x:x.ecrans.filter((z,k)=>k<j&&z.e===y.e).length})));
 // Bouton « Retour » : l'application installée n'a pas de bouton du navigateur
+/* ---------- Méthode et références d'une prestation (données : data/procedures/methodologie-exploitation.json) ---------- */
+const METH_U=D+'methodologie-exploitation.json';let methL=null;
+const entreesMeth=(L,code)=>(L||[]).filter(e=>e.code===code||(e.code==='M.EL_IN00'&&/^EL_IN00[1-5]$/.test(code)));
+const refTexte=r=>`${r.fichier}, § ${r.section}, p. ${r.page}`;
+const Methode=({m})=>{const[L,refais]=lis([METH_U]);if(!/^EL_/.test(m.prestation))return null;const E=Array.isArray(L)?entreesMeth(L[0],m.prestation):[],nb=E.reduce((a,e)=>a+e.rubriques.length,0);
+ return h(Plus,{key:'me',titre:'Méthode et références de cette prestation',n:Array.isArray(L)?s(nb,'rubrique'):null},
+  !Array.isArray(L)?h(Attente,{key:'a',L,refais,quoi:'Les références de méthode'}):!E.length?h('p',{key:'v'},'Aucune méthode enregistrée pour ce code.'):
+  [h('p',{key:'s',className:'avis'},'Brouillon : résumé de documents fournis, non vérifié auprès de la norme ou de la réglementation. Les points marqués « À confirmer » manquent dans ces documents.'),
+   ...E.map(e=>h('section',{key:e.id,className:'meth'},h('h3',{key:'t'},e.title),h('p',{key:'f',className:'refs'},'Documents d’origine : ',e.fichiers.join(' ; ')),
+    ...e.rubriques.map(x=>h('article',{key:x.id,className:'meth-r'},h('h4',{key:'h'},x.theme),h('p',{key:'p'},x.texte),
+     x.seuils?h('ul',{key:'u',className:'puces-l'},x.seuils.map((v,i)=>h('li',{key:i},`${v.grandeur} : ${v.valeur}${v.unite?' '+v.unite:''} (${v.contexte})`))):null,
+     h('p',{key:'r',className:'refs'},'Réf. : ',x.refs.map(refTexte).join(' ; ')),
+     x.a_confirmer?h('p',{key:'c',className:'a-confirmer'},h('span',{key:'t',className:'tag'},'À confirmer'),' '+x.a_confirmer):null))))])};
+/* Références de méthode regroupées par document, pour le rapport */
+const refsRapport=m=>{const E=entreesMeth(methL,m.prestation),g=new Map();for(const e of E)for(const x of e.rubriques)for(const r of x.refs){const o=g.get(r.fichier)||{sec:new Set,conf:0};o.sec.add(`§ ${r.section} (p. ${r.page})`);g.set(r.fichier,o)}for(const e of E)for(const x of e.rubriques)if(x.a_confirmer)for(const r of x.refs)g.get(r.fichier).conf++;return[...g].map(([f,o])=>[f,[...o.sec].join(' ; '),o.conf?s(o.conf,'point')+' à confirmer':'-'])};
 const PARENTS={'nouvelle-mission':'Accueil',reserves:'Accueil',historique:'Accueil'};
 const Retour=({route})=>PARENTS[route]?h('a',{className:'retour hors-impression',href:'#tableau-de-bord'},'‹ Retour : '+PARENTS[route]):null;
 const Mission=p=>{const{m,etape,ecran,aller,bilan,reserves,Conclusion,modifier,set}=p,i=Math.max(0,SUITE.findIndex(y=>y.e===etape&&y.x===ecran)),ici=SUITE[i],E=ETAPES[ici.etape],va=y=>aller(y.e,y.x),nr=reserves.filter(r=>!r.levee).length+origine(m).ouvertes.length,L=aFaire(m,bilan),suite=L[0];
@@ -125,7 +140,8 @@ const EcranMission=({m,modifier,set,type,connus})=>{const u=U(),[o,O]=R().useSta
   h(Panneau,{key:'i',titre:'Qui, où, quand'},h('div',{className:'grille'},x('client','Client',{suggestions:connus('client')}),x('site','Site',{suggestions:connus('site')}),x('date','Date d’intervention',{type:'date'}),x('intervenant','Intervenant',{suggestions:connus('intervenant')}))),
   h(Plus,{key:'p',titre:'Plus de détails',ouvert:m.accompagnement?true:undefined,n:[m.organisme,m.accompagnement,m.accompagnant].filter(Boolean).length},h('div',{className:'grille'},x('numero','N° de mission'),x('organisme','Organisme',{suggestions:connus('organisme')}),h(u.Choix,{key:'ac',libelle:'Accompagnement',valeur:m.accompagnement,vide:'Choisir',options:C().accompagnements,surChangement:v=>set({accompagnement:v})}),presente(m)?x('accompagnant','Nom de la personne présente',{aide:'Nom et fonction de la personne qui a accompagné la visite.'}):null)),
   h(Plus,{key:'c',titre:'Contexte, limites et suites à proposer',n:s(m.contextes.length+m.limites.length+m.complementaires.length,'choix').replace('choixs','choix')},h('div',{className:'pan-c'},h(u.Puces,{key:'c',titre:'Contexte et état de l’installation',options:C().contextes,valeurs:m.contextes,surBascule:bascule('contextes')}),h('p',{key:'ex',className:'text-sm'},'Certains états s’excluent (hors tension et sous tension ; neuf et exploitation normale, extension ou réhabilitation) : en choisir un décoche l’autre.'),
-   ...[['limites','Limites de la prestation'],['complementaires','Prestations complémentaires proposées']].map(([k,t])=>h('fieldset',{key:k},h('legend',{key:'l',className:'mb-1 font-semibold'},t),type[k].map(v=>h(u.Case,{key:v,coche:m[k].includes(v),surChangement:()=>bascule(k)(v)},v))))))]};
+   ...[['limites','Limites de la prestation'],['complementaires','Prestations complémentaires proposées']].map(([k,t])=>h('fieldset',{key:k},h('legend',{key:'l',className:'mb-1 font-semibold'},t),type[k].map(v=>h(u.Case,{key:v,coche:m[k].includes(v),surChangement:()=>bascule(k)(v)},v)))))),
+  h(Methode,{key:'me',m})]};
 
 /* ---------- 2. Site ---------- */
 const AUTRE='Autre (à préciser)';
@@ -229,12 +245,13 @@ const manques=m=>{const L=[],aj=(etape,ecran,texte)=>L.push({etape,ecran,texte})
  const p=C().reserves(m).filter(e=>e.levee&&!e.suivi?.preuve?.trim()).length;if(p)aj(4,0,`${s(p,'réserve')} levée${p>1?'s':''} sans preuve`);return L};
 
 /* ---------- Tableaux ajoutés au rapport ---------- */
-let titres=new Map();const chargeTitres=()=>DONNEES.lire(D+'documents-mission.json').then(L=>{titres=new Map(L.map(d=>[d.cle,d.title]))}).catch(x=>console.warn(x));
+let titres=new Map();const chargeTitres=()=>Promise.all([DONNEES.lire(D+'documents-mission.json').then(L=>{titres=new Map(L.map(d=>[d.cle,d.title]))}),DONNEES.lire(METH_U).then(L=>{methL=L})]).catch(x=>console.warn(x));
 const rapport=m=>{const cadre=[],suivi=[],annexes=[],P=m.profil||{},o=m.origine,X=Object.entries(m.documents||{}),lettres=new Map(X.filter(([,v])=>Array.isArray(v.pieces)&&v.pieces.length).map(([k],i)=>[k,String.fromCharCode(65+i)])),lignes=PROFIL.filter(([k])=>P[k]).map(([k,l,,ty])=>[l,ty==='date'?jour(P[k]):P[k]]);
  if(lignes.length)cadre.push({titre:'Profil de l’établissement',tete:['Information','Valeur déclarée'],corps:lignes});
  if(X.length)cadre.push({titre:'Documents examinés',tete:['Document','Statut','Référence et remarque'],corps:X.map(([k,v])=>[titres.get(k)||k,v.statut,[v.reference,v.date&&jour(v.date),v.note,lettres.has(k)&&'Annexe '+lettres.get(k)].filter(Boolean).join(', ')||'-'])});
  for(const[k,v]of X){const P=Array.isArray(v.pieces)?v.pieces:[];if(P.length)annexes.push({cle:k,titre:`Annexe ${lettres.get(k)}, ${titres.get(k)||k}${v.reference?' ('+v.reference+')':''}`,images:P.filter(p=>p.type==='image'),fichiers:P.filter(p=>p.type==='pdf').map(p=>`${p.nom} (${taille(p.taille)})`)})}
  let nl=lettres.size;for(const[k,nom]of[['certifs','Certificats du matériel ATEX'],['certifsBt','Certificats des appareils BT']])if(m[k]?.pieces?.length){const P=m[k].pieces,L=String.fromCharCode(65+nl++);annexes.push({cle:k,titre:`Annexe ${L}, ${nom}`,images:P.filter(p=>p.type==='image'),fichiers:P.filter(p=>p.type==='pdf').map(p=>`${p.nom} (${taille(p.taille)})`)});cadre.push({titre:nom,tete:['Pièces','Annexe'],corps:[[s(P.length,'pièce'),'Annexe '+L]]})}
+ {const R=refsRapport(m);if(R.length)cadre.push({titre:'Méthode et références de la prestation',tete:['Document d’origine','Rubriques citées','À confirmer'],corps:R})}
  if(m.cps)cadre.push({titre:'Exigences du CPS',tete:['Article','Exigence','Avis','Constat'],corps:m.cps.map(x=>[x.article||'À préciser',x.exigence||'À préciser',x.avis||'À vérifier',x.constat||'-'])});
  if(m.textes)cadre.push({titre:'Textes complémentaires',tete:['Texte','Objet et exigence retenue','Vérification'],corps:m.textes.map(x=>[[x.nature,x.reference||'référence à compléter',x.date&&'du '+jour(x.date)].filter(Boolean).join(', '),[x.objet,x.exigence].filter(Boolean).join('. ')||'-',verifie(x)?`Vérifié le ${jour(x.verifieLe)}, source : ${x.source}`:'À vérifier à la source'])});
  if(o)suivi.push({titre:'Réserves du rapport '+o.numero,tete:['N°','Criticité','Réserve','Avis','Observation'],corps:o.reserves.map(r=>[r.numero,r.criticite,[r.lieu,r.constat].filter(Boolean).join('. '),r.statut||'Non examinée',r.observation||'-'])});
