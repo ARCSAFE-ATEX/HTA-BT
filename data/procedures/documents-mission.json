@@ -15,7 +15,8 @@
    "cle": "cps",
    "categorie": "Contrat",
    "pour": [],
-   "essentiel": true
+   "essentiel": true,
+   "verificateur": true
   },
   {
    "id": "document-commande-v1",
@@ -49,7 +50,8 @@
    "cle": "schemas",
    "categorie": "Technique",
    "pour": [],
-   "essentiel": true
+   "essentiel": true,
+   "verificateur": true
   },
   {
    "id": "document-plans-v1",
@@ -83,7 +85,8 @@
    "cle": "notes",
    "categorie": "Technique",
    "pour": [],
-   "essentiel": false
+   "essentiel": false,
+   "verificateur": true
   },
   {
    "id": "document-fiches-v1",
@@ -172,7 +175,8 @@
    "cle": "precedent",
    "categorie": "Exploitation",
    "pour": [],
-   "essentiel": true
+   "essentiel": true,
+   "verificateur": true
   },
   {
    "id": "document-registre-v1",
@@ -392,6 +396,175 @@
    "categorie": "Foudre",
    "pour": [],
    "essentiel": false
+  },
+  {
+   "id": "document-plan-locaux-v1",
+   "domain": "mission",
+   "title": "Plan des locaux avec locaux à risques (incendie, explosion, zones)",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "plan-locaux",
+   "categorie": "Technique",
+   "pour": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
+  },
+  {
+   "id": "document-plan-masse-v1",
+   "domain": "mission",
+   "title": "Plan de masse à l’échelle avec prises de terre et canalisations enterrées",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "plan-masse",
+   "categorie": "Technique",
+   "pour": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
+  },
+  {
+   "id": "document-carnets-cables-v1",
+   "domain": "mission",
+   "title": "Carnets de câbles",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "carnets-cables",
+   "categorie": "Technique",
+   "pour": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
+  },
+  {
+   "id": "document-rapport-initial-v1",
+   "domain": "mission",
+   "title": "Rapport de vérification initiale et rapports périodiques postérieurs",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "rapport-initial",
+   "categorie": "Exploitation",
+   "pour": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
+  },
+  {
+   "id": "document-declarations-ex-v1",
+   "domain": "mission",
+   "title": "Déclarations de conformité et notices des matériels en zone explosive (le cas échéant)",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "declarations-ex",
+   "categorie": "ATEX",
+   "pour": [
+    "atex",
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
+  },
+  {
+   "id": "document-effectif-locaux-v1",
+   "domain": "mission",
+   "title": "Effectif maximal des locaux (pour l’éclairage de sécurité)",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "effectif-locaux",
+   "categorie": "Sécurité",
+   "pour": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
+  },
+  {
+   "id": "document-attestation-raccordement-v1",
+   "domain": "mission",
+   "title": "Attestations de conformité établies avant le raccordement au réseau public",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Document à fournir au vérificateur au début de la mission.",
+   "source_notes": "Liste du dossier technique à fournir au vérificateur, tirée de la fiche EL_IN001_FR_VÉRIFICATION_PÉRIODIQUE_INST_ELECTRIQUES, § 5.1, p. 1 (texte transmis par l'utilisateur), reformulée. Brouillon, non vérifié.",
+   "cle": "attestation-raccordement",
+   "categorie": "Technique",
+   "pour": [
+    "EL_IN001",
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005"
+   ],
+   "essentiel": false,
+   "verificateur": true
   }
  ]
 }
