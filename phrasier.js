@@ -3,16 +3,16 @@
 // Aucune image n'est analysée : les suggestions viennent du texte, de la mesure, du point de contrôle et de ce que l'inspecteur dit voir sur la photo.
 window.PHRASIER=(()=>{
 const C=()=>window.CONTROLE,E=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
-const CATS=['HTA','BT','Terre','ATEX','Foudre','Dossier','Protections','Prevention','Specifiques'],CHAMPS=['code','category','criticality','wording','action'],LISTES=['refs_to_check','keywords','points','measures'];
+const CATS=['HTA','BT','Terre','ATEX','Foudre','Dossier','Protections','Prevention','Specifiques','RefFrBt','RefFrHta'],CHAMPS=['code','category','criticality','wording','action'],LISTES=['refs_to_check','keywords','points','measures'];
 // Groupes du phrasier : par famille de textes (BT, HTA, ATEX, foudre…), déduite des références de la formulation
 const GROUPES=[['BT','Installations BT','NF C 15-100, IEC 60364'],['HTA','Installations HTA','NF C 13-100, NF C 13-200, IEC 61936-1'],['ATEX','Atmosphères explosives','IEC 60079'],['Foudre','Protection contre la foudre','IEC 62305'],['Securite','Sécurité électrique et prévention','EN 50110-1'],['Dossier','Dossier et documents',''],['Autres','Autres constats','']];
-const groupeDe=e=>{const R=e.refs_to_check;if(R.some(x=>x.startsWith('61936')))return'HTA';if(e.category==='HTA')return'HTA';if(R.some(x=>x.startsWith('60079'))||e.category==='ATEX')return'ATEX';if(R.some(x=>/^(62305|61643|nfc17102|62561)/.test(x))||e.category==='Foudre')return'Foudre';if(R.some(x=>x.startsWith('60364'))||['BT','Terre','Protections'].includes(e.category))return'BT';if(e.category==='Dossier')return'Dossier';if(R.some(x=>/^(50110|1999-92)/.test(x))||e.category==='Prevention')return'Securite';return'Autres'};
+const groupeDe=e=>{const R=e.refs_to_check;if(e.category==='RefFrHta')return'HTA';if(e.category==='RefFrBt')return'BT';if(R.some(x=>x.startsWith('61936')))return'HTA';if(e.category==='HTA')return'HTA';if(R.some(x=>x.startsWith('60079'))||e.category==='ATEX')return'ATEX';if(R.some(x=>/^(62305|61643|nfc17102|62561)/.test(x))||e.category==='Foudre')return'Foudre';if(R.some(x=>x.startsWith('60364'))||['BT','Terre','Protections'].includes(e.category))return'BT';if(e.category==='Dossier')return'Dossier';if(R.some(x=>/^(50110|1999-92)/.test(x))||e.category==='Prevention')return'Securite';return'Autres'};
 const LOCAUX='data/procedures/phrasier-locaux.json';
 const texteDe=e=>CLASSEMENT.net([e.code,e.title,e.wording,e.action,...e.keywords].join(' '));
 const chemin=c=>'data/procedures/phrasier-'+c.toLowerCase()+'.json';
 const charge=async cats=>{const L=(await Promise.all(cats.map(c=>DONNEES.lire(chemin(c))))).flat();if(L.some(e=>CHAMPS.some(k=>typeof e[k]!=='string')||LISTES.some(k=>!Array.isArray(e[k]))||!C().criticites.includes(e.criticality)))throw Error('formulation incomplète');return L};
 // Catégories utiles à un point, ou à tous les points d'une mission
-const catsDe=ids=>{const at=ids.some(i=>i.startsWith('ATEX')),fo=ids.some(i=>i.startsWith('FO001')),el=ids.some(i=>!/^(ATEX|FO001)/.test(i));return[...(el?['HTA','BT','Protections','Specifiques']:[]),'Dossier','Prevention',...(el||fo||at?['Terre']:[]),...(at?['ATEX']:[]),...(fo?['Foudre']:[])]};
+const catsDe=ids=>{const at=ids.some(i=>i.startsWith('ATEX')),fo=ids.some(i=>i.startsWith('FO001')),el=ids.some(i=>!/^(ATEX|FO001)/.test(i));return[...(el?['HTA','BT','Protections','Specifiques','RefFrBt','RefFrHta']:[]),'Dossier','Prevention',...(el||fo||at?['Terre']:[]),...(at?['ATEX']:[]),...(fo?['Foudre']:[])]};
 // ctx : {texte, vus:[ce que montre la photo], point:identifiant, type:mesure, etat, valeur, seuil}
 const proposer=(ctx,L,max=3)=>{const K=CLASSEMENT,t=K.net(ctx.texte),R=K.racines(ctx.texte);
  return L.map(e=>{let s=0;const mes=ctx.type&&e.measures.includes(ctx.type);
