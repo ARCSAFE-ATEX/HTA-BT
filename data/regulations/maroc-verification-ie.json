@@ -1,0 +1,501 @@
+{
+ "entries": [
+  {
+   "id": "decret-2-22-630-2022-11-17-v1",
+   "domain": "regulation",
+   "title": "Décret n° 2.22.630 fixant les conditions d'utilisation d'appareils ou de machines susceptibles de porter atteinte à la santé des salariés ou de compromettre leur sécurité",
+   "issuing_body": null,
+   "reference_code": "Décret n° 2.22.630",
+   "edition_or_year": "2022",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Texte cadre cité par les arrêtés conjoints sur la vérification des installations électriques et la désignation des organismes.",
+   "source_notes": "Titre et articles relevés dans les visas des arrêtés 2537.23 et 2538.23 (version française fournie). Le PDF du décret reçu est la version arabe du Bulletin officiel n° 7157 : son texte n'a pas été lu article par article. Date de publication et d'effet non lues.",
+   "code": "Décret n° 2.22.630",
+   "fichiers": [
+    "Décret_n_2.22.630_appareils_machines_publié_BO_7157_Ar.pdf"
+   ],
+   "rubriques": [
+    {
+     "id": "D2-01",
+     "theme": "Articles cités par l'arrêté de vérification",
+     "texte": "Articles 137 et 138 (vérification initiale, périodicité, organisme désigné), 139 (base de l'arrêté de vérification), 140 (vérification demandée par l'agent de l'inspection du travail), 142 point 3 (registre à viser), 58 (installations temporaires), 65 et 66 (TBTS et TBTP).",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Visas, art. 2, 3, 6 et annexes",
+       "page": "1-3,13-22"
+      }
+     ],
+     "a_confirmer": "Contenu des articles à lire dans le décret lui-même."
+    },
+    {
+     "id": "D2-02",
+     "theme": "Articles cités par l'arrêté de désignation",
+     "texte": "Articles 46, 47, 50 et 138 : comité chargé de donner un avis sur la désignation des organismes de contrôle.",
+     "refs": [
+      {
+       "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+       "section": "Visas et art. 1",
+       "page": 1
+      }
+     ],
+     "a_confirmer": "Contenu des articles à lire dans le décret lui-même."
+    }
+   ]
+  },
+  {
+   "id": "arrete-conjoint-2538-23-2023-10-11-v1",
+   "domain": "regulation",
+   "title": "Arrêté conjoint n° 2538.23 fixant les modalités et les conditions de vérification des installations électriques, sa périodicité, son objet et le contenu des rapports",
+   "issuing_body": "Ministre de l'Insertion économique, de la Petite Entreprise, de l'Emploi et des Compétences, et Ministre de la Transition énergétique et du Développement durable (intitulé du ministre : « Insertion » en tête du texte, « Inclusion » à la signature)",
+   "reference_code": "Arrêté conjoint n° 2538.23 du 25 Rabii I 1445 (11 octobre 2023)",
+   "edition_or_year": "2023",
+   "effective_date": null,
+   "supersedes": [
+    "arrete-conjoint-n-2538-23-du-11-10-2023-edition-tbc"
+   ],
+   "status": "draft",
+   "scope": "Modalités, objet, périodicité et contenu des rapports de la vérification des installations électriques des établissements (Maroc).",
+   "source_notes": "Version française fournie (PDF, deux copies identiques, date de signature laissée en blanc) ; version arabe du BO n° 7248 fournie à part. Publié au Bulletin officiel n° 7248 (en-tête de page lu sur le PDF arabe : 2 joumada I 1445, 16 novembre 2023, à confirmer). Date d'effet non lue. Le texte français est une traduction non officielle : à confirmer sur le texte arabe.",
+   "code": "Arrêté conjoint n° 2538.23 du 25 Rabii I 1445 (11 octobre 2023)",
+   "fichiers": [
+    "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+    "Conditions_de_vérification_des_intallations_électriques.pdf"
+   ],
+   "rubriques": [
+    {
+     "id": "A38-01",
+     "theme": "Objet et base légale",
+     "texte": "Pris en application de l'article 139 du décret 2.22.630 : modalités, objet et périodicité des vérifications et contenu des rapports.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 1",
+       "page": 1
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-02",
+     "theme": "Vérification initiale : quand",
+     "texte": "À la mise en service des installations de l'établissement, et lors d'une modification de structure : changement du schéma des liaisons à la terre, de la puissance de court-circuit de la source, modification ou ajout de circuits de distribution, remplacement, reconstruction ou réaménagement d'une partie d'installation.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 2",
+       "page": "1-2"
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-03",
+     "theme": "Délais de la vérification initiale et du rapport",
+     "texte": "Le rapport daté et signé est remis à l'employeur dans un délai maximal de cinq semaines après la fin de la vérification. Une installation jamais vérifiée doit l'être dans un délai maximal d'un an après la publication de l'arrêté.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 2",
+       "page": 2
+      }
+     ],
+     "seuils": [
+      {
+       "grandeur": "Délai de remise du rapport",
+       "valeur": 5,
+       "unite": "semaines",
+       "contexte": "À compter de la fin de la vérification par l'organisme",
+       "ref": {
+        "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+        "section": "Art. 2 et 3",
+        "page": "2"
+       }
+      },
+      {
+       "grandeur": "Délai pour une installation jamais vérifiée",
+       "valeur": 1,
+       "unite": "an",
+       "contexte": "Après la publication de l'arrêté",
+       "ref": {
+        "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+        "section": "Art. 2",
+        "page": 2
+       }
+      }
+     ],
+     "a_confirmer": "La date de publication est à confirmer : le délai d'un an en dépend."
+    },
+    {
+     "id": "A38-04",
+     "theme": "Périodicité",
+     "texte": "Un an, à compter de la date de la vérification initiale. Les établissements qui utilisent des matières inflammables ou explosives : vérification par un organisme désigné au moins deux fois par an.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 3",
+       "page": 2
+      }
+     ],
+     "seuils": [
+      {
+       "grandeur": "Périodicité générale",
+       "valeur": 1,
+       "unite": "an",
+       "contexte": "À compter de la vérification initiale",
+       "ref": {
+        "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+        "section": "Art. 3",
+        "page": 2
+       }
+      },
+      {
+       "grandeur": "Fréquence en présence de matières inflammables ou explosives",
+       "valeur": "≥ 2",
+       "unite": "par an",
+       "contexte": "Vérification par un organisme désigné",
+       "ref": {
+        "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+        "section": "Art. 3",
+        "page": 2
+       }
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-05",
+     "theme": "Vérification par des salariés de l'établissement",
+     "texte": "Possible pour la périodique si l'employeur s'assure que ces salariés connaissent à fond les risques électriques et les règles de sécurité, les équipements, suffisamment les textes et normes, et savent rédiger les rapports prévus.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 3",
+       "page": 2
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-06",
+     "theme": "Informations à fournir par l'employeur",
+     "texte": "L'employeur met à disposition de la personne chargée de la vérification les informations de l'annexe III (installations permanentes).",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 4 et annexe III",
+       "page": "2,20"
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-07",
+     "theme": "Installations temporaires",
+     "texte": "Stands, baraques, foires, spectacles : vérification avant mise en service. Chantiers BTP : avant mise en service, complément avant travaux dans les bâtiments, puis annuelle pour les chantiers longs. Navires et bateaux : avant mise en service et après chaque modification ; tous les deux ans, au moins 25 % des tableaux et 25 % des circuits. Chantiers forestiers et agricoles : avant mise en service.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 5 et annexe IV",
+       "page": "2,22-23"
+      }
+     ],
+     "seuils": [
+      {
+       "grandeur": "Vérification partielle, chantiers navals",
+       "valeur": "25",
+       "unite": "% des tableaux et des circuits",
+       "contexte": "Tous les 2 ans, au minimum",
+       "ref": {
+        "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+        "section": "Annexe IV 3",
+        "page": 23
+       }
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-08",
+     "theme": "Vérification demandée par l'inspection du travail",
+     "texte": "Menée selon les dispositions de l'article 2 (comme une vérification initiale).",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 6",
+       "page": 2
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-09",
+     "theme": "Accompagnement",
+     "texte": "L'employeur veille à ce que le vérificateur soit accompagné d'un salarié informé de l'emplacement et des caractéristiques des installations et des risques, chaque fois que nécessaire.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Art. 7",
+       "page": 3
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-10",
+     "theme": "Moyens de vérification",
+     "texte": "Examen des notes de calcul (existence, logiciel, hypothèses, cohérence avec le matériel), des plans et schémas, de la documentation technique ; examen sur site ; essais de fonctionnement ; mesurages. Périodique : identité des caractéristiques avec celles de la vérification initiale et conformité des parties modifiées sans modification de structure.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe I 1",
+       "page": "4-5"
+      }
+     ],
+     "a_confirmer": "Les seuils limites des mesures sont renvoyés aux normes et guides : ils ne sont pas dans l'arrêté."
+    },
+    {
+     "id": "A38-11",
+     "theme": "Continuité des mises à la terre en BT",
+     "texte": "À chaque vérification : liaisons entre chaque niveau de distribution et le suivant (sinon examen visuel des connexions), matériel fixe hors éclairage et prises, matériel amovible, toutes les prises accessibles, appareils d'éclairage fixes.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe I 2.1.1",
+       "page": 5
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-12",
+     "theme": "Mesures d'isolement en BT",
+     "texte": "À chaque vérification, sauf TBTS, TBTP et classe II : appareils portatifs et mobiles, matériels fixes ou semi-fixes à mise à la terre absente ou défectueuse, circuits dont le différentiel a été constaté défectueux.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe I 2.1.2",
+       "page": 6
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-13",
+     "theme": "Essais des différentiels",
+     "texte": "Essai de tous les dispositifs différentiels à courant résiduel à chaque vérification.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe I 2.1.3",
+       "page": 6
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-14",
+     "theme": "Équipements de travail",
+     "texte": "Adaptation au schéma de terre et au courant de court-circuit, aux influences externes, protection contre contacts directs et indirects, protection contre les surintensités de la canalisation fixe. Hors champ : surintensités des circuits internes et protection des moteurs, relevant de la conception.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe I 2.1.4",
+       "page": 6
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-15",
+     "theme": "Tableau des méthodes par point",
+     "texte": "Le tableau indique, pour chaque point (conditions générales, chocs électriques, brûlures, incendie et explosion, éclairage de sécurité), s'il se vérifie par examen de documents, examen sur site, essai ou mesurage, en initiale et en périodique, avec ses notes.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe I 3",
+       "page": "7-12"
+      }
+     ],
+     "a_confirmer": "Le tableau est fourni en image de mise en page : les croisements ligne par ligne sont à saisir et à relire dans le PDF."
+    },
+    {
+     "id": "A38-16",
+     "theme": "Rapport initial ou sur demande : contenu",
+     "texte": "Sommaire paginé ; renseignements généraux (établissement, délimitation, nature, dates et durée, date d'envoi, organisme, vérificateurs, salarié de surveillance, salarié accompagnant, personne recevant le compte rendu, existence du registre de l'article 142 visé) ; liste numérotée des non-conformités, localisées, avec préconisation, HT séparée de BT ; description des installations avec schéma unifilaire ; classification des locaux ; examen des textes et normes marocaines avec résultat (conforme, sans objet, non conforme) ; résultats des mesurages et essais.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe II 1 a à f",
+       "page": "13-17"
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-17",
+     "theme": "Mesurages et essais à indiquer",
+     "texte": "Étendue et méthode, normes d'évaluation, unités, marque et type des appareils. Valeur de chaque prise de terre, avec indication connectée ou non au réseau de protection. Continuité entre niveaux (initiale) comparée à NM 06.1.028 (D.6.2 ou D.6.3 ; tableau D.6.1 en TN ou IT sans note de calcul). Isolement des cas de l'annexe I. CPI : marque, type, seuil, isolement, report de signalisation. Différentiels : seuil et temporisation affichés. Listes d'appareils, de luminaires et de prises vérifiés.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe II 1 f",
+       "page": "16-18"
+      }
+     ],
+     "a_confirmer": "Valeurs limites non données dans l'arrêté : renvoyées à NM 06.1.028 et autres normes à vérifier auprès de l'IMANOR."
+    },
+    {
+     "id": "A38-18",
+     "theme": "Rapport périodique : contenu",
+     "texte": "Sommaire paginé ; renseignements généraux dont modifications de structure, extensions ou nouvelles affectations, date de la précédente vérification et référence du rapport initial ; non-conformités selon les mêmes règles, avec rappel de celles des vérifications précédentes et valeurs de mesure ; résultats des mesurages en non-conformité et valeurs de prises de terre (connectée ou non).",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe II 2 a à d",
+       "page": "18-19"
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-19",
+     "theme": "Traçabilité",
+     "texte": "À chaque vérification périodique, l'organisme conserve la liste des appareils d'utilisation, des circuits et des différentiels vérifiés.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe II 2 e",
+       "page": 19
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A38-20",
+     "theme": "Informations à fournir et conséquences de leur absence",
+     "texte": "Huit éléments : plan des locaux avec zones à risque, plan d'emplacement avec prises de terre et canalisations enterrées, cahier des prescriptions, schémas unifilaires, carnets de câbles, notes de calcul, rapport initial et rapports périodiques, effectif maximal des locaux. Tous pour une installation neuve ; 1, 4, 7 et 8 pour une installation jamais vérifiée. Sans l'élément 1 : classement des locaux proposé par le vérificateur et validé par l'employeur, mentionné au rapport. Sans le 4 : le vérificateur établit le schéma. Sans le 7 : vérifications périodiques faites comme des initiales. Sans le 8 : le vérificateur établit la liste des installations de sécurité, validée par l'employeur.",
+     "refs": [
+      {
+       "fichier": "Arrêté_fixant_les_conditions_de_vérification_des_IE_version_française_2.pdf",
+       "section": "Annexe III",
+       "page": "20-21"
+      }
+     ],
+     "a_confirmer": null
+    }
+   ]
+  },
+  {
+   "id": "arrete-conjoint-2537-23-2023-10-11-v1",
+   "domain": "regulation",
+   "title": "Arrêté conjoint n° 2537.23 fixant le comité chargé de donner un avis sur la désignation et le renouvellement de désignation des organismes de contrôle des installations électriques, son fonctionnement et les modalités de désignation",
+   "issuing_body": "Ministre de l'Insertion économique, de la Petite Entreprise, de l'Emploi et des Compétences, et Ministre de la Transition énergétique et du Développement durable (intitulé du ministre : « Insertion » en tête du texte, « Inclusion » à la signature)",
+   "reference_code": "Arrêté conjoint n° 2537.23 du 25 Rabii I 1445 (11 octobre 2023)",
+   "edition_or_year": "2023",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Désignation des organismes de contrôle des installations électriques : comité, dossier de demande, renouvellement, liste de matériel et de normes exigées.",
+   "source_notes": "Version française fournie (PDF, date de signature laissée en blanc) ; version arabe du BO n° 7248 fournie à part. Publié au Bulletin officiel n° 7248 (en-tête de page lu sur le PDF arabe : 2 joumada I 1445, 16 novembre 2023, à confirmer). Date d'effet non lue. Traduction non officielle : à confirmer sur le texte arabe.",
+   "code": "Arrêté conjoint n° 2537.23 du 25 Rabii I 1445 (11 octobre 2023)",
+   "fichiers": [
+    "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+    "Conditions_de_désignation_pour_le_contrôle_des_installations_électriques.pdf"
+   ],
+   "rubriques": [
+    {
+     "id": "A37-01",
+     "theme": "Comité",
+     "texte": "Président, un représentant de l'autorité chargée de la transition énergétique et un de l'ONEE ; réunion sur convocation ; décisions à la majorité des présents ; procès-verbal pour chaque réunion et visite ; secrétariat assuré par le département de la transition énergétique.",
+     "refs": [
+      {
+       "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+       "section": "Art. 2 à 4",
+       "page": "1-2"
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A37-02",
+     "theme": "Dossier de demande de désignation",
+     "texte": "Documents de l'organisme et de ses gérants ; liste des vérificateurs proposés avec CV, diplômes, preuves de compétence, contrats et déclarations CNSS, carte d'identité, certificat médical d'aptitude ; liste du matériel avec factures et liste des normes ; plan de formation sur trois ans.",
+     "refs": [
+      {
+       "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+       "section": "Art. 6",
+       "page": "2-3"
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A37-03",
+     "theme": "Renouvellement",
+     "texte": "En plus du dossier : deux rapports de vérification détaillés, un rapport global des activités selon le modèle de l'annexe 3, le relevé des formations continues et le plan de formation à venir.",
+     "refs": [
+      {
+       "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+       "section": "Art. 6",
+       "page": 3
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A37-04",
+     "theme": "Matériel exigé",
+     "texte": "Multimètre ou pince, mesure de résistance de prise de terre, mégohmmètres 500 V et 1000 à 5000 V, essai de continuité des conducteurs de protection et liaisons équipotentielles, essai fonctionnel des différentiels, gants 30 kV, tabouret isolant intérieur 24 kV.",
+     "refs": [
+      {
+       "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+       "section": "Annexes 1 et 2",
+       "page": "5-6"
+      }
+     ],
+     "seuils": [
+      {
+       "grandeur": "Tension des gants isolants",
+       "valeur": 30,
+       "unite": "kV",
+       "contexte": "Matériel exigé",
+       "ref": {
+        "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+        "section": "Annexe 2",
+        "page": 6
+       }
+      },
+      {
+       "grandeur": "Tabouret isolant intérieur",
+       "valeur": 24,
+       "unite": "kV",
+       "contexte": "Matériel exigé",
+       "ref": {
+        "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+        "section": "Annexe 2",
+        "page": 6
+       }
+      }
+     ],
+     "a_confirmer": null
+    },
+    {
+     "id": "A37-05",
+     "theme": "Normes exigées",
+     "texte": "Normes marocaines NM 06.1.102 à NM 06.1.106, NM 06.1.028 et NM 06.1.040 ; normes françaises NF C 15-100, NF C 13-100 et NF C 13-200 ou leurs équivalents.",
+     "refs": [
+      {
+       "fichier": "Arrêté_de_désignation_pour_le_contrôle_des_IE_version_française_2.pdf",
+       "section": "Annexes 1 et 2",
+       "page": "5-6"
+      }
+     ],
+     "a_confirmer": "Titres, éditions et statut à vérifier auprès de l'IMANOR."
+    }
+   ]
+  }
+ ]
+}
