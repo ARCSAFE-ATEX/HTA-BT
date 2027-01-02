@@ -1,0 +1,383 @@
+{
+ "entries": [
+  {
+   "id": "plan-verification-initiale-v1",
+   "domain": "report-layout",
+   "title": "Plan du rapport de vérification initiale",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Ordre des rubriques du rapport après travaux ou avant mise en service.",
+   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : Rapport_vierge_VI_ERT_original_18-01-2017 (T_E_AI_0005 V2), sommaire. Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
+   "prestations": [
+    "EL_IN001",
+    "EL_CO002",
+    "AS_VI01",
+    "AS_CH01"
+   ],
+   "defaut": [
+    {
+     "titre": "Renseignements généraux",
+     "contenu": "Établissement, installations vérifiées, nature, dates et durée, surveillant, accompagnant, compte rendu de fin de visite, registre.",
+     "cle": "general"
+    },
+    {
+     "titre": "Documents fournis et limites d’intervention",
+     "contenu": "Liste des documents remis (fournis, incomplets, non fournis) et ce qui n’a pas pu être vu.",
+     "cle": "docs"
+    },
+    {
+     "titre": "Liste récapitulative des observations",
+     "contenu": "Non-conformités numérotées, localisées, avec préconisation. Séparer HT et BT.",
+     "cle": "reserves"
+    },
+    {
+     "titre": "Caractéristiques principales des installations",
+     "contenu": "Structure de l’établissement, postes, sources, tableaux, réseau de terre, installations de sécurité, classement des locaux.",
+     "cle": "description"
+    },
+    {
+     "titre": "Mesurages, essais et résultats",
+     "contenu": "Méthode et critères, appareils utilisés, prises de terre, continuité, isolement, contrôleur d’isolement, différentiels, récepteurs.",
+     "cle": "mesures"
+    },
+    {
+     "titre": "Annexes",
+     "contenu": "Plans et schémas, certificats, photos.",
+     "cle": "annexes"
+    }
+   ],
+   "ma": [
+    {
+     "titre": "Sommaire paginé",
+     "contenu": "Renvoie aux renseignements généraux, à la liste des non-conformités, aux caractéristiques et aux mesurages.",
+     "cle": null
+    },
+    {
+     "titre": "Renseignements généraux",
+     "contenu": "Établissement, installations vérifiées, nature, dates et durée, surveillant, accompagnant, compte rendu de fin de visite, registre.",
+     "cle": "general"
+    },
+    {
+     "titre": "Liste récapitulative des observations",
+     "contenu": "Non-conformités numérotées, localisées, avec préconisation. Séparer HT et BT.",
+     "cle": "reserves"
+    },
+    {
+     "titre": "Caractéristiques des installations et schéma unifilaire",
+     "contenu": "Description, transformateurs, terres, schéma de principe avec protections, sections et courants de court-circuit, classification des locaux.",
+     "cle": "description"
+    },
+    {
+     "titre": "Examen des textes et normes marocaines en vigueur",
+     "contenu": "Chaque texte examiné avec son résultat : conforme, sans objet ou non conforme.",
+     "cle": null
+    },
+    {
+     "titre": "Résultats des mesurages et essais",
+     "contenu": "Étendue, méthode, normes d’évaluation, unités, marque et type des appareils ; valeur de chaque prise de terre (connectée ou non) ; continuité entre niveaux ; isolement ; CPI ; différentiels.",
+     "cle": "mesures"
+    },
+    {
+     "titre": "Documents fournis et limites d’intervention",
+     "contenu": "Liste des documents remis (fournis, incomplets, non fournis) et ce qui n’a pas pu être vu.",
+     "cle": "docs"
+    },
+    {
+     "titre": "Annexes",
+     "contenu": "Plans et schémas, certificats, photos.",
+     "cle": "annexes"
+    }
+   ],
+   "ref_ma": "Arrêté conjoint 2538.23, annexe II (voir data/regulations/maroc-verification-ie.json, rubriques A38-16 à A38-19)",
+   "ref_defaut": null
+  },
+  {
+   "id": "plan-verification-periodique-v1",
+   "domain": "report-layout",
+   "title": "Plan du rapport de vérification périodique",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Ordre des rubriques du rapport de vérification en exploitation.",
+   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : Rapport_viege_VP_ERT_original_18-01-2017, sommaire et notes préliminaires (obligations du chef d'établissement, surveillance des installations, modification de structure, entreprises extérieures, nota). Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
+   "prestations": [
+    "EL_IN002",
+    "EL_IN003",
+    "EL_IN004",
+    "EL_IN005",
+    "AS_PO01",
+    "AS_SE01",
+    "AS_TR01",
+    "AS_PV01",
+    "AS_VE01"
+   ],
+   "defaut": [
+    {
+     "titre": "Rappels préliminaires à l’exploitant",
+     "contenu": "Obligations du chef d’établissement, surveillance des installations, modification de structure, interventions d’entreprises extérieures, limites de la vérification.",
+     "cle": null
+    },
+    {
+     "titre": "Renseignements généraux",
+     "contenu": "Établissement, installations vérifiées, nature, dates et durée, surveillant, accompagnant, compte rendu de fin de visite, registre.",
+     "cle": "general"
+    },
+    {
+     "titre": "Documents fournis et limites d’intervention",
+     "contenu": "Liste des documents remis (fournis, incomplets, non fournis) et ce qui n’a pas pu être vu.",
+     "cle": "docs"
+    },
+    {
+     "titre": "Limites de la prestation",
+     "contenu": "Parties non vérifiées, inaccessibles ou exclues, et raisons.",
+     "cle": "limites"
+    },
+    {
+     "titre": "Changements importants depuis la précédente vérification",
+     "contenu": "Modifications, extensions, nouvelles affectations.",
+     "cle": null
+    },
+    {
+     "titre": "Liste récapitulative des observations",
+     "contenu": "Non-conformités numérotées, localisées, avec préconisation. Séparer HT et BT.",
+     "cle": "reserves"
+    },
+    {
+     "titre": "Caractéristiques principales des installations",
+     "contenu": "Structure de l’établissement, postes, sources, tableaux, réseau de terre, installations de sécurité, classement des locaux.",
+     "cle": "description"
+    },
+    {
+     "titre": "Mesurages, essais et résultats",
+     "contenu": "Méthode et critères, appareils utilisés, prises de terre, continuité, isolement, contrôleur d’isolement, différentiels, récepteurs.",
+     "cle": "mesures"
+    },
+    {
+     "titre": "Annexes",
+     "contenu": "Plans et schémas, certificats, photos.",
+     "cle": "annexes"
+    }
+   ],
+   "ma": [
+    {
+     "titre": "Sommaire paginé",
+     "contenu": "Renvoie aux renseignements généraux, aux non-conformités et aux résultats.",
+     "cle": null
+    },
+    {
+     "titre": "Renseignements généraux et modifications",
+     "contenu": "Comme la vérification initiale, plus modifications de structure, date de la précédente vérification et référence du rapport initial.",
+     "cle": "general"
+    },
+    {
+     "titre": "Observations relatives aux non-conformités",
+     "contenu": "Mêmes règles que le rapport initial ; signaler celles relevées aux vérifications précédentes ; valeurs de mesurage jointes.",
+     "cle": "reserves"
+    },
+    {
+     "titre": "Résultats des mesurages et essais",
+     "contenu": "Mesures en non-conformité avec l’observation correspondante ; valeur des prises de terre (connectée ou non).",
+     "cle": "mesures"
+    },
+    {
+     "titre": "Traçabilité",
+     "contenu": "Liste des appareils d’utilisation, circuits et différentiels vérifiés, conservée par l’organisme.",
+     "cle": null
+    },
+    {
+     "titre": "Documents fournis et limites d’intervention",
+     "contenu": "Liste des documents remis (fournis, incomplets, non fournis) et ce qui n’a pas pu être vu.",
+     "cle": "docs"
+    },
+    {
+     "titre": "Annexes",
+     "contenu": "Plans et schémas, certificats, photos.",
+     "cle": "annexes"
+    }
+   ],
+   "ref_ma": "Arrêté conjoint 2538.23, annexe II (voir data/regulations/maroc-verification-ie.json, rubriques A38-16 à A38-19)",
+   "ref_defaut": null
+  },
+  {
+   "id": "plan-erp-incendie-v1",
+   "domain": "report-layout",
+   "title": "Plan du rapport de vérification en exploitation d’un établissement recevant du public (risque d’incendie)",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Rapport français orienté risque d’incendie. Référentiel français : ne s’applique pas tel quel au Maroc.",
+   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : Rapport_VRE_vierge_ERP_original (T_E_AI_0003 V1). Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
+   "prestations": [
+    "EL_IN002"
+   ],
+   "defaut": [
+    {
+     "titre": "Objectifs de la vérification",
+     "contenu": "Ce que la vérification couvre, et les autres contrôles réglementaires à faire par ailleurs.",
+     "cle": null
+    },
+    {
+     "titre": "Étendue et limites",
+     "contenu": "Ce qui est vérifié en exploitation, ce qui est exclu.",
+     "cle": "limites"
+    },
+    {
+     "titre": "Entretien, maintenance et entreprises extérieures",
+     "contenu": "Rappels à l’exploitant.",
+     "cle": null
+    },
+    {
+     "titre": "Renseignements généraux",
+     "contenu": "Établissement, installations vérifiées, nature, dates et durée, surveillant, accompagnant, compte rendu de fin de visite, registre.",
+     "cle": "general"
+    },
+    {
+     "titre": "Renseignements complémentaires",
+     "contenu": "Objectif, références réglementaires, nature et étendue, documents nécessaires.",
+     "cle": "docs"
+    },
+    {
+     "titre": "Description de l’établissement et modifications",
+     "contenu": "Description sommaire et modifications depuis la précédente vérification.",
+     "cle": "description"
+    },
+    {
+     "titre": "Avis du vérificateur",
+     "contenu": "Avis global selon les critères du texte applicable.",
+     "cle": null
+    },
+    {
+     "titre": "Liste récapitulative des observations",
+     "contenu": "Non-conformités numérotées, localisées, avec préconisation. Séparer HT et BT.",
+     "cle": "reserves"
+    }
+   ],
+   "ma": null,
+   "ref_ma": null,
+   "ref_defaut": null
+  },
+  {
+   "id": "plan-foudre-v1",
+   "domain": "report-layout",
+   "title": "Plan du rapport d’inspection foudre",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Rapport d’inspection des protections contre la foudre.",
+   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : Foudre_vérification_complète T.E.AI.025.V1 (modèle 2018-11-26), sommaire. Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
+   "prestations": [
+    "EL_FO001"
+   ],
+   "defaut": [
+    {
+     "titre": "Synthèse des observations",
+     "contenu": "Résumé des constats.",
+     "cle": "reserves"
+    },
+    {
+     "titre": "Mission",
+     "contenu": "Contexte, objet, objectif, référentiels, limites d’intervention, documents fournis, appareils de mesure.",
+     "cle": "docs"
+    },
+    {
+     "titre": "Principales caractéristiques du site",
+     "contenu": "Activité, modifications ou extension, moyens matériels, contenu des vérifications, mesures de prévention.",
+     "cle": "general"
+    },
+    {
+     "titre": "Détails des protections par bâtiment ou structure",
+     "contenu": "Captation, descentes, prises de terre, parafoudres, liaisons équipotentielles.",
+     "cle": "foudre"
+    },
+    {
+     "titre": "Annexes",
+     "contenu": "Plans, descriptifs, photos.",
+     "cle": "annexes"
+    }
+   ],
+   "ma": null,
+   "ref_ma": null,
+   "ref_defaut": null
+  },
+  {
+   "id": "plan-rapport-court-v1",
+   "domain": "report-layout",
+   "title": "Plan du rapport court de vérification d’une installation",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Rapport synthétique : objet, synthèse, limites, textes, description, mesures, observations par tableau, récepteurs.",
+   "source_notes": "Structure relevée (titres et ordre des rubriques, reformulés) dans les modèles fournis par l'utilisateur : Modèle_Rapport_français 2017 (T_E_AI_0006) et Modèle_Rapport_français station-service (T_E_AI_0009). Aucun texte recopié : rubriques reformulées. Aucun article ni seuil cité. Brouillon à valider par une personne compétente.",
+   "prestations": [
+    "AS_AX01",
+    "AS_OR01",
+    "EL_PR001",
+    "EL_PR002",
+    "EL_PR003",
+    "EL_PR004",
+    "EL_TE001",
+    "EL_TE002",
+    "EL_TE003",
+    "EL_TE004",
+    "EL_TH001",
+    "EL_US001"
+   ],
+   "defaut": [
+    {
+     "titre": "Objet",
+     "contenu": "But de la vérification.",
+     "cle": null
+    },
+    {
+     "titre": "Synthèse des non-conformités",
+     "contenu": "Constats principaux.",
+     "cle": "reserves"
+    },
+    {
+     "titre": "Limites de la prestation",
+     "contenu": "Parties non vérifiées, inaccessibles ou exclues, et raisons.",
+     "cle": "limites"
+    },
+    {
+     "titre": "Textes de référence",
+     "contenu": "Textes et normes appliqués.",
+     "cle": null
+    },
+    {
+     "titre": "Description",
+     "contenu": "Origine de l’alimentation, schéma de liaison à la terre, locaux contrôlés, tableaux, canalisations, circuit de protection.",
+     "cle": "description"
+    },
+    {
+     "titre": "Mesures et essais",
+     "contenu": "Appareillage utilisé, prise de terre, continuité, isolements, différentiels.",
+     "cle": "mesures"
+    },
+    {
+     "titre": "Observations par tableau et vérification des récepteurs",
+     "contenu": "Constats détaillés.",
+     "cle": "reserves"
+    }
+   ],
+   "ma": null,
+   "ref_ma": null,
+   "ref_defaut": null
+  }
+ ]
+}
