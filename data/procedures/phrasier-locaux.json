@@ -1,0 +1,293 @@
+{
+ "entries": [
+  {
+   "id": "phrasier-local-poste-v1",
+   "domain": "phrasier-filtre",
+   "title": "Poste de livraison ou de transformation",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "poste",
+   "label": "Poste de livraison ou de transformation",
+   "mots": [
+    "poste",
+    "transformateur",
+    "cellule",
+    "livraison",
+    "haute tension",
+    "hta"
+   ]
+  },
+  {
+   "id": "phrasier-local-tableau-v1",
+   "domain": "phrasier-filtre",
+   "title": "Tableau, armoire ou coffret",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "tableau",
+   "label": "Tableau, armoire ou coffret",
+   "mots": [
+    "tableau",
+    "armoire",
+    "coffret",
+    "jeu de barres",
+    "disjoncteur",
+    "depart",
+    "repere"
+   ]
+  },
+  {
+   "id": "phrasier-local-batterie-v1",
+   "domain": "phrasier-filtre",
+   "title": "Local de batteries ou de charge",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "batterie",
+   "label": "Local de batteries ou de charge",
+   "mots": [
+    "batterie",
+    "accumulateur",
+    "charge"
+   ]
+  },
+  {
+   "id": "phrasier-local-groupe-v1",
+   "domain": "phrasier-filtre",
+   "title": "Groupe électrogène, onduleur ou source de secours",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "groupe",
+   "label": "Groupe électrogène, onduleur ou source de secours",
+   "mots": [
+    "groupe",
+    "electrogene",
+    "onduleur",
+    "secours",
+    "autonomie"
+   ]
+  },
+  {
+   "id": "phrasier-local-humide-v1",
+   "domain": "phrasier-filtre",
+   "title": "Salle d’eau, local humide ou piscine",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "humide",
+   "label": "Salle d’eau, local humide ou piscine",
+   "mots": [
+    "humide",
+    "salle d eau",
+    "douche",
+    "bain",
+    "piscine",
+    "eau",
+    "ruissellement"
+   ]
+  },
+  {
+   "id": "phrasier-local-exterieur-v1",
+   "domain": "phrasier-filtre",
+   "title": "Extérieur, enterré ou chantier",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "exterieur",
+   "label": "Extérieur, enterré ou chantier",
+   "mots": [
+    "exterieur",
+    "enterre",
+    "chantier",
+    "provisoire",
+    "temporaire"
+   ]
+  },
+  {
+   "id": "phrasier-local-incendie-v1",
+   "domain": "phrasier-filtre",
+   "title": "Local à risque d’incendie",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "incendie",
+   "label": "Local à risque d’incendie",
+   "mots": [
+    "incendie",
+    "inflammable",
+    "stockage",
+    "echauffement",
+    "feu"
+   ]
+  },
+  {
+   "id": "phrasier-local-explosion-v1",
+   "domain": "phrasier-filtre",
+   "title": "Emplacement à risque d’explosion",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "explosion",
+   "label": "Emplacement à risque d’explosion",
+   "mots": [
+    "explosi",
+    "atex",
+    "zone",
+    "gaz",
+    "poussiere",
+    "vapeur",
+    "ex"
+   ]
+  },
+  {
+   "id": "phrasier-local-photovoltaique-v1",
+   "domain": "phrasier-filtre",
+   "title": "Installation photovoltaïque",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "photovoltaique",
+   "label": "Installation photovoltaïque",
+   "mots": [
+    "photovolta",
+    "solaire",
+    "panneau",
+    "onduleur pv",
+    "courant continu"
+   ]
+  },
+  {
+   "id": "phrasier-local-recharge-v1",
+   "domain": "phrasier-filtre",
+   "title": "Borne de recharge de véhicules",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "recharge",
+   "label": "Borne de recharge de véhicules",
+   "mots": [
+    "recharge",
+    "borne",
+    "vehicule"
+   ]
+  },
+  {
+   "id": "phrasier-local-toiture-v1",
+   "domain": "phrasier-filtre",
+   "title": "Toiture ou structure (foudre)",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "toiture",
+   "label": "Toiture ou structure (foudre)",
+   "mots": [
+    "toiture",
+    "paratonnerre",
+    "descente",
+    "capt",
+    "structure",
+    "parafoudre"
+   ]
+  },
+  {
+   "id": "phrasier-local-eclairage-v1",
+   "domain": "phrasier-filtre",
+   "title": "Éclairage et éclairage de sécurité",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "eclairage",
+   "label": "Éclairage et éclairage de sécurité",
+   "mots": [
+    "eclairage",
+    "luminaire",
+    "balisage",
+    "evacuation"
+   ]
+  },
+  {
+   "id": "phrasier-local-courant-v1",
+   "domain": "phrasier-filtre",
+   "title": "Bureaux et locaux courants",
+   "issuing_body": null,
+   "reference_code": null,
+   "edition_or_year": "1",
+   "effective_date": null,
+   "supersedes": [],
+   "status": "draft",
+   "scope": "Filtre « type de local » du phrasier : les formulations dont le texte contient un de ces mots sont rangées sous ce type de local.",
+   "source_notes": "Rédigé pour l'application, sans caractère officiel. Mots choisis à la main, à compléter à l'usage. Aucun texte ni article cité.",
+   "code": "courant",
+   "label": "Bureaux et locaux courants",
+   "mots": [
+    "prise",
+    "bureau",
+    "prolongateur",
+    "rallonge",
+    "local"
+   ]
+  }
+ ]
+}
